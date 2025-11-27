@@ -1,0 +1,31 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.tableWrapper {
+  @include iris_container;
+  margin-top: 10px;
+
+  .tableHeader {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .nestedTable {
+    border-left: 1px solid $primary-border;
+  }
+
+  .table {
+    .expandIcon {
+      margin-right: 5px;
+    }
+
+    .visiblityHidden {
+      visibility: hidden;
+    }
+  }
+
+  .cancelIcon {
+    cursor: pointer;
+  }
+}

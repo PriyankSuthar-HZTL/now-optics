@@ -1,0 +1,134 @@
+@import "../../../../../../assets/styles/mixin.scss";
+@import "../../../../../../assets/styles/_variables.scss";
+
+.countyModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .formGroup {
+    padding-top: 15px;
+    .colorPickerBtn {
+      border: 1px solid $tertiary-text;
+      margin: 10px 5px 5px 0;
+      cursor: pointer;
+      border-radius: 8px;
+      height: 32px;
+      width: 32px;
+    }
+    .checkBoxLabel {
+      width: 100%;
+      justify-content: flex-start;
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        color: $black;
+      }
+    }
+    .inputLabel {
+      @include fontFSWH($primary-font, 15px, 400, 20px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+
+    .textInput {
+      margin-top: 10px;
+      input {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+          padding: 10px 15px;
+        }
+      }
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+    .disabled {
+      background-color: $primary-border;
+    }
+
+    .error {
+      @include fontFSWH($primary-font, 14px, 400, 16px);
+      color: $red;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 13px);
+      }
+    }
+  }
+
+  .addBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+}
+
+.selectBox {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  @media (max-width: $medium) {
+    width: 100%;
+  }
+
+  .selectSection {
+    > div {
+      margin-top: 9px;
+      height: 45px;
+      border-radius: 10px;
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      font-style: normal;
+      align-items: center;
+      padding-top: 4px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+        height: 40px;
+      }
+    }
+  }
+}
+
+.selectOption {
+  background-color: white;
+  color: $primary-text;
+  @include fontFSWH($primary-font, 16px, 400, normal);
+  font-style: normal;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, normal);
+
+    @media (max-width: $medium) {
+      width: 100%;
+    }
+  }
+  .option {
+    padding: 5px;
+  }
+}

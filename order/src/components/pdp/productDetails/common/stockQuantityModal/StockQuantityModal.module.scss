@@ -1,0 +1,124 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.stockQuantityModalContainer {
+  background-color: $white;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  outline: none;
+
+  .iris_table {
+    max-height: 50vh;
+    overflow-y: auto;
+  }
+
+  .customTablePaginationWrapper {
+    margin-bottom: 5px;
+  }
+
+  .headingAndSwitch {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px auto;
+
+    .heading {
+      display: block;
+
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $primary-text;
+      text-align: center;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .switchContainer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      column-gap: 10px;
+      white-space: pre;
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+  }
+
+  .crossIcon {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    cursor: pointer;
+  }
+
+  .topCard {
+    background-color: $primary-bg;
+    border-radius: 5px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-top: 20px;
+
+    div {
+      flex-grow: 1;
+    }
+
+    span {
+      display: block;
+      @include fontFSWH($primary-font, 20px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .topCardHeadings {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 14px, 400, 18px);
+      }
+    }
+  }
+
+  .inputContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid $primary-border;
+    margin-bottom: 15px;
+
+    .searchButton {
+      padding: 10px 15px;
+      border-right: 1px solid $primary-border;
+      color: $tertiary-text;
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+      cursor: pointer;
+    }
+
+    input {
+      box-sizing: border-box;
+      width: 100%;
+      border: none;
+      outline: none;
+      padding: 10px 18px;
+      color: $tertiary-text;
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+      border-radius: 10px;
+    }
+  }
+}
+
+.loadingScreenText {
+  @include fontFSWH($primary-font, 16px, 400, normal);
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, normal);
+  }
+}

@@ -1,0 +1,51 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.imageCaptureMainBox {
+  .imageCaptureHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .imageCaptureModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .imageCaptureModalContentWrapper {
+    width: 100%;
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+    min-height: 200px;
+    height: 200px;
+    display: flex;
+    .webCamPictureContainer {
+      width: 50%;
+      .canvasElement {
+        object-fit: contain !important;
+      }
+    }
+    .webCamContainer {
+      width: 50%;
+      margin-left: 30px;
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+
+  .historyBtn {
+    @include tertiary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}

@@ -1,0 +1,51 @@
+@import "../../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  max-width: 650px;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+  @include iris_modal_container;
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      font-style: normal;
+      color: $black;
+      margin: 0px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 19px);
+      }
+    }
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        width: 12px;
+        height: 12px;
+      }
+    }
+  }
+
+  .lineStyle {
+    border: 1px solid $tertiary-text;
+  }
+
+  .contactClubTable {
+    max-height: 60vh;
+    @media (max-width: $large) {
+      max-height: 40vh;
+    }
+  }
+
+  .button {
+    @include primary_button;
+    margin-top: 10px;
+  }
+}

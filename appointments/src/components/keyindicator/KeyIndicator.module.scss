@@ -1,0 +1,35 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.chip {
+  @include secondary_button;
+  background: $grey;
+  margin-left: 0px;
+  margin-bottom: 15px;
+  color: $secondary-text;
+  &:hover {
+    background: $secondary-text;
+  }
+  @media (max-width: $extra-large) {
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+}
+
+.chipLabel {
+  margin-left: 5px;
+}
+
+.chipContentWrapper {
+  @include displayFlex;
+  justify-content: flex-start;
+  align-items: center;
+
+  img {
+    height: 18px;
+
+    @media (max-width: $extra-large) {
+      height: 15px;
+    }
+  }
+}

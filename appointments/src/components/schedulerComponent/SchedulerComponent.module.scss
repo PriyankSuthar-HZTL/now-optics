@@ -1,0 +1,25 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.schedulerComponentWrapper {
+  margin-top: 0;
+  padding-top: 20px;
+
+  .keyIndicatorsSection {
+    @include marginTBLR(30px, 30px, auto, auto);
+  }
+
+  .doctorsInfoSection {
+    @include marginTBLR(20px, 20px, auto, auto);
+
+    @media (max-width: $extra-large) {
+      @include marginTBLR(15px, 15px, auto, auto);
+    }
+  }
+  .nonWorkingDay {
+    background-color: $primary-border;
+  }
+  .workingDay {
+    background-color: $white;
+  }
+}

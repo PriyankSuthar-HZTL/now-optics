@@ -1,0 +1,98 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.InsuranceCarriersWrapper {
+  margin-bottom: 50px;
+
+  .InsuranceCarriersContainer {
+    @include iris_container;
+
+    .tableContainer {
+      .InsuranceCarriersHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 15px;
+
+        .headerLeft {
+          display: flex;
+
+          .InsuranceCarriersHeading {
+            @include fontFSWH($secondary-text, 28px, 400, 38px);
+          }
+        }
+
+        .headerRight {
+          .viewAllPlanLink {
+            margin-right: 24px;
+            cursor: pointer;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $black;
+            text-decoration: underline;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+
+            &:hover {
+              color: $primary-color;
+            }
+          }
+
+          .addButton {
+            @include primary_button;
+          }
+
+          .viewDeactivatedRecordsCheckBoxLabel {
+            .viewDeactivatedRecordsCheckBoxLabelText {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              color: $black;
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+              }
+            }
+
+            @include marginTBLR(0, 0, 0, 40px);
+          }
+
+          .viewDeactivatedRecordsCheckBox {
+            color: $tertiary-text;
+          }
+        }
+      }
+
+      .insuranceCarriersBody {
+        .tableActionButton {
+          min-width: 20px;
+        }
+
+        .insuranceCarriersTableTextIconWrapper {
+          display: flex;
+          flex-direction: row;
+          gap: 10px;
+
+          .insuranceCarriersTableHeadIcons {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+          }
+        }
+      }
+    }
+  }
+}
+
+#actionContainer {
+  padding: 0 0 0 5px;
+}
+
+.customSwitchStyle {
+  width: 60px;
+  height: 38px;
+
+  .MuiSwitch-switchBase {
+    top: -2px;
+  }
+}

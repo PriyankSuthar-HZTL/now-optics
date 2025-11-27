@@ -1,0 +1,47 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.container {
+  border-top: 1px solid $tertiary-text;
+  gap: 20px;
+  @include iris_container;
+  padding: 0;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    .checkBox {
+      .checkBoxLabel {
+        width: 100%;
+        margin-left: 0;
+
+        .checkBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          margin-right: 30px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+
+    .addButton {
+      @include primary_button;
+    }
+  }
+
+  .statusText {
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+}

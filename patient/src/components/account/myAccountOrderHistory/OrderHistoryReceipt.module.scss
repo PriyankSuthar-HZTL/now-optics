@@ -1,0 +1,394 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.receiptModalWrapper {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+
+  p {
+    margin: 0px;
+    @include fontFSWH($primary-font, 11px, 400, 15px);
+  }
+
+  .btnWrapper p,
+  .modalHeader p,
+  .receiptContainer p {
+    margin: 0px;
+    @include fontFSWH($primary-font, 11px, 400, 15px);
+  }
+
+  .modalHeader {
+    display: flex;
+    justify-content: flex-end;
+
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+
+  .btnWrapper {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    margin-top: 15px;
+    margin-right: 20px;
+
+    @media (max-width: $medium) {
+      gap: 10px;
+      margin-right: 0;
+    }
+
+    .printButton {
+      @include primary_button;
+      max-width: fit-content;
+      width: fit-content;
+
+      @media (max-width: $medium) {
+        margin-right: 10px;
+      }
+    }
+
+    .printAllJobSheetButton {
+      @include tertiary_button;
+      max-width: fit-content;
+      width: fit-content;
+    }
+  }
+}
+
+.receiptContainer {
+  padding: 20px;
+
+  @media (max-width: $medium) {
+    padding: 20px 10px;
+  }
+
+  .qrCodeContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    .viewRx {
+      margin: 10px 0 0;
+      font-weight: bold;
+
+      + a {
+        @include fontFSWH($primary-font, 11px, 400, 15px);
+      }
+    }
+  }
+
+  .wordWrapContainer {
+    > p {
+      width: 100%;
+      word-wrap: break-word;
+    }
+  }
+
+  .receiptHeader {
+    display: grid;
+    grid-template-columns: 1.75fr 1fr 0.5fr;
+
+    @media (max-width: $small) {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 10px;
+    }
+
+    .storeAddress {
+      grid-column: 1/1;
+    }
+
+    .customerAddress {
+      .userNameLink {
+        color: $primary-color;
+        cursor: pointer;
+      }
+    }
+
+    .logo {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+
+      img {
+        width: 115px;
+        height: auto;
+      }
+
+      @media (max-width: $small) {
+        justify-content: flex-start;
+      }
+    }
+  }
+
+  .associate {
+    margin-top: 20px;
+  }
+
+  .receiptBody {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 5px;
+    margin: 20px 0px;
+
+    .patientResponsibiltyHeading,
+    .productServiceHeading,
+    .productsHeading,
+    .servicesHeading {
+      grid-column: 1 / span 4;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: $black;
+      border-bottom: 2px solid $secondary-color;
+      height: fit-content;
+      padding: 6px 0;
+
+      p {
+        margin-top: 0;
+        @include fontFSWH($primary-font, 13px, 700, 17px);
+      }
+    }
+
+    .products,
+    .services {
+      grid-column: 1 / span 4;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      column-gap: 30px;
+
+      @media (max-width: $large) {
+        grid-template-columns: 1.2fr 1.4fr 1fr;
+        column-gap: 10px;
+      }
+
+      .orderDescription {
+        > p:nth-child(2) {
+          margin-top: 20px;
+        }
+      }
+
+      .pairOrder {
+        display: grid;
+        grid-template-columns: 4fr 1fr;
+        .pair {
+          @include fontFSWH($primary-font, 12px, 700, 16px);
+        }
+      }
+
+      .orderLine {
+        display: grid;
+        grid-template-columns: 3fr 1fr 1.5fr;
+
+        .quantity {
+          text-align: center;
+        }
+
+        .productBrand {
+          @include fontFSWH($primary-font, 12px, 700, 16px);
+        }
+
+        .promotion {
+          grid-column: 1 / span 3;
+          display: grid;
+          grid-template-columns: 4fr 1.5fr;
+        }
+
+        .price {
+          display: flex;
+          justify-content: space-between;
+          .strikeThroughPrice {
+            text-decoration: line-through;
+          }
+        }
+
+        .discount {
+          display: flex;
+          justify-content: space-between;
+        }
+      }
+
+      .totalPromotion {
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: flex-start;
+
+        .discountText {
+          display: flex;
+          justify-content: space-between;
+          p {
+            font-weight: bold;
+          }
+        }
+
+        .discount {
+          display: flex;
+          justify-content: space-between;
+          p {
+            font-weight: bold;
+          }
+        }
+        .totalSavings {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          span:last-child {
+            text-align: right;
+          }
+          span {
+            font-weight: bold;
+          }
+        }
+
+        .itemPromotion {
+          display: grid;
+          grid-template-columns: 4fr 1.5fr;
+        }
+      }
+      .totalPromotionPrice {
+        display: grid;
+        grid-template-columns: 4fr 1.5fr;
+        .totalAfterSavings {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          span:last-child {
+            text-align: right;
+          }
+          span {
+            font-weight: bold;
+          }
+        }
+      }
+
+      .serviceTotalPromotion {
+        margin-top: 10px;
+        display: grid;
+        grid-template-columns: 4fr 1.5fr;
+        align-items: flex-start;
+        .totalSavings {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          span:last-child {
+            text-align: right;
+          }
+          span {
+            font-weight: bold;
+          }
+        }
+      }
+    }
+
+    .subtotal {
+      grid-column: 1 / span 4;
+    }
+
+    .totals {
+      grid-column: 1 / span 4;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-column-gap: 30px;
+
+      @media (max-width: $large) {
+        grid-template-columns: 1.2fr 1.4fr 1fr;
+        grid-column-gap: 10px;
+      }
+
+      .totalsTaxes {
+        grid-column: 1 / span 2;
+      }
+
+      .totalSavingsQr {
+        grid-column: 3;
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        .totalSavingsWrapper {
+          border: 1px solid $black;
+          width: 70%;
+          padding: 5px;
+          p {
+            text-align: center;
+            font-weight: bold;
+          }
+          & + p {
+            text-align: center;
+            margin-top: 10px;
+            font-weight: bold;
+          }
+        }
+      }
+
+      .tax,
+      .total,
+      .subTotalProducts,
+      .subTotalServices {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        column-gap: 30px;
+        row-gap: 5px;
+
+        @media (max-width: $large) {
+          grid-template-columns: 1.2fr 1.4fr;
+          column-gap: 10px;
+        }
+
+        .subTotalProductsPrice,
+        .subTotalServicesPrice,
+        .itemWrapper {
+          display: grid;
+          grid-template-columns: 4fr 1fr;
+
+          .finalPrice {
+            display: flex;
+            justify-content: space-between;
+          }
+        }
+        .subTotalServicesPrice {
+          .subtotalServicesName {
+            @include fontFSWH($primary-font, 11px, 400, 15px);
+          }
+        }
+
+        .subTotalProductsPrice {
+          .subtotalPairPrice {
+            @include fontFSWH($primary-font, 11px, 400, 15px);
+          }
+        }
+
+        .payment {
+          display: flex;
+          justify-content: flex-end;
+          gap: 20px;
+          justify-content: space-between;
+
+          & > p:first-child {
+            margin-left: 35%;
+          }
+        }
+      }
+
+      .total,
+      .subTotalProducts,
+      .subTotalServices {
+        margin: 10px 0px;
+      }
+    }
+  }
+
+  .receiptBodyWrapper {
+    @media (max-width: $small) {
+      overflow-x: scroll;
+
+      & > div {
+        width: 500px;
+      }
+    }
+  }
+
+  .footer {
+    grid-column: 1 / span 4;
+  }
+}

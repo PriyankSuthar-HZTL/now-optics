@@ -1,0 +1,39 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  padding: 10px;
+  .modalHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    .closeBtn {
+      min-width: 20px;
+    }
+  }
+  .modalText {
+    @include fontFSWH($primary-font, 20px, 400, normal);
+  }
+  .modalBody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .buttonContaier {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+      .cancelBtn {
+        @include tertiary_button;
+        margin: 20px;
+      }
+      .deleteBtn {
+        @include primary_button;
+        margin: 20px;
+      }
+    }
+  }
+}

@@ -1,0 +1,266 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.ppcBannerWrapper {
+  .bgImg {
+    @media screen and (max-width: 1920px) {
+      height: 540px !important;
+      min-height: 540px !important;
+    }
+
+    img {
+
+      @media screen and (max-width: 1920px) {
+        height: 540px !important;
+        min-height: 540px !important;
+      }
+    }
+  }
+}
+
+.leftBannerWrapper {
+  display: flex;
+  height: auto;
+  position: relative;
+
+  .bgImg {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+
+    @media screen and (max-width: 1920px) {
+      height: 450px;
+      min-height: 450px;
+    }
+    @media screen and (max-width: 768px) {
+      height: auto;
+      min-height: 500px;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      min-height: auto;
+      object-fit: cover;
+      aspect-ratio: 150/51;
+
+      @media screen and (max-width: 1920px) {
+        height: 450px;
+        min-height: 450px;
+      }
+      @media screen and (max-width: 768px) {
+        height: auto;
+        min-height: 500px;
+      }
+    }
+  }
+
+  .container {
+    @include iris_container;
+    position: absolute;
+    inset: 0;
+
+    @media screen and (max-width: 768px) {
+      margin-left: 0;
+      padding: 18px 26px;
+    }
+
+    .leftBannerContents {
+      height: 100%;
+      justify-content: center;
+      display: flex;
+      flex-direction: column;
+      padding-left: 50px;
+
+      @media screen and (min-width: 1921px) {
+        gap: 2rem;
+      }
+
+      @media screen and (max-width: 768px) {
+        justify-content: flex-start !important;
+        position: relative;
+        padding-left: 0px;
+      }
+
+      .headingMain {
+        @include fontFSWH($secondary-font, 62px, 600, 64px);
+        letter-spacing: 0em;
+        margin-top: 60px;
+        color: $white;
+
+        @media screen and (max-width: 1920px) {
+          @include fontFSWH($secondary-font, 58px, 600, 62px);
+        }
+
+        @media screen and (max-width: 1340px) {
+          @include fontFSWH($secondary-font, 48px, 600, 52px);
+        }
+
+        @media screen and (max-width: 768px) {
+          @include fontFSWH($secondary-font, 38px, 600, 42px);
+          text-align: center;
+          margin-top: 10px;
+        }
+
+        @media screen and (max-width: 460px) {
+          @include fontFSWH($secondary-font, 32px, 600, 35px);
+        }
+      }
+
+      .subHeading {
+        margin-top: 5px;
+
+        p {
+          @include fontFSWH($primary-font, 31px, 400, 33px);
+          color: $white;
+          text-transform: uppercase;
+
+          @media screen and (max-width: 1920px) {
+            @include fontFSWH($primary-font, 29px, 400, 31px);
+          }
+
+          @media screen and (max-width: 1340px) {
+            @include fontFSWH($primary-font, 24px, 400, 26px);
+          }
+
+          @media screen and (max-width: 768px) {
+            text-align: center;
+          }
+
+          @media screen and (max-width: 460px) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+
+          &:last-of-type {
+            max-width: 45ch;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+
+            @media screen and (max-width: 768px) {
+              max-width: none;
+              margin-top: 1rem;
+            }
+          }
+        }
+      }
+
+      .description {
+        p {
+          @include fontFSWH($primary-font, 31px, 400, 37px);
+          margin: 2rem 0;
+          color: $white;
+          text-transform: uppercase;
+
+          @media screen and (max-width: 1920px) {
+            @include fontFSWH($primary-font, 29px, 400, 35px);
+          }
+
+          @media screen and (max-width: 1340px) {
+            @include fontFSWH($primary-font, 23px, 400, 30px);
+          }
+
+          @media screen and (max-width: 768px) {
+            @include fontFSWH($primary-font, 18px, 400, 25px);
+          }
+          @media screen and (max-width: 500px) {
+            @include fontFSWH($primary-font, 14px, 400, 20px);
+          }
+        }
+
+        @media screen and (max-width: 768px) {
+          margin-top: 12px;
+          position: absolute;
+          bottom: 70px;
+          text-align: center;
+          width: 100%;
+        }
+      }
+
+      .leftBannerBottom {
+        display: flex;
+        flex-direction: column;
+        width: max-content;
+
+        @media screen and (max-width: 768px) {
+          width: 100%;
+          position: absolute;
+          bottom: 0;
+          align-items: center;
+        }
+
+        .appointmentBtn {
+          @include secondary_button;
+          width: 300px;
+          background-color: $white;
+          font-size: 18px;
+          line-height: 25px;
+          border-radius: 26px;
+
+          span {
+            z-index: 2;
+          }
+
+          @media screen and (max-width: 1920px) {
+            font-size: 18px;
+            line-height: 25px;
+            border-radius: 26px;
+          }
+
+          @media screen and (max-width: 1340px) {
+            font-size: 16px;
+            line-height: 23px;
+            border-radius: 24px;
+          }
+          @media screen and (max-width: 768px) {
+            font-size: 15px;
+            line-height: 19px;
+            border-radius: 20px;
+          }
+        }
+
+        .appointmentBtn::before {
+          z-index: 1 !important;
+        }
+
+        .disclaimerBtn {
+          @include primary_link;
+          color: $white;
+          font-size: 16px;
+          line-height: 20px;
+
+          &:focus,
+          &:hover {
+            color: $white;
+          }
+
+          @media screen and (max-width: 1920px) {
+            font-size: 16px;
+            line-height: 20px;
+          }
+
+          @media screen and (max-width: 1340px) {
+            font-size: 13px;
+            line-height: 17px;
+          }
+
+          @media screen and (max-width: $extra-large) {
+            margin-bottom: 50px;
+          }
+
+          @media screen and (max-width: 768px) {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.popperContainer {
+  z-index: 3;
+  font-size: 16px;
+
+  @media screen and (max-width: 1340px) {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,37 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.root {
+  display: flex;
+  flex-direction: column;
+
+  .labelStyle {
+    @include fontFSWH($primary-font, 15px, 400, 19px);
+    margin-bottom: 8px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    p {
+      margin-left: 0;
+    }
+  }
+
+  .textInput {
+    @include iris_input_style;
+  }
+
+  .fullHeight {
+    height: 100%;
+  }
+
+  .disabledStyle {
+    background-color: $primary-border;
+    border-radius: 8px;
+
+    input {
+      -webkit-text-fill-color: $primary-text;
+    }
+  }
+}

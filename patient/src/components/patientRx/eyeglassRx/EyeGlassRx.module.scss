@@ -1,0 +1,86 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.eyeGlassRxWrapper {
+  .headingIcon {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+  .selectInput {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    border-radius: 10px !important;
+    border: 1px solid $secondary-text;
+    background-color: $white;
+    color: $tertiary-text;
+    height: 36px;
+    margin-right: 20px;
+    padding: 10px 0 !important;
+    width: max-content;
+    min-height: 42px;
+
+    &:hover {
+      background: $white;
+      transition: none;
+    }
+
+    & > div {
+      display: flex;
+      align-items: center;
+    }
+
+    & > fieldset {
+      border-color: transparent !important;
+    }
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      min-height: 36px;
+    }
+  }
+  .viewPrescriptionOptions {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+  .pageHeadingSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    .pageHeadingItems {
+      align-items: center;
+      align-self: center;
+      display: flex;
+    }
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 32px);
+      font-style: normal;
+      color: $black;
+      margin-right: 20px;
+    }
+    .addNewButton {
+      @include primary_button;
+      min-height: 42px;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+        min-height: 36px;
+      }
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+    vertical-align: -webkit-baseline-middle;
+  }
+  .imageStyle {
+    margin-left: 20px;
+    cursor: pointer;
+    vertical-align: -webkit-baseline-middle;
+  }
+  .actionWrapper {
+    display: flex;
+    justify-content: flex-start;
+  }
+}

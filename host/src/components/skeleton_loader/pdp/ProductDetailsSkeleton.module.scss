@@ -1,0 +1,221 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.productDetailPage {
+  min-height: 80vh;
+  box-sizing: border-box;
+  background-color: $white;
+
+  .productDetailContainer {
+    @include iris_container;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    @media (max-width: $medium) {
+      padding: 24px 0 32px 0;
+    }
+    .productWrapper {
+      display: flex;
+      flex-direction: row;
+      @media (max-width: $medium) {
+        flex-direction: column;
+      }
+      .leftSection {
+        display: flex;
+        flex-direction: column;
+        width: 55%;
+        height: 100%;
+        padding-right: 35px;
+        @media (max-width: $medium) {
+          width: 100%;
+          padding: 0;
+        }
+        .productImageSkeleton {
+          height: 472px;
+          border-radius: 20px;
+          @media (max-width: $extra-large) {
+            height: 362px;
+          }
+        }
+
+        .descriptionWrapper {
+          margin-top: 49px;
+          @media (max-width: $medium) {
+            margin-top: 20px;
+            padding: 0 8px;
+          }
+          .accordionTitle {
+            display: block;
+          }
+          .accordionDetails {
+            .specificationsWrapper {
+              display: flex;
+              column-gap: 81px;
+              @media (max-width: $small) {
+                flex-direction: column;
+                row-gap: 32px;
+              }
+              .productDetails {
+                width: 50%;
+                @media (max-width: $small) {
+                  width: 100%;
+                }
+              }
+              .frameDetails {
+                width: 50%;
+                @media (max-width: $small) {
+                  width: 100%;
+                }
+              }
+              .specificationLabel {
+                margin-bottom: 26px;
+              }
+              .specificationValue {
+                display: flex;
+                flex-direction: column;
+                row-gap: 15px;
+                @media (max-width: $small) {
+                  flex-direction: row;
+                  flex-wrap: wrap;
+                  row-gap: 16px;
+                  column-gap: 16px;
+                  justify-content: space-between;
+                }
+                @media (max-width: 400px) {
+                  row-gap: 10px;
+                  column-gap: 1px;
+                }
+                .rowTitle {
+                }
+                .rowDesc {
+                }
+                .frameDetailCard {
+                  display: flex;
+                  width: 100%;
+                  align-items: center;
+                  column-gap: 12px;
+                  margin-left: 4px;
+                  @media (max-width: $small) {
+                    flex-direction: column;
+                    width: 163px;
+                    margin-left: 0;
+                    align-items: flex-start;
+                  }
+                }
+                td,
+                th {
+                  padding: 12px 9px;
+                }
+              }
+            }
+          }
+        }
+      }
+      .rightSection {
+        display: flex;
+        flex-direction: column;
+        width: 45%;
+        height: 100%;
+        padding-left: 35px;
+        @media (max-width: $medium) {
+          width: 100%;
+          padding: 0 24px;
+        }
+        .overviewWrapper {
+          display: flex;
+          flex-direction: column;
+          width: 100%;
+          row-gap: 30px;
+          @media (max-width: $medium) {
+            padding: 0 24px;
+            row-gap: 24px;
+          }
+          .name {
+            display: block;
+            .model {
+              margin-top: 8px;
+            }
+          }
+          .middleContainer {
+            display: flex;
+            flex-direction: column;
+            row-gap: 16px;
+          }
+          .priceTagContainer {
+            display: flex;
+            align-items: center;
+            column-gap: 11px;
+          }
+          .highlightedTag {
+            display: flex;
+            column-gap: 8px;
+            .tagWrapper {
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              padding: 4px 12px;
+              background-color: color-mix(
+                in srgb,
+                var(--primary-color) 20%,
+                transparent
+              );
+              border-radius: 8px;
+            }
+          }
+          .buttonSection {
+            .selectButtonsContainer {
+              display: flex;
+              align-items: center;
+              column-gap: 20px;
+            }
+
+            .disableForStockZero {
+              cursor: not-allowed !important;
+              pointer-events: unset !important;
+            }
+
+            .selectLenses {
+              @include secondary_button;
+              padding: 12px 18px;
+              column-gap: 12px;
+              height: 43px;
+            }
+
+            .linkFrameOnly {
+              cursor: pointer;
+              padding: 0;
+            }
+          }
+        }
+        .needEyeExamWrapper {
+          margin-top: 80px;
+          width: 70%;
+          @media (max-width: $large) {
+            width: 100%;
+          }
+          @media (max-width: $medium) {
+            margin-top: 32px;
+          }
+          p {
+            margin-top: 12px;
+            margin-bottom: 8px;
+          }
+          button {
+            display: flex;
+            align-items: center;
+          }
+          .note {
+            margin-top: 8px;
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+.pdpBreadcrumb {
+  @include iris_container;
+  padding-top: 20px;
+  @media (max-width: $medium) {
+    padding: 16px 0;
+  }
+}

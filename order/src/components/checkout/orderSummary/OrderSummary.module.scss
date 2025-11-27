@@ -1,0 +1,169 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.orderSummary {
+  background-color: $white;
+  border-radius: 10px;
+  border: 1px solid $grey;
+  padding: 10px 16px;
+  margin-top: 20px;
+
+  .titleContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-direction: row;
+
+    @media (max-width: $extra-large) {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .title {
+      @include fontFSWH($secondary-font, 26px, 400, 34px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+      }
+    }
+
+    .fullPaymentText {
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+      color: $primary-color;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+
+    .itemName {
+      @include fontFSWH($primary-font, 16px, 300, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 300, 17px);
+      }
+    }
+
+    .total {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .itemPrice {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+
+      .strikeText {
+        text-decoration: line-through;
+        margin-right: 10px;
+      }
+    }
+  }
+
+  .buttonsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 15px;
+    @media (max-width: $small) {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+
+    .prepaidButton {
+      @include primary_button;
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      > svg {
+        margin-left: 10px;
+      }
+    }
+    .disabledButton {
+      cursor: not-allowed;
+    }
+  }
+  .concentContainerWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    .concentContainer {
+      display: flex;
+      align-items: flex-start;
+      column-gap: 10px;
+      margin-top: 20px;
+
+      .concentChekcBox {
+        padding: 0;
+        color: $secondary-color;
+      }
+    }
+    .concentDescription {
+      @include fontFSWH($primary-font, 13px, 300, 17px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 300, 15px);
+      }
+    }
+  }
+  .closingStatusMessageContainer {
+    text-align: center;
+    margin-top: 10px;
+    .textStyle {
+      @include fontFSWH($primary-font, 13px, 300, 17px);
+      color: $red;
+      .linkStyle {
+        cursor: pointer;
+        color: $secondary-text;
+        text-decoration: underline;
+        &:focus {
+          color: $primary-color;
+          outline: none;
+        }
+      }
+    }
+  }
+  .excessPaymentMessageContainer {
+    text-align: center;
+    margin: 10px 0px;
+    .excessPaymentAlert {
+      @include fontFSWH($primary-font, 13px, 300, 17px);
+      color: $red;
+    }
+  }
+  .refreshContainer {
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    gap: 10px;
+    .refreshBtn {
+      cursor: pointer;
+    }
+  }
+}
+
+.privacyModalLink {
+  cursor: pointer;
+  color: $tertiary-color;
+  text-decoration: underline;
+  font-weight: 500;
+}

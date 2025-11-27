@@ -1,0 +1,55 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.addLoyaltyClubModalContainer {
+  .innerContainer {
+    max-height: 70vh;
+    height: 100%;
+    overflow-y: auto;
+
+    .addLoyaltyTable {
+      width: 100%;
+    }
+
+    .continueButton {
+      @include primary_button;
+      margin: 0;
+    }
+
+    .continueButtonDisabled {
+      @include primary_button;
+      cursor: not-allowed;
+      margin: 0;
+      opacity: 0.6;
+    }
+  }
+
+  .hr {
+    margin: 10px 0 20px;
+    opacity: 0.5;
+  }
+
+  .headingText {
+    @include fontFSWH($secondary-font, 20px, 400, 24px);
+    color: $primary-text;
+    margin: 0px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 16px, 400, 20px);
+    }
+  }
+
+  .headingTextRelatedOrder {
+    @include fontFSWH($secondary-font, 20px, 400, 24px);
+    color: $primary-text;
+    margin-bottom: 16px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 16px, 400, 20px);
+    }
+  }
+
+  .noRecordFoundText {
+    text-wrap: nowrap;
+  }
+}

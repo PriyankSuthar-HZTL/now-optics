@@ -1,0 +1,16 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.loyaltyClubWrapper {
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    padding: 15px;
+  }
+
+  .iris_table_heading {
+    margin: 0;
+  }
+}

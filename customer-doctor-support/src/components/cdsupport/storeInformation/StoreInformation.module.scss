@@ -1,0 +1,55 @@
+@import "../../../../.././assets/styles/_variables.scss";
+@import "../../../../.././assets/styles/_mixin.scss";
+
+
+
+.contentHeading {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: $black;
+    @include fontFSWH($primary-font, 1.2rem, 600, 19px);
+}
+
+.storeAddress {
+    @include fontFSWH($primary-font, 14px, 400, 19px);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 10px;
+    text-align: left;
+}
+
+.storePhone {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.selectedDay {
+    font-weight: 700;
+}
+
+.icon20 {
+    color: $primary-color !important;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.labOpen {
+    color: $green;
+    font-weight: 700;
+}
+
+.labclose {
+    color: $red;
+    font-weight: 700;
+}
+
+.flexSpaceBetween {
+    display: flex;
+    justify-content: space-between;
+}
+
+.marginLeft5 {
+    margin-left: 5px;
+}

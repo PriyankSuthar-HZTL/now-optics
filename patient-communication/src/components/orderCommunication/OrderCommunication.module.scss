@@ -1,0 +1,21 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.orderCommunicationHeader {
+  display: flex;
+  justify-content: space-between;
+
+  .headerLeft {
+    display: flex;
+  }
+
+  .headerRight {
+    display: flex;
+    margin-left: auto;
+    
+    .addButton {
+      @include primary_button;
+      margin-top: 10px;
+    }
+  }
+}

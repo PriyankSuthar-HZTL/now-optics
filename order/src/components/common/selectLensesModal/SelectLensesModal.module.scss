@@ -1,0 +1,117 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.innerContainer {
+  position: relative;
+  padding: 60px;
+  background-color: $white;
+  border-radius: 5px;
+  max-width: 1000px;
+  width: 60%;
+  border: none;
+  outline: none;
+  @media (max-width: $extra-large) {
+    padding: 40px;
+    width: 70%;
+  }
+  @media (max-width: $large) {
+    padding: 20px;
+    width: 80%;
+  }
+  @media (max-width: $medium) {
+    padding: 40px 20px 20px;
+    width: 95%;
+  }
+
+  span {
+    display: inline-block;
+  }
+
+  .title {
+    @include fontFSWH($primary-font, 26px, 400, 31px);
+    color: $primary-text;
+    text-align: center;
+    width: 100%;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 22px, 400, 26px);
+    }
+    @media (max-width: $medium) {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+    }
+  }
+
+  .cardsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 50px;
+    margin: 40px 0;
+    @media (max-width: $extra-large) {
+      margin: 30px 0;
+      column-gap: 40px;
+    }
+    @media (max-width: $medium) {
+      margin: 20px 0;
+      column-gap: 20px;
+    }
+    @media (max-width: $small) {
+      flex-direction: column;
+      row-gap: 20px;
+      column-gap: 0;
+    }
+  }
+
+  .card {
+    height: 200px;
+    width: 40%;
+    border-radius: 5px;
+    border: 1px solid rgba($secondary-text, 0.2);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    @media (max-width: $medium) {
+      width: 50%;
+    }
+    @media (max-width: $small) {
+      width: 100%;
+      height: auto;
+      padding: 20px;
+    }
+  }
+
+  .cardText {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    color: $primary-text;
+    margin-bottom: 10px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .btnColor {
+    @include primary_button;
+    margin: 0 auto;
+    column-gap: 12px;
+  }
+
+  .continueButton {
+    @include fontFSWH($primary-font, 15px, 300, 18px);
+    color: $primary-text;
+    text-decoration: underline;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 5px;
+    margin-top: 30px;
+  }
+
+  .crossIcon {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,124 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.addressFormContainer {
+  .form {
+    box-sizing: border-box;
+    background-color: $white;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid $grey;
+    @media (max-width: $medium) {
+      padding: 20px;
+    }
+
+    .headingLabel {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+      color: $primary-text;
+      margin-bottom: 15px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .formFields {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 49% 49%;
+      column-gap: 20px;
+      @media (max-width: 768px) {
+        grid-template-columns: 100%;
+        column-gap: 0px;
+      }
+    }
+
+    .checkboxContainer {
+      display: flex;
+      align-items: center;
+      column-gap: 10px;
+      margin-top: 20px;
+      width: fit-content;
+      cursor: pointer;
+
+      span {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .textInput {
+    margin: 0px;
+
+    > div {
+      margin-top: 9px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      height: 45px;
+
+      @media (max-width: $extra-large) {
+        margin-bottom: 5px;
+        height: 36px;
+      }
+    }
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+  }
+
+  .disabled {
+    background-color: $primary-border;
+  }
+
+  .selectCity {
+    margin: 0px;
+
+    > div {
+      height: 45px;
+      border-radius: 10px;
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 400, 22px);
+      font-style: normal;
+      align-items: center;
+      margin-top: 12px;
+      margin-bottom: 10px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 20px);
+        height: 36px;
+        margin-top: 9px;
+        margin-bottom: 4px;
+      }
+    }
+  }
+  .genderErrorText {
+    color: $red;
+  }
+}

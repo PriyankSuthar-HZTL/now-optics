@@ -1,0 +1,50 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.patientTabContainer {
+  .tabScroller {
+    height: 45px;
+  }
+
+  .tabBar {
+    .tabItems {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      padding: 0;
+      min-width: auto;
+      margin: 5px 20px;
+
+      &:nth-child(1) {
+        margin-left: 0;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text !important;
+    }
+  }
+
+  .active {
+    background-color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      height: 1px;
+    }
+  }
+
+  .tabPanel {
+    position: relative;
+  }
+
+  .noPadding {
+    & > div {
+      padding: 0;
+    }
+  }
+}

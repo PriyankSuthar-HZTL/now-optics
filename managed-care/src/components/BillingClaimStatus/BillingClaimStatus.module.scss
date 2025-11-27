@@ -1,0 +1,85 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.billingClaimWrapper {
+  margin-bottom: 50px;
+
+  .billingClaimContainer {
+    @include iris_container;
+    margin-top: 20px;
+
+    .tableContainer {
+      .billingClaimHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 15px;
+        align-items: center;
+
+        .headerLeft {
+          display: flex;
+        }
+
+        .headerRight {
+          .addButton {
+            @include primary_button;
+          }
+
+          .viewDeactivatedStoreCheckBoxLabel {
+            .viewDeactivatedStoreCheckBoxLabelText {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              color: $black;
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+              }
+            }
+
+            @include marginTBLR(0, 0, 0, 40px);
+          }
+
+          .viewDeactivatedStoreCheckBox {
+            color: $tertiary-text;
+          }
+        }
+      }
+
+      .billingClaimBody {
+        .tableCell {
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+
+          .tableHeadBtn {
+            max-width: 35px;
+            min-width: 35px;
+          }
+        }
+
+        th {
+          &:last-child {
+            width: 150px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.actionIconContainer {
+  justify-content: flex-start !important;
+  gap: 10px;
+}
+
+.customSwitchStyle {
+  width: 60px;
+  height: 38px;
+
+  .MuiSwitch-switchBase {
+    top: -2px;
+  }
+}
+
+#actionContainer {
+  padding: 0 0 0 5px;
+}

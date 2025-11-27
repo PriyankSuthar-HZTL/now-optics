@@ -1,0 +1,103 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.pendingRescheduleModalWrapper {
+  @include iris_modal_container;
+  max-width: 1600px;
+  width: 95%;
+
+  @media (max-width: $extra-large) {
+    max-width: 1320px;
+  }
+
+  .pendingRescheduleWrapper {
+    @include marginTBLR(15px, 0px, 0px, 0px);
+
+    @media (max-width: $extra-large) {
+      margin-top: 16px;
+    }
+
+    .storeInfoWrapper {
+      @include displayFlex;
+      @include marginTBLR(7.5px, 15px, 0px, 0px);
+      flex-direction: row;
+      justify-content: flex-start;
+
+      .storeIdWrapper {
+        @include marginTBLR(0px, 0px, 15px, 0px);
+      }
+
+      .changeStoreWrapper {
+        margin-left: 16px;
+
+        .changeStoreButton {
+          @include fontFSWH($secondary-font, 20px, 400, 28px);
+          color: $tertiary-text;
+          text-transform: none;
+        }
+      }
+
+      div > p {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+        color: $tertiary-text;
+        padding: 6px 8px;
+      }
+
+      @media (max-width: $extra-large) {
+        margin-top: 15px;
+        @include marginTBLR(6px, 12px, 0px, 0px);
+
+        .storeIdWrapper {
+          margin-left: 11px;
+        }
+
+        .changeStoreWrapper {
+          margin-left: 13px;
+
+          .changeStoreButton {
+            @include fontFSWH($secondary-font, 16px, 400, 20px);
+          }
+        }
+
+        div > p {
+          @include fontFSWH($secondary-font, 16px, 400, 20px);
+          padding: 5px 10px;
+        }
+      }
+    }
+
+    .pendingRescheduleTableContainer {
+      overflow-y: auto;
+      overflow-x: auto;
+      max-height: 65vh;
+      @media (max-width: $large) {
+        max-height: 50vh;
+      }
+
+      .pendingRescheduleTable {
+        .pendingRescheduleTableBody {
+          .noDataFoundWrapper {
+            text-align: center;
+
+            p {
+              @include fontFSWH($secondary-font, 14px, 400, 18px);
+              color: $primary-text;
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($secondary-font, 12px, 400, 15px);
+              }
+            }
+          }
+          .link {
+            color: $primary-text;
+            text-decoration: underline;
+          }
+        }
+
+        .actionIconButton {
+          padding: 5px;
+        }
+      }
+    }
+  }
+}

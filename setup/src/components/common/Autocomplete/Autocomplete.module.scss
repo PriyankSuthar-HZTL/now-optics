@@ -1,0 +1,65 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.autoCompleteContainer {
+  width: 100%;
+
+  .chips {
+    border: 1px solid $grey;
+    border-radius: 5px;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    color: $grey;
+    background-color: $white;
+    margin-right: 5px;
+  }
+
+  .textInput,
+  input {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    & > div {
+      border-radius: 10px;
+    }
+  }
+
+  li {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .inputLabel {
+    display: flex;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    text-align: left;
+    margin-bottom: 8px;
+
+    & > button {
+      display: flex;
+      top: -10px;
+    }
+  }
+}
+
+.paddingForRoot {
+  & > div > div {
+    padding: 6px !important;
+  }
+}

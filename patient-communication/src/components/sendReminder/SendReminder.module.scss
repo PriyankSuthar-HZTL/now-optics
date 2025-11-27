@@ -1,0 +1,44 @@
+@import "../../../../assets/styles/_variables.scss";
+
+.datePickerContainer {
+  display: flex;
+  gap: 10px;
+}
+
+.rightColumn {
+  display: flex;
+  gap: 10px;
+  margin-left: 80px;
+  margin-top: 6px;
+  border: 1px solid red;
+}
+
+.reminderContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
+}
+
+.addMore {
+  width: 53px;
+  height: 43px;
+  color: $secondary-text;
+  border: 1px solid $tertiary-text;
+  border-radius: 10px;
+  margin-top: 26px;
+  margin-left: 10px;
+}
+
+.brandInput {
+  width: 56px;
+}
+
+.reminderTempContainer {
+  width: 40%;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.mt {
+  margin-top: 10px;
+}

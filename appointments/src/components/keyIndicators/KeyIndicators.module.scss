@@ -1,0 +1,88 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.keyIndicatorsHeading {
+  @include fontFSWH($secondary-font, 24px, 400, 32px);
+  color: $primary-text;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($secondary-font, 20px, 400, 28px);
+  }
+}
+
+.flexBoxWrapper {
+  @include displayFlex;
+  flex-direction: row;
+  flex: auto;
+  justify-content: space-between;
+  column-gap: 56px;
+  @media (max-width: $large) {
+    column-gap: 26px;
+  }
+
+  .timeSlotIndicatorWrapper,
+  .examIndicatorTypeWrapper {
+    max-width: 450px;
+
+    @media (max-width: $extra-large) {
+      max-width: 400px;
+    }
+  }
+
+  .statusIndicatorWrapper {
+    max-width: 600px;
+
+    @media (max-width: $extra-large) {
+      max-width: 520px;
+    }
+  }
+
+  @media screen and (max-width: $medium) {
+    flex-direction: column;
+    row-gap: 28px;
+
+    .timeSlotIndicatorWrapper {
+      max-width: 100%;
+    }
+
+    .examIndicatorTypeWrapper {
+      max-width: 100%;
+    }
+
+    .statusIndicatorWrapper {
+      max-width: 100%;
+    }
+  }
+}
+
+.keyIndicatorsSubHeading {
+  @include fontFSWH($primary-font, 20px, 400, 24px);
+  color: $primary-text;
+  margin-bottom: 15px;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+  }
+}
+
+.keyIndicatorContent {
+  background: $white;
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+  padding: 20px;
+  height: 100%;
+
+  @media (max-width: $extra-large) {
+    padding: 15px;
+  }
+}
+
+.indicatorContainer {
+  @include displayFlex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  & > div {
+    margin-right: 8px;
+  }
+}

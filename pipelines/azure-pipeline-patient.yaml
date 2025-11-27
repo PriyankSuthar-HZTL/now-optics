@@ -1,0 +1,88 @@
+name: Iris-UI-Patient-$(Date:yyyyMMdd)$(Rev:.r)
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'patient/*'
+    exclude:
+      - 'pipelines/*'
+
+pr: none
+
+
+stages:
+- stage: BuildStageDevelopmentPatient
+  displayName: Build Stage Development patient
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'patient'
+        stage: dev
+        dependentProjects:
+          - host
+          - patient
+          - intake
+
+    
+- stage: DeployStageDevelopmentPatient
+  displayName: Deploy Stage Development patient
+  dependsOn: BuildStageDevelopmentPatient
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: dev
+        azureSubscription: 'no-iris-dev-sc'
+        frontend_environment_name: 'no-iris-dev-sc-patient-01'
+        frontend_moduleName: 'patient'
+        resource_group_name: '$(resource_group_name)'
+
+- stage: BuildStageUATPatient
+  displayName: Build Stage UAT patient
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'patient'
+        stage: uat
+        dependentProjects:
+          - host
+          - patient
+          - intake
+
+    
+- stage: DeployStageUATPatient
+  displayName: Deploy Stage UAT patient
+  dependsOn: BuildStageUATPatient
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: uat
+        azureSubscription: 'no-iris-uat-sc'
+        frontend_environment_name: 'no-iris-uat-sc-patient-01'
+        frontend_moduleName: 'patient'
+        resource_group_name: '$(resource_group_name)'

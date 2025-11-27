@@ -1,0 +1,144 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+    .modalTitle {
+      @include fontFSWH($secondary-font, 28px, 400, normal);
+      color: $secondary-color;
+      font-style: normal;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, normal);
+      }
+    }
+  }
+  .modalBody {
+    max-height: 85vh;
+    margin-top: 20px;
+    overflow: auto;
+    .itemWrapper {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      display: flex;
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      .itemTitle {
+        margin-right: 10px;
+      }
+      .itemValue {
+        color: $tertiary-text;
+      }
+    }
+    .modalButtons {
+      display: flex;
+      padding-bottom: 25px;
+      border-bottom: 1px solid $tertiary-text;
+      justify-content: flex-end;
+      .buttonWrapper {
+        margin-top: 30px;
+      }
+
+      .primaryButton {
+        @include primary_button;
+        margin-right: 20px;
+        width: 200px;
+        @media (max-width: $extra-large) {
+          width: 150px;
+        }
+      }
+      .secondaryButton {
+        @include tertiary_button;
+        width: 200px;
+        @media (max-width: $extra-large) {
+          width: 150px;
+        }
+      }
+    }
+    .modalTableSection {
+      margin-top: 10px;
+      position: relative;
+      .excelButtonContainer {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        bottom: 10px;
+        left: 250px;
+        @media (max-width: $extra-large) {
+          bottom: 0;
+          left: 180px;
+        }
+      }
+      .exportExcelButton {
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+      }
+      .textInput {
+        max-width: 300px;
+        width: 100%;
+        margin: auto;
+        input {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding-top: 12px;
+          padding-bottom: 12px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+      .barcodeScanButton {
+        @include primary_button;
+        margin-left: 20px;
+        width: 120px;
+        height: 45px;
+        justify-content: space-between;
+
+        @media (max-width: $extra-large) {
+          width: 100px;
+        }
+      }
+    }
+  }
+}
+.confirmModalWrapper {
+  .confirmModalHeader {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .confirmContent {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    text-align: center;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .confirmModalButtons {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    .yesButton {
+      @include primary_button;
+      margin-right: 16px;
+    }
+    .noButton {
+      @include tertiary_button;
+    }
+  }
+}

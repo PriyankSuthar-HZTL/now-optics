@@ -1,0 +1,45 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.tableContainer {
+  padding-top: 10px;
+
+  .editableCell {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+
+    .editIcons {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+  }
+
+  .textInput {
+    margin: auto;
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding: 8.5px 8px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $tertiary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+}

@@ -1,0 +1,25 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.selectInput {
+  width: 100%;
+  border: none !important;
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+  }
+
+  fieldset {
+    border-radius: 10px;
+  }
+}
+
+.menuStyle {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  .oldPrice {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    color: $secondary-text;
+    text-decoration: line-through;
+  }
+}

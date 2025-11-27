@@ -1,0 +1,88 @@
+name: Iris-UI-Setup-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'setup/*'
+    exclude:
+      - 'pipelines/*'
+      - 'test/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-uat-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'setup'
+      stage: uat
+      dependentProjects:
+          - host
+          - setup
+          
+ 
+
+ - template: ../shared/stage-test-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      projectPath: 'setup'
+      stage: 'uat'
+     
+
+ - template: ../shared/stage-deploy-app.yml
+   parameters :
+        serviceConnection: 'no-iris-uat-sc'
+        agentName: 'no-iris-uat-pool'
+        resourceGroupName: 'no-iris-web-uat-sc-rg'
+        environmentName: 'no-iris-uat-sc-setup-01'
+        stage: 'uat'
+        sourceSlotName: 'staging'
+        destSlotName: 'production'
+        moduleName: 'setup'
+        notifyUsers: 'pnaik@nowoptics.com'
+        applicationSettings: |
+            [
+              {
+                "name": "APPINSIGHTS_INSTRUMENTATIONKEY",
+                "value": "$(appinsights_instrumentationkey)",
+                "slotSetting": false
+              },
+              {
+                "name": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+                "value": "$(applicationinsights_connection_string)",
+                "slotSetting": false
+              },
+              {
+                "name": "ApplicationInsightsAgent_EXTENSION_VERSION",
+                "value": "$(applicationinsightsagent_extension_version)",
+                "slotSetting": false
+              },              
+              {
+                "name": "WEBSITE_ENABLE_SYNC_UPDATE_SITE",
+                "value": "true",
+                "slotSetting": false
+              },
+              {
+                "name": "WEBSITE_NODE_DEFAULT_VERSION",
+                "value": "$(website_node_default_version)",
+                "slotSetting": false
+              },
+              {
+                "name": "XDT_MicrosoftApplicationInsights_Mode",
+                "value": "default",
+                "slotSetting": false
+              },
+              {
+                "name": "XDT_MicrosoftApplicationInsights_NodeJS",
+                "value": "1",
+                "slotSetting": false
+              }
+            ] 

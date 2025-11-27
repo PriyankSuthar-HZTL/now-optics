@@ -1,0 +1,172 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.doctorConsultationWrapper {
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 0;
+  min-height: 50vh;
+
+  @media (max-width: 768px) {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    .desktopContent {
+      display: none !important;
+    }
+
+    .mobileContent {
+      display: block !important;
+    }
+  }
+
+  .desktopContent {
+    display: block;
+  }
+
+  .mobileContent {
+    display: none;
+  }
+
+  .doctorConsultationContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @media (max-width: 768px) {
+      gap: 15px;
+    }
+  }
+
+  .logo {
+    display: flex;
+    justify-content: right;
+    margin-right: 60px;
+    margin-bottom: 40px;
+  }
+
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 0 20px;
+
+    @media (max-width: 768px) {
+      display: grid;
+      gap: 15px;
+    }
+  }
+
+  .leftImage {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rightContainer {
+    width: 60%;
+
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+  }
+
+  .doctorConsultationContainer > * {
+    flex: 1 1 50%;
+  }
+
+  .doctorConsultationRightSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    @media (max-width: 768px) {
+      gap: 15px;
+    }
+  }
+
+  .selectInput {
+    display: block;
+    width: 70%;
+  }
+
+  .boldText {
+    font-size: 1.25rem;
+  }
+
+  .centerText {
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    p {
+      margin-left: 20px;
+    }
+  }
+}
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .modalBorder {
+    border-bottom: 1px solid $tertiary-text;
+  }
+
+  .modalBody {
+    padding-top: 3px;
+
+    .externalLink {
+      text-decoration: none;
+      color: $secondary-color;
+    }
+
+    .updateBtn {
+      @include primary_button;
+      margin-top: 20px;
+
+      @media (max-width: $extra-large) {
+        margin-top: 10px;
+      }
+    }
+
+    .buttonContainer {
+      display: flex;
+      justify-content: center;
+    }
+
+    .btnContainer {
+      @media (max-width: $medium) {
+        display: flex;
+        justify-content: center;
+      }
+
+      display: none;
+    }
+  }
+}

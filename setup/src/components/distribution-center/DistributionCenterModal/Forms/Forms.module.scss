@@ -1,0 +1,85 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.formsBody {
+  .formsHeader {
+    position: relative;
+    display: flex;
+    .heading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+      margin-top: 10px;
+    }
+    .expandIcon {
+      margin-left: auto;
+    }
+    &::after {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 1px;
+      bottom: -4px;
+      left: -2px;
+      background-color: $primary-border;
+    }
+  }
+  .formInputInformation {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 16px;
+    column-gap: 32px;
+
+    .fieldWrapper {
+      .label {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 15px);
+        }
+      }
+
+      .formInputGridItem {
+        border: 1px solid $grey;
+        border-radius: 10px;
+        box-sizing: border-box;
+        margin-top: 8px;
+        height: 45px;
+
+        @media (max-width: $extra-large) {
+          height: 36px;
+          font-size: 12px;
+        }
+      }
+
+      .disabled {
+        background-color: $primary-border;
+      }
+      .error {
+        @include fontFSWH($primary-font, 14px, 400, 16px);
+        color: $red;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 11px, 400, 13px);
+        }
+      }
+    }
+    .checkBoxWrapper {
+      @include displayFlex;
+      .checkBoxLabel {
+        @media (max-width: $extra-large) {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}
+
+.formActionContainer {
+  padding-top: 10px;
+  .updateBtn {
+    @include primary_button;
+  }
+}

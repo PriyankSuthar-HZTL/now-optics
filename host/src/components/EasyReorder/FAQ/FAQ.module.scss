@@ -1,0 +1,96 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.wrapper {
+  @include iris_container;
+  padding: 0;
+}
+
+.faqContainer {
+  background: $white 0% 0% no-repeat padding-box;
+  box-shadow: 0px 3px 6px rgba($black, 0.29);
+  border-radius: 8px;
+}
+
+.paragraph {
+  text-align: left;
+  font: normal normal normal 16px/21px $primary-font;
+  letter-spacing: 0.06px;
+  color: $secondary-text;
+
+  .bold {
+    font: normal normal 600 16px/21px $primary-font;
+
+    @media screen and (max-width: 600px) {
+      font: normal normal 600 15px/21px $primary-font;
+    }
+  }
+  .link {
+    text-decoration: underline;
+    color: $primary-color;
+    cursor: pointer;
+  }
+
+  @media screen and (max-width: 600px) {
+    font: normal normal normal 15px/21px $primary-font;
+  }
+}
+
+.list {
+  padding: 0 1.2rem;
+  li::marker {
+    font-size: 0.55rem;
+  }
+}
+
+.question {
+  text-align: left;
+  font: normal normal 600 16px/29px $primary-font;
+  letter-spacing: 0px;
+  color: $secondary-text;
+
+  @media screen and (max-width: 600px) {
+    font: normal normal 600 15px/18px $primary-font;
+  }
+}
+
+.plusminus {
+  width: 31px;
+  height: 31px;
+  border: 3px solid $primary-color;
+  border-radius: 100%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  &.plus::before {
+    content: "+";
+    color: $primary-color;
+    font-size: 2rem;
+    font-weight: 400;
+
+    @media screen and (max-width: 600px) {
+      font-size: 1.3rem;
+    }
+  }
+
+  &.minus::after {
+    content: "-";
+    color: $primary-color;
+    font-size: 4rem;
+    font-weight: 300;
+    transform: translateY(-2px);
+
+    @media screen and (max-width: 600px) {
+      font-size: 2.5rem;
+      transform: translateY(-1px);
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    border: 2px solid $primary-color;
+    width: 19px;
+    height: 19px;
+  }
+}

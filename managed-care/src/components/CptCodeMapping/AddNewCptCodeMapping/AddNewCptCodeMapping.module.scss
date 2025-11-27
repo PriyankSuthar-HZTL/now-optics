@@ -1,0 +1,103 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid $primary-border;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+  .modalHeading {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    @media (max-width: 768px) {
+      padding-left: 10px;
+    }
+  }
+}
+.formGroup {
+  overflow-y: auto;
+  height: 100%;
+  max-height: 65vh;
+  @media (max-width: 768px) {
+    padding-left: 10px;
+    max-height: 60vh;
+  }
+
+  .inputLabel {
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    color: $black;
+    padding-top: 10px;
+    padding-bottom: 15px;
+  }
+  .textInput {
+    margin: auto;
+    input {
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+    }
+    label {
+      color: $tertiary-text;
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+    }
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $primary-border;
+    }
+  }
+}
+.addBtn {
+  margin-top: 20px;
+  background-color: $tertiary-text;
+  color: $black;
+  width: 200px;
+  border-radius: 10px;
+  @media (max-width: 768px) {
+    margin-left: 10px;
+  }
+}
+
+.formRowContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+  }
+  .formFieldContainer {
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .checkBoxLabel {
+      width: 100%;
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        color: $black;
+      }
+    }
+    .checkBox {
+      color: $tertiary-text;
+    }
+  }
+  .selectInput {
+    width: 100%;
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $primary-border;
+    }
+  }
+  .multipleSelectInput {
+    width: 100%;
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $primary-border;
+    }
+  }
+}
+
+.errorHelperText {
+  color: $red;
+  margin-left: 14px;
+}

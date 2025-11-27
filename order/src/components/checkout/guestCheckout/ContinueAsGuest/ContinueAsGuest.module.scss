@@ -1,0 +1,35 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.continueAsGuest {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  border: 1px solid $primary-border;
+  border-radius: 8px;
+  background-color: $white;
+
+  .details {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .secondPara {
+    margin-top: 8px;
+  }
+
+  .rightArrowImage {
+    margin-left: 16px;
+  }
+
+  .continueAsGuestButton {
+    @include primary_button;
+    margin: 16px 0;
+    width: max-content;
+    > svg {
+      margin-left: 10px;
+    }
+  }
+}

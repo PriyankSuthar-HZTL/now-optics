@@ -1,0 +1,12 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.button {
+  border-radius: 14px;
+  background-color: $tertiary-text;
+  cursor: pointer;
+  color: $black;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  @include fontFSWH($primary-font, 16px, 400, 19px);
+}

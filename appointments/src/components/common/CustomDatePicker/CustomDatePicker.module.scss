@@ -1,0 +1,65 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.customDatePickerComponentWrapper {
+  @include displayFlex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  .prevButtonWrapper {
+    margin-right: 124px;
+    @media (max-width: $extra-large) {
+      margin-right: 100px;
+    }
+  }
+  .nextButtonWrapper {
+    margin-left: 124px;
+    @media (max-width: $extra-large) {
+      margin-left: 100px;
+    }
+  }
+  .datePickerOuterWrapper {
+    @include displayFlex;
+    flex-direction: row;
+    align-items: center;
+    .todayButtonWrapper {
+      .todayButton {
+        @include fontFSWH($secondary-font, 24px, 400, 32px);
+        color: $tertiary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 19px, 400, 26px);
+        }
+      }
+    }
+
+    .datePickerWrapper {
+      .datePicker {
+        div {
+          input {
+            @include fontFSWH($primary-font, 20px, 400, 24px);
+            color: $primary-text;
+            min-width: 320px;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 16px, 400, 19px);
+              min-width: 240px;
+            }
+          }
+          div {
+            @include marginTBLR(0px, 0px, 0px, 0px);
+            button {
+              @include paddingTBLR(8px, 8px, 5px, 5px);
+              @media (max-width: $extra-large) {
+                @include paddingTBLR(6px, 6px, 4px, 4px);
+              }
+            }
+          }
+          fieldset {
+            border-width: 2px !important;
+            border-color: transparent;
+          }
+        }
+      }
+    }
+  }
+}

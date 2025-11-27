@@ -1,0 +1,152 @@
+@import "../../../../assets/styles/variables.scss";
+@import "../../../../assets/styles/mixin.scss";
+
+.wrapper {
+  position: relative;
+  background-color: $white;
+
+  .contentArea {
+    margin-bottom: 6rem;
+    @media screen and (max-width: 768px) {
+      margin-bottom: 3rem;
+    }
+
+    a {
+      text-decoration: underline;
+      font-family: inherit;
+      color: $tertiary-color;
+    }
+
+    .redirect {
+      @include secondary_button;
+      min-width: 319px;
+      padding-top: 8px !important;
+      padding-bottom: 8px !important;
+      font: normal normal 500 16px/21px $primary-font;
+      letter-spacing: 0.8px;
+      border: 2px solid $primary-color !important;
+      border-radius: 20px;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+
+      .spinner {
+        max-height: 16px;
+        svg {
+          color: $primary-color;
+        }
+      }
+
+      &:hover {
+        .spinner {
+          svg {
+            color: $white;
+          }
+        }
+      }
+    }
+
+    .container {
+      @include iris_container;
+      color: var(--secondary-color);
+      margin: 2rem auto;
+
+      [data-apply-shadow] {
+        box-shadow: 0px 3px 6px rgba($black, 0.29);
+        border-radius: 25px;
+        padding: 3rem;
+        @media screen and (max-width: 768px) {
+          padding: 1rem;
+        }
+      }
+
+      h1 {
+        margin-top: 4rem;
+        margin-bottom: 2rem;
+        font: normal normal 600 50px/46px $secondary-font;
+        letter-spacing: 0px;
+
+        @media screen and (max-width: 768px) {
+          font: normal normal 600 35px/35px $secondary-font;
+        }
+      }
+
+      p {
+        font: normal normal normal 16px/24px $primary-font;
+        letter-spacing: 0px;
+
+        @media screen and (max-width: 768px) {
+          font: normal normal normal 15px/23px $primary-font;
+        }
+      }
+    }
+  }
+}
+
+.modalContainer {
+  .closeButton {
+    @include base_button;
+    padding: 0 !important;
+    background: none !important;
+    cursor: pointer;
+  }
+
+  .heading {
+    h2 {
+      @include fontFSWH($primary-font, 28px, 600, normal);
+      color: $black;
+
+      @media screen and (max-width: $medium) {
+        @include fontFSWH($primary-font, 24px, 600, normal);
+      }
+    }
+  }
+
+  p {
+    @include fontFSWH($primary-font, 14px, 500, normal);
+    color: $footer-gray;
+
+    strong {
+      font-weight: 600;
+    }
+  }
+
+  .storeContainer {
+    border: 1px solid $footer-gray;
+    border-radius: 8px;
+    max-height: 180px;
+    overflow: auto;
+    margin: 24px 0;
+
+    .store {
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+
+      p {
+        margin: 0;
+        strong {
+          color: $black;
+        }
+      }
+      &.active,
+      &:hover {
+        background-color: $grey;
+      }
+    }
+  }
+
+  .primaryButton {
+    @include primary_button;
+    cursor: pointer;
+  }
+  .secondaryButton {
+    @include secondary_button;
+    cursor: pointer;
+  }
+  .tertiaryButton {
+    @include tertiary_button;
+    cursor: pointer;
+  }
+}

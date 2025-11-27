@@ -1,0 +1,32 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.circularBar {
+  .title {
+    margin-top: 12px;
+    color: $black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .value {
+    color: $black;
+    @include fontFSWH($primary-font, 36px, 400, 44px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 26px, 400, 34px);
+    }
+    @media (max-width: $large) {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+    }
+  }
+}

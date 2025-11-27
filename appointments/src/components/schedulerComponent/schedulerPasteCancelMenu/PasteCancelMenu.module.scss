@@ -1,0 +1,43 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.cancelRescheduleMenu {
+  div {
+    border: 1px solid $primary-border;
+    border-radius: 10px;
+  }
+
+  div > ul {
+    padding: 10px;
+    width: 150px;
+    background: $white;
+
+    li {
+      padding: 10px 15px;
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+
+      span:nth-child(2) {
+        padding-top: 2px;
+      }
+
+      img {
+        margin-left: 15.2px;
+      }
+    }
+
+    li:hover {
+      color: $primary-text;
+    }
+
+    .changeStatusMenuItem {
+      @include displayFlex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+  }
+}

@@ -1,0 +1,108 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  @include iris_modal_container;
+  max-width: 960px;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  .tableWrapper {
+    overflow-y: auto;
+
+    .table {
+      table-layout: fixed;
+      min-width: 500px;
+    }
+  }
+
+  .noteStyle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+    margin-top: 16px;
+  }
+
+  .noteFieldStyle {
+    margin-top: 10px;
+  }
+
+  .dateTimeInput {
+    width: 100%;
+  }
+
+  .fieldWrapper {
+    margin-top: 0;
+  }
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+  }
+
+  .addCommentNoteButton {
+    @include primary_button;
+    margin-top: 20px;
+  }
+
+  .modalContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-bottom: 8px;
+
+    .fieldWrapper {
+      width: 100%;
+      margin-top: 18px;
+    }
+
+    .line {
+      margin-top: 32px;
+      width: 100%;
+    }
+
+    .lineColor {
+      border-color: $tertiary-text;
+    }
+
+    .label {
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+    }
+
+    .submitButton {
+      @include primary_button;
+      margin-top: 20px;
+    }
+
+    .textField {
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      box-sizing: border-box;
+      margin-top: 8px;
+    }
+  }
+
+  .disabled {
+    background: $primary-border;
+
+    div {
+      -webkit-text-fill-color: inherit;
+      color: $secondary-text;
+    }
+  }
+}

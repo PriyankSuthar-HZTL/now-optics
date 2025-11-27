@@ -1,0 +1,79 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.pageHeadingSection {
+  display: flex;
+  justify-content: space-between;
+
+  .addButton {
+    @include primary_button;
+    min-height: 42px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      min-height: 36px;
+    }
+  }
+
+  .selectInput {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    border-radius: 10px !important;
+    border: 1px solid $secondary-text;
+    background-color: $white;
+    color: $tertiary-text;
+    height: 36px;
+    margin-right: 20px;
+    padding: 10px 0 !important;
+    width: max-content;
+    min-height: 42px;
+
+    &:hover {
+      background: $white;
+      transition: none;
+    }
+
+    & > div {
+      display: flex;
+      align-items: center;
+    }
+
+    & > fieldset {
+      border-color: transparent !important;
+    }
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      min-height: 36px;
+    }
+  }
+
+  .viewNotesOptions {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+}
+
+.pageHeadingItems {
+  align-items: center;
+  align-self: center;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.headingIcon {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.iconStyle {
+  cursor: pointer;
+}
+
+.actionIcon {
+  display: flex;
+  justify-content: flex-start !important;
+  column-gap: 12px;
+}

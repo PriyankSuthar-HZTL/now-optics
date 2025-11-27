@@ -1,0 +1,13 @@
+@import "../../../../../assets/styles/_mixin.scss";
+
+.authOuterWrapper {
+  background-color: $primary-border;
+  .authContainer {
+    @include iris_container;
+    display: flex;
+    justify-content: center;
+    @media (max-width: 1024px) {
+      flex-direction: column-reverse;
+    }
+  }
+}

@@ -1,0 +1,31 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.permissionModalWrapper {
+  .headingWrapper {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 5px;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .subHeadingText {
+    @include fontFSWH($primary-font, 24px, 400, 30px);
+    margin-top: 15px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 20px, 400, 25px);
+      margin: 10px 0;
+    }
+
+    color: $black;
+  }
+}

@@ -1,0 +1,92 @@
+@import "../../../../../../assets/styles/_variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.cancelReorderModalContainer {
+  min-height: 300px;
+
+  .headingwrapper {
+    display: flex;
+    flex-direction: column;
+
+    .headingText {
+      @include fontFSWH($primary-font, 24px, 500, 28px);
+      color: $secondary-color;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 20px, 500, 24px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      justify-content: flex-end;
+      width: 100%;
+
+      .crossIcon {
+        cursor: pointer;
+      }
+    }
+  }
+
+  .listStyle {
+    margin: 10px 25px 40px;
+    .listItem {
+      margin-top: 10px;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .selectContainer {
+    .reasonText {
+      @include fontFSWH($primary-font, 24px, 500, 28px);
+      color: $secondary-color;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 20px, 500, 24px);
+      }
+    }
+
+    .selectSection {
+      > label {
+        padding-top: 4px;
+      }
+
+      > div {
+        margin-top: 9px;
+        height: 45px;
+        border-radius: 10px;
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        align-items: center;
+        padding-top: 4px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+          height: 36px;
+        }
+      }
+    }
+  }
+
+  .cancelBtnContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    .cancelBtn {
+      @include primary_button;
+    }
+  }
+}

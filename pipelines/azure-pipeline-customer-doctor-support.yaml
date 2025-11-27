@@ -1,0 +1,90 @@
+name: Iris-UI-CUST_DOCTOR_SUPPORT-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'customer-doctor-support/*'
+    exclude:
+      - 'pipelines/*'
+
+
+pr: none
+
+
+stages:
+- stage: BuildStageDevelopmentCUST_DOCTOR_SUPPORT
+  displayName: Build Stage Development CUST_DOCTOR_SUPPORT
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'customer-doctor-support'
+        stage: dev
+        dependentProjects:
+          - host
+          - customer-doctor-support
+          - appointments
+
+    
+- stage: DeployStageDevelopmentCUST_DOCTOR_SUPPORT
+  displayName: Deploy Stage Development CUST_DOCTOR_SUPPORT
+  dependsOn: BuildStageDevelopmentCUST_DOCTOR_SUPPORT
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: dev
+        azureSubscription: 'no-iris-dev-sc'
+        frontend_environment_name: 'no-iris-dev-sc-customerdoctorsupport-01'
+        frontend_moduleName: 'customer-doctor-support'
+        resource_group_name: '$(resource_group_name)'
+
+- stage: BuildStageUATCUST_DOCTOR_SUPPORT
+  displayName: Build Stage UAT CUST_DOCTOR_SUPPORT
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'customer-doctor-support'
+        stage: uat
+        dependentProjects:
+          - host
+          - customer-doctor-support
+          - appointments
+
+    
+- stage: DeployStageUATCUST_DOCTOR_SUPPORT
+  displayName: Deploy Stage UAT CUST_DOCTOR_SUPPORT
+  dependsOn: BuildStageUATCUST_DOCTOR_SUPPORT
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: uat
+        azureSubscription: 'no-iris-uat-sc'
+        frontend_environment_name: 'no-iris-uat-sc-customerdoctorsupport-01'
+        frontend_moduleName: 'customer-doctor-support'
+        resource_group_name: '$(resource_group_name)'

@@ -1,0 +1,56 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 20px;
+  @include iris_modal_container;
+  background-color: $white;
+  border-radius: 10px;
+}
+
+.unholdLink {
+  margin-left: 24px;
+  cursor: pointer;
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+  color: $black;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 16px);
+  }
+
+  &:hover {
+    color: $primary-color;
+  }
+}
+
+.modalHeader {
+  width: 100%;
+  @include flex(center, space-between, row);
+  margin-bottom: 10px;
+  & > h4 {
+    @include fontFSWH($primary-font, 20px, 500, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 500, 16px);
+    }
+  }
+}
+
+.dateFilterInputs {
+  margin-bottom: 16px;
+  @include flex(flex-end, flex-start, row);
+  & label {
+    margin-bottom: 5px;
+  }
+  & > * {
+    margin-right: 10px;
+  }
+  & > button {
+    cursor: pointer;
+    @include primary_button;
+    margin-left: 16px;
+    align-self: center;
+  }
+}

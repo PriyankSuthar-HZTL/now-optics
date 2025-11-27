@@ -1,0 +1,69 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.imageContainer {
+  height: auto;
+  position: relative;
+  width: 100%;
+
+  .borderRadius {
+    border-radius: 1rem;
+  }
+
+  & .image {
+    align-items: center;
+    justify-content: center;
+    @include displayFlex;
+  }
+
+  .categoryBtn {
+    @include secondary_button;
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    background-color: white;
+    min-width: 150px;
+
+    span {
+      z-index: 2;
+    }
+  }
+
+  .categoryBtn::before {
+    z-index: 1 !important;
+  }
+
+  .disclaimerBtnBig {
+    @include primary_link;
+    position: absolute;
+    bottom: 30px;
+    left: 15px;
+    color: white;
+    margin-bottom: 10px !important;
+    font-size: 20px;
+    line-height: 25px;
+    max-width: calc(100% - 30px);
+  }
+  .disclaimerBtn {
+    @include primary_link;
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    color: white;
+    margin-bottom: 10px !important;
+  }
+}
+
+.popperContainer {
+  z-index: 10;
+  max-width: $extra-large;
+  .popperBox {
+    margin-left: 53%;
+    width: 43%;
+
+    @media screen and (max-width: $medium) {
+      margin-left: 5%;
+      width: 90%;
+    }
+  }
+}

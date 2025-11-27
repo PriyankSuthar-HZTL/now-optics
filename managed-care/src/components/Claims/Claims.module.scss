@@ -1,0 +1,115 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.claimsWrapper {
+  margin-bottom: 50px;
+
+  .selectInput {
+    width: 100%;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $black;
+
+    div {
+      display: flex;
+      align-items: center;
+      padding: 10px 15px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+
+  .claimsContainer {
+    @include iris_container;
+    margin-top: 20px;
+
+    .tableContainer {
+      .claimsHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 15px;
+
+        .headerLeft {
+          display: flex;
+
+          .claimsHeading {
+            @include fontFSWH($primary-font, 28px, 400, 38px);
+          }
+        }
+
+        .headerRight {
+          .exportToExcelButton {
+            @include primary_button;
+            margin-right: 10px;
+          }
+
+          .showRefundedOrdersCheckBoxLabel {
+            .showRefundedOrdersCheckBoxLabelText {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              color: $secondary-text;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .claimsTableTextIconWrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+
+    .claimsTableHeadIcon {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+
+  .claimIdContainer,
+  .patientIdContainer {
+    cursor: pointer;
+    color: $primary-color !important;
+    &:hover {
+      color: $primary-color !important;
+    }
+  }
+
+  .claimsActionButtonContainer {
+    display: flex;
+    justify-content: center;
+
+    .claimsActionButton {
+      min-width: 20px;
+      padding: 10px;
+    }
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  .customTableSortLabel > svg {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.menuItem {
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+  color: $black;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

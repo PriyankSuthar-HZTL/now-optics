@@ -1,0 +1,63 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $primary-border;
+    padding-bottom: 10px;
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .claimDetailsWrapper {
+    @media (max-width: 1700px) {
+      padding: 0 4px;
+    }
+    @media (max-width: 768px) {
+      padding: 0;
+    }
+    .claimDeatilsHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $secondary-text;
+      width: fit-content;
+      border-bottom: 1px solid;
+      padding: 5px;
+      margin: 10px 10px 10px 0px;
+    }
+    .claimDetailsContainer {
+      @include iris_container;
+      padding: 0px;
+      .tableContainer {
+        border: 1px solid $primary-border;
+        border-radius: 10px;
+        color: $secondary-text;
+        @media (max-width: $extra-large) {
+          padding: 20px;
+        }
+        padding: 30px;
+      }
+      th {
+        padding: 10px;
+      }
+    }
+
+    .claimsDetailsTableTextIconWrapper {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      align-items: center;
+
+      .claimsDetailsTableHeadIcon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+  }
+}

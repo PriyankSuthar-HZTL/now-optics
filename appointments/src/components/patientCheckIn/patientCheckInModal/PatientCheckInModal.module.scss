@@ -1,0 +1,134 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.patientCheckInModalWrapper {
+  @include iris_modal_container;
+  max-width: 80%;
+  .patientCheckInTableWrapper {
+    @include marginTBLR(18px, 0px, 0px, 0px);
+    .patientCheckInTableContainer {
+      overflow-y: auto;
+      overflow-x: auto;
+      max-height: 70vh;
+      @media (max-width: $large) {
+        max-height: 50vh;
+      }
+      .patientCheckInTable {
+        .patientCheckInTableBody {
+          .textCenter {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          }
+
+          .editIconButton {
+            svg {
+              width: 15px;
+              height: 14px;
+              @media (max-width: $extra-large) {
+                width: 12px;
+                height: 11px;
+              }
+            }
+          }
+
+          .intakeFormActionButton {
+            color: inherit;
+            font-weight: inherit;
+            line-height: inherit;
+            text-decoration: underline;
+            text-transform: none;
+            font-size: inherit;
+          }
+          .noDataFoundWrapper {
+            text-align: center;
+            p {
+              @include fontFSWH($secondary-font, 14px, 400, 16px);
+              color: $primary-text;
+            }
+          }
+          .secondaryTextColor {
+            color: $tertiary-text;
+          }
+
+          .justifyCenter {
+            justify-content: center;
+          }
+          .justifyStart {
+            justify-content: flex-start;
+          }
+          .activeRow {
+            background: $white;
+          }
+          .link {
+            color: $primary-text;
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+.changeStatusMenu {
+  div > ul {
+    background: $white;
+    width: 280px;
+    @include paddingTBLR(20px, 20px, 20px, 20px);
+    @media (max-width: $extra-large) {
+      width: 230px;
+      @include paddingTBLR(16px, 16px, 16px, 16px);
+    }
+
+    .changeStatusHeading {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      @include paddingTBLR(0px, 9px, 0px, 0px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 17px);
+        @include paddingTBLR(0px, 7px, 0px, 0px);
+      }
+    }
+
+    .changeStatusButtonWrapper {
+      @include displayFlex;
+      @include paddingTBLR(18px, 0px, 0px, 0px);
+      justify-content: space-between;
+      @media (max-width: $extra-large) {
+        @include paddingTBLR(15px, 0p, 0px, 0px);
+      }
+      .updateButton {
+        @include primary_button;
+      }
+      .cancelButton {
+        @include tertiary_button;
+      }
+    }
+
+    .radioButtonFormControl {
+      @include marginTBLR(0px, 0px, 0px, 0px);
+      svg {
+        width: 24px;
+        height: 24px;
+        fill: $secondary-text;
+        @media (max-width: $extra-large) {
+          width: 20px;
+          height: 20px;
+        }
+      }
+      span:nth-child(2) {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+        }
+      }
+    }
+  }
+}
+
+.changeStatusMenu > div {
+  margin-left: 1px;
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+  box-shadow: none;
+}

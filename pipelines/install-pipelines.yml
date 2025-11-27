@@ -1,0 +1,54 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+schedules:
+- cron: "* */1 * * *"
+  displayName: Every 30 mins
+  branches:
+   include:
+    - main
+
+stages:
+- stage: InstallDevDependencies
+  displayName: Install Dev Dependencies
+  variables:
+    - group: 'IRIS-Frontend-DEV-VG'
+    - group: 'IRIS-Frontend-UAT-VG'
+    - name: npm_cache_hit
+      value:  'false'
+    - name: npm_config_cache
+      value: '$(Pipeline.Workspace)/.npm'
+    - name: dependentProjects
+      value:  host, patient, home, intake, appointments, order, customer-doctor-support, managed-care, patient-communication, patient
+        
+ 
+  jobs: 
+    - job: "InstallDev"
+      pool:
+       name: "no-iris-dev-pool"
+      steps:  
+        - checkout: self
+          clean: false
+
+        - task: NodeTool@0
+          inputs:
+              versionSpec:  '$(nodeVersion)'
+          displayName: 'Install Node.js'
+
+        - ${{ each value in split(variables.dependentProjects, ', ') }}:
+
+          - task: Cache@2
+            displayName: Cache npm
+            inputs:
+              key: 'npm | "$(Agent.OS)" | $(Build.SourcesDirectory)/${{ value }}/package.json'
+              path: $(npm_config_cache)
+              restoreKeys: |
+                npm | "$(Agent.OS)"
+              cacheHitVar: $(npm_cache_hit) 
+          - task: Npm@1
+            displayName: 'Installing packages for ${{ value }}'
+            inputs:
+              command: 'install'
+              workingDir: '$(Build.SourcesDirectory)/${{ value }}'

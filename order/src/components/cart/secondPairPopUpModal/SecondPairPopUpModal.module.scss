@@ -1,0 +1,22 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.modalContainer {
+  padding: 10px;
+  .closeIconWrapper {
+    display: flex;
+    justify-content: flex-end;
+
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+
+  .buttonContainer {
+    margin-bottom: 20px;
+    .useLoyaltyBenefitButton {
+      @include primary_button;
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,86 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.formWrapper {
+  .formGroup {
+    overflow-y: auto;
+    height: 100%;
+    margin: 10px;
+    .formFieldColBoxContainer {
+      border: 1px solid $primary-border;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 10px;
+      .boxContainerHeading {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+        padding-bottom: 10px;
+      }
+    }
+    .formItem {
+      .datePicker {
+        min-width: 175px;
+        & > div {
+          padding: 0px 20px 0px 0px;
+        }
+      }
+      .inputLabel {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+        color: $black;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+      .textField {
+        width: 100%;
+        margin: auto;
+        input {
+          min-width: 50px;
+          padding: 10px 15px;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+      .selectInput {
+        width: 100%;
+        @include fontFSWH($primary-font, 16px, 400, 18px);
+        color: $black;
+
+        div {
+          display: flex;
+          align-items: center;
+          padding: 10px 15px;
+          @include fontFSWH($primary-font, 16px, 400, 18px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+    }
+  }
+  .updateBtn {
+    @include primary_button;
+    margin-right: 15px;
+    margin-bottom: 100px;
+  }
+}

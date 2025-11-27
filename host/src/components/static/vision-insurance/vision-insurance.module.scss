@@ -1,0 +1,42 @@
+@use "../../../../../assets/styles/variables" as vars;
+@use "../../../../../assets/styles/mixin" as mi;
+
+.banner {
+  &-title {
+    width: clamp(6ch, 40vw, 20ch);
+  }
+
+  &-subtitle {
+    margin-top: 0.5rem;
+    width: clamp(10ch, 100%, 20ch);
+
+    @include mi.responsive("large") {
+      margin-top: unset;
+    }
+  }
+}
+
+.container {
+  @include mi.article-container;
+
+  .insurance-faq-img {
+    width: 100%;
+  }
+
+  .insurance-plans-headline {
+    margin-bottom: 1rem;
+  }
+
+  .posts {
+    display: grid;
+    gap: 2rem;
+  }
+
+  .section-limiter-spacing {
+    margin-block: 1.5rem;
+
+    @include mi.responsive("medium") {
+      margin-block: 2rem;
+    }
+  }
+}

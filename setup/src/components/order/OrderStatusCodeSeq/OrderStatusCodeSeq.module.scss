@@ -1,0 +1,48 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.storeContainer {
+  .storeHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    align-items: center;
+
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+
+      .viewDeactivatedStoreCheckBoxLabel {
+        .viewDeactivatedStoreCheckBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+
+      .viewDeactivatedStoreCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+    padding-right: 5px;
+  }
+}

@@ -1,0 +1,256 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.list {
+  width: 100%;
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 32px;
+  row-gap: 51px;
+  @media screen and (max-width: $small) {
+    row-gap: 30px;
+  }
+
+  @media screen and (max-width: 1400px) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  }
+}
+
+.productContainer {
+  @include iris_container;
+
+  @media screen and (max-width: $small) {
+    width: 100%;
+  }
+}
+
+.productGridPadding {
+  padding: 0px 20px;
+
+  @media screen and (max-width: $small) {
+    padding: 0px 0px;
+  }
+}
+
+.productWrapper {
+  width: 100%;
+  margin: 20px auto;
+
+  .imageWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    .likeIcon {
+      position: absolute;
+      top: -20px;
+      right: -1px;
+    }
+
+    .limitedStockIcon {
+      position: absolute;
+      top: 19px;
+      right: 42px;
+    }
+  }
+
+  .productImageStyle {
+    width: 100%;
+    height: 150px;
+
+    .productImage {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+    }
+  }
+
+  .product {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding-bottom: 40px;
+
+    @media screen and (max-width: $medium) {
+      padding-bottom: 10px;
+    }
+  }
+
+  .colorDivWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+
+    .productName {
+      color: $black;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      text-align: center;
+    }
+  }
+
+  .colorDiv {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 18px 4px;
+    border: 2px solid $primary-border;
+  }
+
+  .colorDiv:hover,
+  .activeColorDiv {
+    border: 2px solid $secondary-color;
+  }
+
+  .productNameWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    .productName {
+      @include fontFSWH($primary-font, 22px, 400, 26px);
+
+      @media screen and (max-width: $small) {
+        @include fontFSWH($primary-font, 18px, 400, 18px);
+      }
+
+      width: 60%;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .newProduct {
+      @include fontFSWH($primary-font, 14px, 400, 22px);
+      color: $secondary-text;
+      width: 40%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @media screen and (max-width: $small) {
+        justify-content: flex-start;
+      }
+
+      .newProductTag {
+        margin-left: 10px;
+        display: block;
+        visibility: visible;
+
+        @media screen and (min-width: $small) {
+          display: none;
+          visibility: hidden;
+        }
+      }
+
+      .newProductText {
+        display: none;
+        visibility: hidden;
+
+        @media screen and (min-width: $small) {
+          display: block;
+          visibility: visible;
+        }
+      }
+    }
+  }
+
+  .productCodeWrapper {
+    margin-top: 14px;
+    display: none;
+    visibility: hidden;
+
+    @include fontFSWH($primary-font, 18px, 400, 22px);
+
+    @media screen and (min-width: $small) {
+      display: block;
+      visibility: visible;
+    }
+
+    color: $secondary-text;
+  }
+
+  .productPriceWrapper {
+    margin-top: 5px;
+    @include fontFSWH($primary-font, 22px, 400, 26px);
+
+    @media screen and (max-width: $small) {
+      margin-top: 5px;
+    }
+
+    .cutPrice {
+      margin-right: 5px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media screen and (max-width: $small) {
+        @include fontFSWH($primary-font, 12px, 400, 16px);
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, auto);
+      }
+
+      text-decoration: line-through;
+      color: $secondary-color;
+    }
+
+    .cutPriceAssociate {
+      margin-right: 5px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media screen and (max-width: $small) {
+        @include fontFSWH($primary-font, 12px, 400, 16px);
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, auto);
+      }
+
+      color: $secondary-color;
+    }
+
+    color: $secondary-color;
+  }
+
+  .addButton {
+    @include primary_button;
+    margin-top: 10px;
+  }
+}
+
+.noImageBg {
+  background: $primary-border;
+}
+
+.headfavorite {
+  margin-left: auto;
+  margin-right: -0.5rem;
+  cursor: default;
+
+  svg path {
+    fill: $primary-color;
+  }
+}
+
+.loadMoreWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 72px 0;
+  .loadMore {
+    @include fontFSWH($primary-font, 12px, 500, 100%);
+    color: $secondary-text;
+    text-transform: capitalize;
+    span {
+      margin-right: 16px;
+    }
+  }
+}

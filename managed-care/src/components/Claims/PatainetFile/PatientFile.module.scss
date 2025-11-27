@@ -1,0 +1,22 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 1px solid $primary-border;
+    padding-bottom: 10px;
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .patientFileWrapper {
+    max-height: 75vh;
+    overflow: auto;
+  }
+}

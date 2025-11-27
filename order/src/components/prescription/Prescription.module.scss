@@ -1,0 +1,200 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.prescriptionContainer {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: $white;
+
+  @media (max-width: $medium) {
+    flex-direction: column;
+  }
+
+  .crossIcon {
+    position: absolute;
+    top: 12px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    @media (max-width: $small) {
+      top: 10px;
+      right: 8px;
+    }
+  }
+
+  .leftContainer {
+    box-sizing: border-box;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    background-color: $primary-bg;
+
+    @media (max-width: $medium) {
+      width: 100%;
+      height: 50%;
+    }
+
+    @media (max-width: $small) {
+      height: auto;
+      padding: 20px 20px 0;
+    }
+
+    .previewImage {
+      position: unset !important;
+      object-fit: contain !important;
+    }
+  }
+
+  .rightContainer {
+    object-fit: cover;
+    width: 50%;
+    height: 100%;
+    overflow: auto;
+
+    @media (max-width: $medium) {
+      width: 100%;
+      height: 50%;
+    }
+
+    @media (max-width: $small) {
+      height: auto;
+    }
+
+    .formContainer {
+      padding: 16px 40px;
+
+      @media (max-width: $small) {
+        padding: 16px 20px;
+      }
+    }
+
+    .summaryContainer {
+      padding: 20px 40px;
+      border-top: 1px solid rgba($secondary-text, 0.3);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+
+      @media (max-width: $large) {
+        flex-direction: column-reverse;
+      }
+
+      @media (max-width: $small) {
+        padding: 20px;
+      }
+    }
+
+    .summaryLeftContainer {
+      width: 35%;
+      margin-top: 5px;
+
+      @media (max-width: $large) {
+        width: 100%;
+      }
+
+      .addPromocode {
+        @include primary_button;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 12px 16px;
+        cursor: pointer;
+
+        @media (max-width: $small) {
+          width: 100%;
+          justify-content: center;
+          margin-bottom: 10px;
+        }
+      }
+
+      .appliedPromoCode {
+        margin: 10px 0;
+        white-space: nowrap;
+      }
+
+      .addInsurance {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        text-decoration: underline;
+        color: $black;
+        margin-top: 10px;
+        cursor: pointer;
+        text-underline-offset: 5px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+
+        @media (max-width: $large) {
+          text-align: center;
+        }
+      }
+    }
+
+    .summaryRightContainer {
+      width: 60%;
+
+      @media (max-width: $large) {
+        width: 100%;
+      }
+
+      .title {
+        @include fontFSWH($primary-font, 16px, 300, 20px);
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 300, 18px);
+        }
+      }
+
+      .prices {
+        @include fontFSWH($primary-font, 18px, 400, 22px);
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 14px, 300, 18px);
+        }
+
+        .oldPrice {
+          text-decoration: line-through;
+          @include fontFSWH($primary-font, 14px, 400, 18px);
+          margin-right: 5px;
+
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 13px, 300, 17px);
+          }
+        }
+      }
+
+      .framePriceContainer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 10px;
+
+        + .title {
+          display: block;
+          margin-bottom: 10px;
+        }
+      }
+
+      .lensType {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 14px, 400, 18px);
+      }
+
+      hr {
+        margin: 15px 0;
+        background-color: rgba($secondary-text, 0.3);
+      }
+    }
+  }
+}

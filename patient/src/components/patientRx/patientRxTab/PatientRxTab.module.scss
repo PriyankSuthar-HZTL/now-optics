@@ -1,0 +1,36 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.patientRxTabWrapper {
+  @include iris_container;
+  padding: 0px;
+
+  .tabBar {
+    .tabItems {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 18px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text;
+    }
+  }
+
+  .active {
+    background-color: $secondary-text;
+    border-bottom: none;
+  }
+
+  .tabPanel {
+    position: relative;
+    text-decoration: none !important;
+    .tabItem {
+      padding: 0 0 24px 0;
+    }
+  }
+}

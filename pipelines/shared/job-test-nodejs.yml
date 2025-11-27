@@ -1,0 +1,24 @@
+parameters:
+    - name: nodeVersion
+      default: '16.x'
+    - name: projectPath
+      default: 'host'
+    - name: stage
+      default: ''
+
+jobs:
+ - job: test_job
+   displayName: 'Tests for ${{ parameters.projectPath }}'
+      
+   steps: 
+    - template : steps-test-nodejs.yml
+      parameters :
+        nodeVersion: '${{ parameters.nodeVersion }}'
+        projectPath: '${{ parameters.projectPath }}'
+        stage: '${{ parameters.stage }}'
+
+   
+
+  
+
+ 

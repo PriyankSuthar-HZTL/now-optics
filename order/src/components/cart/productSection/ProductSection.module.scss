@@ -1,0 +1,670 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.productSection {
+  .dataWrapper{
+    background: $white;
+    margin-top: 20px;
+  }
+  .loyaltyBenefitBlock {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    background-color: rgba($primary-color, 0.2);
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, 25px);
+    border-radius: 8px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    @media (max-width: $medium) {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+    }
+
+    @media (max-width: $small) {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    span {
+      color: $secondary-text;
+      text-decoration: underline;
+      margin-left: 10px;
+    }
+
+    .innerContent {
+      margin-right: 5px;
+      @media (max-width: $small) {
+        margin-bottom: 5px;
+      }
+    }
+  }
+
+  .dataContainer {
+    box-sizing: border-box;
+    background-color: $white;
+    width: 100%;
+    height: fit-content;
+    border-radius: 5px 5px 0 0;
+    margin: 20px 0 0px;
+  }
+  .recommendedSection {
+    padding: 24px;
+    @media (max-width: $medium) {
+      padding: 16px;
+    }
+    @media (max-width: $small) {
+      padding: 16px 0px;
+    }
+    &.right {
+      right: 0px !important;
+    }
+    border-radius: 0 0 5px 5px;
+    margin-bottom: 30px;
+  }
+
+  .loyaltyClubcontainer {
+    box-sizing: border-box;
+    background-color: $white;
+    width: 100%;
+    height: fit-content;
+    border-radius: 5px;
+    margin: 20px 0 30px;
+    padding: 30px;
+    border: 1px solid $grey;
+
+    @media (max-width: $small) {
+      padding: 24px;
+      margin: 20px 0 20px;
+    }
+
+    .loyaltyClubHeading {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .loyaltyClubOptions {
+      display: flex;
+      flex-direction: column;
+      margin-top: 20px;
+
+      @media (max-width: $medium) {
+        margin-top: 10px;
+      }
+    }
+
+    .loyaltyClub {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .loyaltyClubCheckboxContainer {
+      display: flex;
+      align-items: center;
+      column-gap: 10px;
+
+      span {
+        @include fontFSWH($primary-font, 13px, 400, 15px);
+        color: $secondary-text;
+      }
+    }
+  }
+
+  .contactIncrementOuterContainer {
+    margin: 0 10% 0 auto;
+    @media (max-width: 768px) {
+      margin: 10px auto 10px 0;
+      width: 70%;
+    }
+  }
+
+  .contactIncrementContainer {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    > span {
+      margin-right: 20px;
+    }
+    @media (max-width: $medium) {
+      margin-right: 10px;
+    }
+    @media (max-width: 768px) {
+      justify-content: space-between;
+    }
+    @media (max-width: $small) {
+      margin-right: 0;
+    }
+
+    + .nameContainer {
+      @media (max-width: $small) {
+        margin-top: 10px;
+        margin-left: 0;
+      }
+    }
+    .showQtyLbl {
+      @media (min-width: $medium) and (max-width: $large) {
+        display: none;
+      }
+    }
+    .showQtyLblWithMQ {
+      display: none;
+      @media (min-width: $medium) and (max-width: $large) {
+        display: block;
+      }
+    }
+    .updateQuantitycontainer {
+      display: flex;
+      align-items: center;
+      column-gap: 16px;
+      margin-top: 10px;
+
+      .updateImage {
+        cursor: pointer;
+      }
+      @media (max-width: $small) {
+        justify-content: center;
+      }
+    }
+
+    .updateQuantitycontainerForOTC {
+      display: flex;
+      align-items: center;
+      column-gap: 16px;
+
+      .updateImage {
+        cursor: pointer;
+      }
+      @media (max-width: $small) {
+        justify-content: center;
+      }
+    }
+
+    span {
+      @include fontFSWH($primary-font, 12px, 500, 20px);
+      color: $secondary-text;
+    }
+  }
+
+  .topContainer {
+    padding: 24px;
+    @media (max-width: $medium) {
+      padding: 16px;
+    }
+  }
+
+  .topContactEyeHeading {
+    @include fontFSWH($primary-font, 16px, 400, 24px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .productContainer {
+    display: flex;
+    align-items: center;
+
+    @media (max-width: $medium) {
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+  }
+
+  .detailsContainer {
+    padding: 5px 50px 0px 140px;
+    @media (max-width: $medium) {
+      padding: 5px 20px 0px 20px;
+    }
+    @media (max-width: $small) {
+      padding: 0px;
+    }
+
+    .detailContainer {
+      width: 100%;
+      .heading {
+        text-align: right;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+        color: $secondary-text;
+        text-decoration: underline;
+        padding-top: 26px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 500, 18px);
+        }
+      }
+      .detailName {
+        @include fontFSWH($primary-font, 16px, 300, 20px);
+        color: $black;
+        padding-top: 26px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 300, 18px);
+        }
+      }
+
+      .detailPrice {
+        @include fontFSWH($primary-font, 16px, 300, 20px);
+        color: $black;
+        text-align: right;
+        padding-top: 26px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 300, 18px);
+        }
+      }
+    }
+  }
+  .reorderContainer {
+    width: fit-content;
+    @include secondary_button;
+    margin-left: 130px;
+    @media (max-width: $medium) {
+      margin-left: 0;
+    }
+    display: flex;
+    gap: 15px;
+
+    &:hover svg > path {
+      stroke: $white;
+      fill: none;
+    }
+    svg > path {
+      stroke: $primary-color;
+      fill: none;
+    }
+
+    .reorderText {
+      @include fontFSWH($primary-font, 16px, 500, 20px);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 17px);
+      }
+    }
+  }
+
+  .selectedReorderContainer {
+    @include secondary_button;
+    margin-left: 130px;
+    @media (max-width: $medium) {
+      margin-left: 0;
+    }
+    display: flex;
+    gap: 15px;
+
+    &:hover svg > path {
+      stroke: $white;
+      fill: none;
+    }
+    svg > path {
+      stroke: $primary-color;
+      fill: none;
+    }
+    .selectedFrequencyText {
+      @include fontFSWH($primary-font, 16px, 600, 20px);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 600, 17px);
+      }
+    }
+  }
+
+  .productImage {
+    width: 120px;
+    height: auto;
+    @media (max-width: $small) {
+      width: 80px;
+      height: auto;
+    }
+  }
+
+  .nameContainer {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+
+    @media (max-width: $medium) {
+      flex: 1;
+    }
+
+    .name {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .modal {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $secondary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .offerDetail {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    max-width: 220px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    @media (max-width: $medium) {
+      display: none;
+    }
+  }
+
+  .mobileOfferDetail {
+    display: none;
+
+    @media (max-width: $medium) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      color: $secondary-text;
+      max-width: 220px;
+      display: block;
+      margin-top: 20px;
+    }
+  }
+  .contactPrice {
+    @include fontFSWH($primary-font, 18px, 400, 30px);
+    color: $black;
+    margin: 0 40px 0 0;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+    @media (max-width: $medium) {
+      margin: 0;
+      margin-left: 15px;
+    }
+    @media (max-width: $small) {
+      margin: 0;
+    }
+  }
+
+  .price {
+    @include fontFSWH($primary-font, 18px, 400, 30px);
+    margin: 0 40px 0 auto;
+    color: $black;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+    @media (max-width: $medium) {
+      margin: 0;
+      margin-left: 15px;
+    }
+  }
+
+  hr {
+    color: $secondary-text;
+  }
+
+  .summaryContainer {
+    padding: 24px 60px 24px 24px;
+
+    @media (max-width: $medium) {
+      padding: 16px;
+    }
+  }
+  .summaryButtonContainer {
+    display: flex;
+    column-gap: 20px;
+  }
+
+  .summaryItem {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 10px;
+
+    .price {
+      @include fontFSWH($primary-font, 18px, 400, 20px);
+      color: $black;
+      display: flex;
+      margin: 0;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 17px);
+      }
+
+      span {
+        display: block;
+        width: 90px;
+        @include fontFSWH($primary-font, 16px, 300, 20px);
+        text-align: right;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .priceTitle {
+        display: block;
+        text-align: right;
+        width: 150px;
+      }
+    }
+  }
+
+  .summaryItemName {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    p {
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    span {
+      text-decoration: underline;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+    .rxOverrideSelect {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+      background-color: $white;
+      height: 45px;
+      font-family: $primary-font;
+      font-size: 13px;
+
+      @media (max-width: $extra-large) {
+        height: 25px;
+      }
+
+      & > input::placeholder {
+        color: $primary-text;
+      }
+
+      color: $primary-text;
+
+      & > fieldset {
+        border-color: transparent !important;
+      }
+    }
+  }
+
+  .toolsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 10px;
+    margin-top: 20px;
+
+    img {
+      cursor: pointer;
+    }
+
+    div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      column-gap: 5px;
+    }
+
+    .middleTool {
+      padding: 0 10px;
+      cursor: pointer;
+    }
+
+    .cursorIcon {
+      cursor: pointer;
+    }
+
+    .horizontalToolsSaperator {
+      height: 16px;
+      width: 1px;
+      background-color: $secondary-text;
+    }
+  }
+
+
+  .rotatedArrow {
+    transform: rotate(90deg);
+    @media (max-width: $medium) {
+      margin-left: 10px;
+    }
+  }
+  .arrow {
+    @media (max-width: $medium) {
+      margin-left: 10px;
+    }
+  }
+  .arrowSpace {
+    width: 12px;
+    @media (max-width: $medium) {
+      margin-left: 10px;
+    }
+  }
+
+  .promotionInsuranceWrapper {
+    display: flex;
+
+    @media (max-width: $small) {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+  }
+
+
+  .switchStoreViewButton {
+    margin-left: 50px;
+    @media (max-width: $large) {
+      margin-left: 5px;
+    }
+    .switchStoreLabel {
+      span:nth-child(2) {
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 15px, 400, 25px);
+        }
+      }
+    }
+  }
+
+  .isRecurringContainer {
+    padding-top: 5px;
+    text-align: end;
+    .checkboxLabelText {
+      > span {
+        padding-right: 10px;
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 13px, 400, 17px);
+        }
+      }
+    }
+    + .topContainer {
+      padding-top: 0;
+    }
+  }
+
+  .addLensWarrantyWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (max-width: $medium) {
+      justify-content: space-between;
+    }
+
+    @media (max-width: $small) {
+      flex-wrap: wrap;
+    }
+    > span {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+
+    .labelText {
+      > span {
+        @include fontFSWH($primary-font, 14px, 300, 18px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 300, 17px);
+        }
+      }
+    }
+  }
+
+  .rebateAvailableText {
+    @include fontFSWH($primary-font, 16px, 500, 20px);
+    color: $tertiary-color;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 500, 17px);
+    }
+    .linkText {
+      text-decoration: underline;
+    }
+  }
+}
+
+.loyaltyBenefitBlock span:hover {
+  cursor: pointer;
+}
+
+.pofContainer {
+  display: flex;
+  align-items: flex-start;
+  margin: 0px 11px 5px;
+  .pofText {
+    @include fontFSWH($primary-font, 16px, 500, 20px);
+    text-align: center;
+    margin-right: 20px;
+    padding: 10px;
+  }
+}

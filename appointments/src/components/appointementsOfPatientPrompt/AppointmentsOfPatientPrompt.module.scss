@@ -1,0 +1,49 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+.changeStorePrompt {
+  .content {
+    padding: 24px;
+    @media (max-width: $extra-large) {
+      padding: 20px;
+    }
+    .closeIconWrapper {
+      @include displayFlex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .title {
+      @include fontFSWH($primary-font, 20px, 400, auto);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, auto);
+      }
+    }
+    .appointmentListWrppaer {
+      max-height: 40vh;
+      overflow: auto;
+      .appointmentList {
+        li {
+          padding-left: 0px;
+        }
+      }
+    }
+    .message {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .dialogActionWrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 15px;
+      button:nth-child(1) {
+        margin-right: 35px;
+      }
+    }
+  }
+  .justifyEnd {
+    justify-content: flex-end;
+  }
+}

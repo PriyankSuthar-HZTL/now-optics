@@ -1,0 +1,38 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.relationshipContainer {
+  .pageHeadingSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .addNewRelationBtn {
+      @include primary_button;
+      cursor: pointer;
+    }
+    .headingIcon {
+      margin-left: 20px;
+      cursor: pointer;
+    }
+  }
+
+  .viewImageStyle {
+    cursor: pointer;
+    color: $primary-color;
+  }
+
+  .delImageStyle {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+
+  .headerIcon {
+    cursor: pointer;
+  }
+
+  .noRecordFoundText {
+    padding: 15px;
+    margin-top: 15px;
+  }
+}

@@ -1,0 +1,88 @@
+parameters:
+    - name: resourceGroupName
+      default: ''
+    - name: environmentName
+      default: ''
+    - name: agentName
+      default: ''
+    - name: serviceConnection
+      default: ''
+    - name: serviceConfig
+      type: object
+      default:
+      - host
+    - name: stage
+      default: ''
+    - name: sourceSlotName
+      default: 'preview'
+    - name: destSlotName
+      default: 'production'
+    - name: moduleName
+      default: ''
+    - name: notifyUsers
+      default: ''
+    - name: applicationSettings
+      type: object
+      default: {}
+
+
+stages:
+
+- stage: 'deploy_stage'
+  displayName: '${{ parameters.moduleName }} Deploy Stage'
+  dependsOn:
+      - build_stage
+  condition: succeeded('build_stage')  
+
+  jobs:
+
+  - job: scanCheck
+    condition: in('${{ parameters.stage }}', 'stg')
+    displayName: 'Check Veracode Scan Result'
+    pool:
+      name: '${{parameters.agentName}}'
+    steps:
+      - task: PowerShell@2
+        displayName: 'Checking Scan Status'
+        inputs:
+          targetType: 'inline'
+          script: |
+            $status = "$(status)" 
+            
+            Write-Host "Checking scan status if true or suppress"
+
+            if ($status -ne 'false') {
+                Write-Host "Scan Status  is 'true'. Proceeding..."
+            } else {
+                Write-Host "##vso[task.logissue type=error;]Scan Status  is not 'true'. Current status is : '$status'."
+                exit 1 
+            }
+
+  - job: ValidateDeployment
+    condition: false
+    displayName: Waiting for Review and Confirmation    
+    pool: server
+    timeoutInMinutes: 4320 # 3 days
+    steps:
+        - task: ManualValidation@0
+          timeoutInMinutes: 1440 # 1 days
+          inputs:
+            instructions: 'Check Deployment Configs'
+            notifyUsers: ${{ parameters.notifyUsers }}
+            onTimeout: reject  
+
+  - template: job-deploy-nodejs-app.yml
+    parameters:
+      azureSubscription: ${{ parameters.serviceConnection }}
+      environmentName: ${{ parameters.environmentName }}
+      resourceGroupName: ${{ parameters.resourceGroupName }}
+      stage: ${{ parameters.stage }}
+      sourceSlotName: ${{ parameters.sourceSlotName }}
+      destSlotName: ${{ parameters.destSlotName }}
+      frontendModuleName: ${{ parameters.moduleName }}
+      deploymentReviewJob: 'ValidateDeployment'
+      agentName: ${{ parameters.agentName }}
+      applicationSettings: ${{ parameters.applicationSettings }}
+
+
+    

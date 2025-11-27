@@ -1,0 +1,136 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.tableWrapper {
+  .fetchHistoryForm {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0px;
+    align-items: flex-end;
+    & > div {
+      max-width: 300px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      gap: 5px;
+      & > p {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+    .textInput {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+      background-color: $white;
+      height: 45px;
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      @media (max-width: $extra-large) {
+        height: 36px;
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      font-family: $primary-font;
+      & > input::placeholder {
+        color: $tertiary-text;
+      }
+      color: $black;
+      & > input {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        @media (max-width: $extra-large) {
+          height: 36px;
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      & > fieldset {
+        border-color: transparent !important;
+      }
+    }
+    .autocomplete {
+      @include fontFSWH($primary-font, 16px, 400, 17px);
+
+      @media (max-width: $extra-large) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 36px;
+      }
+      & fieldset {
+        border-color: transparent !important;
+        height: 45px;
+      }
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+      background-color: $white;
+      font-family: $primary-font;
+      & > input::placeholder {
+        color: $tertiary-text;
+      }
+      color: $tertiary-text;
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        @media (max-width: $extra-large) {
+          height: 36px;
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      & > div {
+        padding-top: 2px !important;
+        padding-bottom: 2px !important;
+      }
+    }
+    .closingHistoryStoreInput {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+      background-color: $white;
+      height: 45px;
+      font-family: $primary-font;
+
+      @media (max-width: $extra-large) {
+        height: 36px;
+        font-size: 13px;
+      }
+
+      & > input::placeholder {
+        color: $secondary-text;
+      }
+
+      color: $secondary-text;
+
+      & > fieldset {
+        border-color: transparent !important;
+      }
+    }
+    .disabled {
+      background-color: $primary-border !important;
+    }
+
+    .button {
+      @include primary_button;
+      height: 45px;
+      @media (max-width: $extra-large) {
+        height: 36px;
+        font-size: 13px;
+      }
+    }
+  }
+  .inputError {
+    border: 1px solid $red !important;
+  }
+  .noDataFound {
+    & > p {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+  .tableRow {
+    border-left: 1px solid $primary-border !important;
+  }
+}

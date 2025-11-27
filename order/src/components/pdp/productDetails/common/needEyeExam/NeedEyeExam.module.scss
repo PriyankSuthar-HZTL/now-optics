@@ -1,0 +1,45 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.needEyeExamWrapper {
+  margin-top: 80px;
+  width: 70%;
+  @media (max-width: $large) {
+    width: 100%;
+  }
+  @media (max-width: $medium) {
+    margin-top: 32px;
+  }
+  .heading {
+    @include fontFSWH($secondary-font, 24px, 500, 25px);
+    color: $primary-text;
+    margin-bottom: 12px;
+  }
+  p {
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    color: $secondary-text;
+    margin-top: 12px;
+    margin-bottom: 8px;
+  }
+  button {
+    @include fontFSWH($primary-font, 14px, 600, 19px);
+    padding: 12px 10px 12px 4px;
+    display: flex;
+    align-items: center;
+    color: $primary-color;
+  }
+  .note {
+    @include fontFSWH($primary-font, 12px, 500, 25px);
+    color: $tertiary-text;
+    span {
+      @include fontFSWH($primary-font, 12px, 500, 25px);
+      color: $tertiary-text;
+    }
+    strong {
+      @include fontFSWH($primary-font, 12px, 500, 19px);
+      color: $secondary-text;
+    }
+    margin-top: 8px;
+    margin-bottom: 10px;
+  }
+}

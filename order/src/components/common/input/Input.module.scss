@@ -1,0 +1,32 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.textInput {
+  input {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    text-align: left;
+    height: auto;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  label {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    text-align: left;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  fieldset {
+    border-radius: 10px;
+  }
+}
+
+.datePicker {
+  width: 100%;
+}

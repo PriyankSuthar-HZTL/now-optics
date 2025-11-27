@@ -1,0 +1,48 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.positionRelative {
+  position: relative;
+}
+
+.iconStyle {
+  position: absolute;
+  right: 0px;
+  top: 6px;
+
+  :hover {
+    cursor: pointer;
+  }
+}
+
+.modalScroll {
+  overflow-y: auto;
+  height: 100%;
+  display: block;
+}
+
+.modalRoot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 900px;
+  width: 90%;
+  background-color: $white;
+  padding: 22px;
+  border-radius: 5px;
+
+  @media (max-width: 768px) {
+    top: 20%;
+    width: 90%;
+  }
+
+  .addButton {
+    @include primary_button;
+  }
+}
+
+.modalInner {
+  max-height: 70vh;
+  overflow-y: auto;
+}

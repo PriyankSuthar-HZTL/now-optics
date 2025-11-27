@@ -1,0 +1,94 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.activeLoyaltyClubMembershipContainer {
+  margin: 10px 0px 0px 40px;
+  width: 50%;
+  box-sizing: border-box;
+
+  @media (max-width: $extra-large) {
+    margin: 10px 0px 0px 25px;
+  }
+
+  .container {
+    padding: 20px;
+    margin-top: 20px;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 32px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 20px, 400, 24px);
+      }
+    }
+
+    .accordianText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .accordianRoot {
+      margin-top: 16px !important;
+
+      &::before {
+        display: none;
+      }
+    }
+
+    .accordianDetails {
+      padding-top: 0px;
+    }
+
+    .loyaltyClubAccordian {
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+      box-shadow: none;
+    }
+
+    .headingWrapper {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .addLoyaltyButton {
+      @include primary_button;
+      padding: 11px 15px;
+      margin-left: 10px;
+
+      @media (max-width: $extra-large) {
+        padding: 10px 15px;
+      }
+    }
+
+    .reorderAndSaveSection {
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+      box-shadow: none;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .contentWrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .activeText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $tertiary-text;
+          margin-right: 14px;
+          text-align: center;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 14px, 400, 17px);
+          }
+        }
+      }
+    }
+  }
+}

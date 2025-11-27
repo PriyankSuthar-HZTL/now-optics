@@ -1,0 +1,72 @@
+export const Permission = {
+  PATIENT_COMMUNICATION: {
+    PAGE: [
+      "PatientCommunicationSetup_GetAllMyAccountPatientCommunication",
+      "PatientCommunicationSetup_GetAllDemographicsPatientCommunication",
+      "PatientCommunicationSetup_GetAllOrderPatientCommunication",
+      "PatientCommunicationSetup_GetAllEasyReorderCommunications",
+      "PatientCommunicationSetup_GetAllSchedulingPatientCommunication",
+      "PatientFile_GetCcpaGrid",
+      "PatientCommunicationSetup_GetAllRxRenewalPatientCommunications",
+      "PatientCommunicationSetup_GetAllStantonAccessPatientCommunication",
+    ],
+    TABS: [
+      "PatientCommunicationSetup_GetAllMyAccountPatientCommunication",
+      "PatientCommunicationSetup_GetAllDemographicsPatientCommunication",
+      "PatientCommunicationSetup_GetAllOrderPatientCommunication",
+      "PatientCommunicationSetup_GetAllEasyReorderCommunications",
+      "PatientCommunicationSetup_GetAllSchedulingPatientCommunication",
+      "PatientFile_GetCcpaGrid",
+      "PatientCommunicationSetup_GetAllRxRenewalPatientCommunications",
+      "PatientCommunicationSetup_GetAllStantonAccessPatientCommunication",
+    ],
+    My_ACCOUNT: [
+      "PatientCommunicationSetup_AddMyAccountPatientCommunication",
+      "PatientCommunicationSetup_UpdateMyAccountPatientCommunication",
+      "PatientCommunicationSetup_DeletePatientCommunication",
+      "PatientCommunicationSetup_ActivePatientCommunication",
+    ],
+    CONTACT_INFO: [
+      "PatientCommunicationSetup_AddDemographicsPatientCommunication",
+      "PatientCommunicationSetup_UpdateDemographicsPatientCommunication",
+      "PatientCommunicationSetup_DeletePatientCommunication",
+      "PatientCommunicationSetup_ActivePatientCommunication",
+    ],
+    ORDER: [
+      "PatientCommunicationSetup_AddOrderPatientCommunication",
+      "PatientCommunicationSetup_UpdateOrderPatientCommunication",
+      "PatientCommunicationSetup_DeletePatientCommunication",
+      "PatientCommunicationSetup_ActivePatientCommunication",
+    ],
+    SCHEDULING: [
+      "PatientCommunicationSetup_AddSchedulingPatientCommunication",
+      "PatientCommunicationSetup_UpdateSchedulingPatientCommunication",
+      "PatientCommunicationSetup_DeletePatientCommunication",
+      "PatientCommunicationSetup_ActivePatientCommunication",
+    ],
+    CCPAREQUESTS: [
+      "PatientFile_GetCcpaStatusTrackingGrid",
+      "PatientFile_AddCcpaNote",
+      "PatientFile_UpdateCcpaStatus",
+      "PatientFile_GetCcpaGrid",
+    ],
+    RXRENEWAL: [
+      "PatientCommunicationSetup_GetAllRxRenewalPatientCommunications",
+      "PatientCommunicationSetup_GetRxRenewalPatientCommunication",
+      "PatientCommunicationSetup_AddRxRenewalPatientCommunication",
+      "PatientCommunicationSetup_UpdatePatientCommunicationRxRenewal",
+    ],
+    STANTON_ACCESS: [
+      "PatientCommunicationSetup_GetAllStantonAccessPatientCommunication",
+      "PatientCommunicationSetup_GetStantonAccessPatientCommunication",
+      "PatientCommunicationSetup_AddStantonAccessPatientCommunication",
+      "PatientCommunicationSetup_UpdateStantonAccessPatientCommunication",
+    ],
+    EASY_REORDER: [
+      "PatientCommunicationSetup_GetAllEasyReorderCommunications",
+      "PatientCommunicationSetup_GetEasyReorderCommunication",
+      "PatientCommunicationSetup_AddEasyReorderCommunication",
+      "PatientCommunicationSetup_UpdatePatientCommunicationEasyReorder",
+    ],
+  },
+};

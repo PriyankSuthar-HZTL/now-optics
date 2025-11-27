@@ -1,0 +1,50 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.sidebar {
+  width: 310px;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  @media screen and (max-width: $small) {
+    width: 100%;
+    margin-top: 0;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    h2 {
+      @include fontFSWH($secondary-font, 21px, 600, 25px);
+      margin: 0;
+    }
+    .closeIcon {
+      padding: 0;
+      cursor: pointer;
+    }
+  }
+  .seeResultsButton {
+    display: none;
+    @media screen and (max-width: $small) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 7px;
+      background-color: transparent;
+      color: $primary-color;
+      @include fontFSWH($primary-font, 14px, 600, 18px);
+      margin: 10px 0 12px;
+      border-radius: 16px;
+      border: 1px solid $primary-color;
+
+      &:hover {
+        background-color: $primary-color;
+        color: #fff;
+      }
+    }
+  }
+}

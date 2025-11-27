@@ -1,0 +1,25 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.ft_copyright {
+  font-family: $primary-font;
+  color: $secondary-text;
+  font-size: 14px;
+  line-height: 16px;
+  margin-bottom: 30px;
+  margin-top: 10px;
+  letter-spacing: 0.3px;
+  padding: 0 20px;
+  @media (max-width: 1023px) {
+    padding: 0;
+  }
+
+  a {
+    text-decoration: underline;
+    font-weight: 400;
+  }
+}
+.tenant_copyright{
+  padding: 20px !important;
+  margin: 0px !important;
+}

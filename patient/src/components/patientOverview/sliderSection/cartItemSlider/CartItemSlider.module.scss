@@ -1,0 +1,44 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.cartSliderPatientWrapper {
+  display: flex;
+  flex-direction: column;
+  row-gap: 18px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 20px;
+
+  @media (max-width: $extra-large) {
+    max-width: none;
+  }
+
+  .sliderWrapper {
+    margin-top: 24px;
+    margin-bottom: 18px;
+  }
+
+  .addToCartWrapper {
+    border: none;
+    border-radius: 0;
+  }
+
+  .addToCart {
+    @include primary_button;
+    cursor: pointer;
+  }
+
+  .sliderCards {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .headingText {
+    @include fontFSWH($secondary-font, 24px, 400, 33px);
+    font-style: normal;
+    color: $black;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 20px, 400, 28px);
+    }
+  }
+}

@@ -1,0 +1,48 @@
+import { RuleDataDTO } from "@/types/rule.types";
+
+export const RuleTableMock: RuleDataDTO[] = [
+  {
+    Id: 1,
+    Store: "0001",
+    InsuranceCarrier: "QKU",
+    ClaimType: "User",
+    RuleType: "MATR",
+    Ein: "1234",
+    Npinumber: "1234",
+    FromDate: "2023-06-16T12:00:33.356457",
+    ToDate: "2024-06-16T12:00:33.3564577",
+  },
+  {
+    Id: 3,
+    Store: "0001",
+    InsuranceCarrier: "QKU",
+    ClaimType: "User",
+    RuleType: "FRC_EXAM",
+    Ein: "1234",
+    Npinumber: "1234",
+    FromDate: "2023-06-16T11:57:59.8235321",
+    ToDate: "2024-06-16T11:57:59.8235326",
+  },
+  {
+    Id: 8,
+    Store: "0001",
+    InsuranceCarrier: "QKU",
+    ClaimType: "Exam",
+    RuleType: "MATR",
+    Ein: "test",
+    Npinumber: "test",
+    FromDate: "2023-06-16T10:51:27.456",
+    ToDate: "2023-06-16T10:51:27.457",
+  },
+  {
+    Id: 9,
+    Store: "0001",
+    InsuranceCarrier: "QKU",
+    ClaimType: "Exam",
+    RuleType: "FRC_EXAM",
+    Ein: "1234",
+    Npinumber: "1234",
+    FromDate: "2023-07-03T15:55:58.8320153",
+    ToDate: "2024-07-03T15:55:58.8320158",
+  },
+];

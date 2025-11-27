@@ -1,0 +1,155 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .formGroup {
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 80vh;
+    padding-right: 5px;
+    .colorPickerBtn {
+      border: 1px solid $tertiary-text;
+      margin: 10px 5px 5px 0;
+      cursor: pointer;
+      border-radius: 8px;
+      height: 32px;
+      width: 32px;
+    }
+    .checkBoxLabel {
+      width: fit-content;
+
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+    .sectionHeading {
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @include fontFSWH($primary-font, 16px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 20px);
+      }
+    }
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      > div:first-child {
+        border-radius: 10px;
+      }
+
+      input,
+      textarea {
+        height: 43px;
+        box-sizing: border-box;
+        border-radius: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 10px 15px;
+        }
+      }
+      p {
+        margin: 5px 0 0 0px;
+      }
+
+      input:disabled {
+        background-color: $primary-border;
+        color: $tertiary-text;
+        cursor: not-allowed;
+      }
+    }
+
+    .selectInput {
+      border: 1px solid $grey;
+      border-radius: 10px;
+      box-sizing: border-box;
+      height: 43px;
+      @media (max-width: $extra-large) {
+        font-size: 12px;
+      }
+    }
+
+    .menuItem {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .disabled {
+      background-color: $primary-border;
+    }
+    .formGrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-gap: 20px;
+    }
+    .error {
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+      color: $red;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 13px);
+      }
+    }
+  }
+
+  .updateBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+
+  .disabledMenuItem {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $tertiary-text;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}

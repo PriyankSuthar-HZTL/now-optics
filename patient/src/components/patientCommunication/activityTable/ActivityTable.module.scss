@@ -1,0 +1,19 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.pageContainer {
+
+  .tableWrapper {
+    margin-top: 0px;
+
+    .listStatusStyle {
+      list-style: none;
+      margin-top: 10px;
+
+      &:nth-child(1) {
+        margin-top: 0px;
+      }
+    }
+
+  }
+}

@@ -1,0 +1,231 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.addShiftContnetWrapper {
+  max-width: 680px;
+
+  @media (max-width: $extra-large) {
+    max-width: 560px;
+  }
+
+  .addShiftFormWrapper {
+    max-height: 70vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-top: 18px;
+    @include paddingTBLR(0px, 0px, 5px, 5px);
+
+    @media (max-width: $extra-large) {
+      max-height: 75vh;
+      margin-top: 0px;
+    }
+
+    .alertsWraper {
+      .alertClass {
+        > div:nth-child(2) {
+          width: 100%;
+        }
+      }
+
+      margin-bottom: 16px;
+
+      @media (max-width: $extra-large) {
+        margin-bottom: 13px;
+      }
+    }
+
+    .displayFlexWithColumn {
+      @include displayFlex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 24px;
+
+      > div {
+        flex: 1;
+        width: 100%;
+      }
+
+      @media (max-width: $extra-large) {
+        gap: 19px;
+      }
+      .hasError {
+        fieldset {
+          border-color: $red;
+        }
+      }
+
+      .customSchedulerAutoCompleteInputWrapper {
+        width: -webkit-fill-available;
+
+        .customAutoCompleteLabelWrapper {
+          .customSelectLabel {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $primary-text;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+        }
+      }
+      .customAutoCompleteInput {
+        @include paddingTBLR(0px, 0px, 0px, 0px);
+        margin-top: 7.5px;
+        margin-bottom: 5px;
+        max-height: 46px;
+
+        > div {
+          padding: 0;
+          input {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            @include paddingTBLR(12px, 12px, 18px, 18px);
+            color: $primary-text;
+            background: $white;
+            border-radius: 10px;
+            width: -webkit-fill-available;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+              @include paddingTBLR(10px, 10px, 15px, 15px);
+              border-radius: 8px;
+            }
+          }
+
+          fieldset {
+            border-radius: 10px;
+            @media (max-width: $extra-large) {
+              border-radius: 8px;
+            }
+          }
+          input:disabled {
+            background-color: $primary-border;
+            color: $tertiary-text;
+          }
+        }
+
+        @media (max-width: $extra-large) {
+          max-height: 36px;
+
+          & div {
+            line-height: 17px;
+          }
+        }
+      }
+    }
+
+    .subFormWrapper {
+      @include paddingTBLR(24px, 24px, 24px, 24px);
+      @include marginTBLR(22px, 17px, 0px, 0px);
+
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        @include paddingTBLR(15px, 15px, 15px, 15px);
+        @include marginTBLR(15px, 5px, 0px, 0px);
+        border-radius: 8px;
+      }
+    }
+
+    .subHeading {
+      @include fontFSWH($primary-font, 16px, 500, 27px);
+      color: $primary-text;
+      @include marginTBLR(35px, 7px, 0px, 0px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 22px);
+        @include marginTBLR(15px, 5px, 0px, 0px);
+      }
+    }
+
+    .subHeading1 {
+      @include fontFSWH($primary-font, 16px, 500, 27px);
+      color: $primary-text;
+      @include marginTBLR(15px, 7px, 0px, 0px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 22px);
+        @include marginTBLR(12px, 6px, 0px, 0px);
+      }
+    }
+
+    .labelStyle {
+      color: $primary-text;
+    }
+
+    .multiselectContainer {
+      .multiSelectInputLabel {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .outerStyleScheduleFor {
+      width: 80%;
+
+      @media (max-width: $extra-large) {
+        width: 65%;
+      }
+    }
+  }
+
+  .divider {
+    border: 1px solid $primary-border;
+    @include marginTBLR(35px, 21px, 0px, 0px);
+
+    @media (max-width: $extra-large) {
+      @include marginTBLR(20px, 15px, 0px, 0px);
+    }
+  }
+
+  .divider1 {
+    border: 1px solid $primary-border;
+    @include marginTBLR(35px, 0px, 0px, 0px);
+    @media (max-width: $extra-large) {
+      @include marginTBLR(20px, 0px, 0px, 0px);
+    }
+  }
+
+  .saveButtonWrapper {
+    text-align: left;
+    padding-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+
+    @media (max-width: $extra-large) {
+      padding-top: 8px;
+    }
+  }
+
+  .error {
+    @include fontFSWH($primary-font, 14px, 400, 16px);
+    color: $red;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 11px, 400, 13px);
+    }
+  }
+
+  .info {
+    @include fontFSWH($primary-font, 14px, 400, 16px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 11px, 400, 13px);
+    }
+  }
+
+  .excludeBreakHours {
+    .label {
+      @include fontFSWH($primary-font, 14px, 400, 24px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+      }
+    }
+  }
+}

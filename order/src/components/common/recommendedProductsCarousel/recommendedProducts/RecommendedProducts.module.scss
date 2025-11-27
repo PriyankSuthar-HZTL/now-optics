@@ -1,0 +1,242 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.product {
+  cursor: pointer;
+  position: relative;
+
+  &:hover > .imageWrapper + .seeDetails {
+    display: flex;
+    transition: all 0.5s ease-in-out;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .imageWrapper {
+    margin: 0px 10px;
+
+    .favoriteIconWrapper {
+      display: flex;
+      justify-content: flex-end;
+      padding: 0px 5px;
+      .favorite {
+        padding: 0px;
+        font-size: 20px;
+        cursor: pointer;
+        &.activeFavorite svg path {
+          fill: $primary-color;
+        }
+        svg path {
+          fill: $secondary-text;
+        }
+      }
+    }
+
+    + .seeDetails {
+      height: 25px;
+      background: $secondary-text;
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      color: $white;
+      display: none;
+      position: absolute;
+      width: 100%;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 15px);
+      }
+    }
+
+    .productImageStyle {
+      width: 100%;
+      padding-top: 10px;
+      border-radius: 10px 10px 0 0;
+      background-color: $primary-bg;
+
+      .productImage {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+        border-radius: 10px;
+        aspect-ratio: 2/1;
+      }
+    }
+  }
+}
+
+.body {
+  margin-top: 1rem;
+  padding-inline: 1rem;
+
+  &__row {
+    margin-top: 20px;
+    display: flex;
+    align-items: flex-start;
+    column-gap: 1rem;
+    // flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 0.3rem;
+  }
+
+  &__name-row {
+    row-gap: 0.5rem;
+  }
+
+  &__name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: $secondary-text;
+    @media (max-width: $extra-large) {
+      font-size: 14px;
+    }
+  }
+
+  &__brand {
+    font-size: 14px;
+    color: $secondary-text;
+    line-height: 24px;
+  }
+
+  &__colors {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    // Styling color bubbles - Container
+    & > div {
+      width: 25px;
+      height: 25px;
+
+      // Styling color bubble - Bubble
+      & > div {
+        width: 15px !important;
+        height: 15px !important;
+      }
+    }
+  }
+
+  &__prices-group {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.5rem;
+  }
+
+  &__price {
+    color: $black;
+    font-size: 1rem;
+    font-weight: 600;
+    @media (max-width: $extra-large) {
+      font-size: 14px;
+    }
+  }
+
+  &__price-line-through {
+    text-decoration: line-through;
+    color: $secondary-text;
+    font-size: 13px;
+    font-weight: 500;
+    @media (max-width: $extra-large) {
+      font-size: 11px;
+    }
+  }
+
+  @include responsive("small") {
+    &__name-row {
+      display: grid;
+      grid-template-columns: 0.75fr 0.25fr;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    &__prices-group {
+      &--mobile {
+        display: none;
+      }
+
+      &--desktop {
+        display: flex;
+      }
+    }
+  }
+}
+
+.image {
+  object-fit: contain;
+  height: 230px;
+}
+
+.head {
+  &__favoriteOutline,
+  &__add,
+  &__favorite {
+    svg {
+      height: 1rem;
+      width: 1rem;
+    }
+  }
+
+  &__favorite {
+    svg path {
+      fill: $primary-color;
+    }
+  }
+}
+
+.actionContainer {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+
+  button {
+    height: 24px;
+    width: 24px;
+    padding: 4px;
+    box-shadow: 0px 0px 3px;
+    background-color: white;
+  }
+}
+
+.colorsContainer {
+  display: flex;
+  justify-content: space-between;
+  background-color: $primary-bg;
+  padding: 0 0.5rem 0.3rem 3px;
+  border-radius: 0 0 10px 10px;
+}
+
+.glasses {
+  &__try-on {
+    background-color: transparent;
+    border: none;
+    color: $secondary-text;
+    font-size: 1rem;
+    outline-color: transparent;
+    text-decoration: underline;
+    margin-top: 0.5rem;
+
+    :is(&:hover, &:focus) {
+      color: $primary-color;
+    }
+
+    &--mobile {
+      display: block;
+      margin: 1rem 0 0.5rem auto;
+      padding-inline: 1rem;
+    }
+
+    &--desktop {
+      display: none;
+    }
+  }
+
+  @include responsive("small") {
+    &__try-on {
+      &--mobile {
+        display: none;
+      }
+
+      &--desktop {
+        display: block;
+      }
+    }
+  }
+}

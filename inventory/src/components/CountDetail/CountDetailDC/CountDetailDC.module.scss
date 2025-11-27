@@ -1,0 +1,72 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.countDetailDCWrapper {
+  @include iris_container;
+  margin-top: 30px;
+  margin-bottom: 50px;
+
+  @media (max-width: $extra-large) {
+    margin-top: 20px;
+  }
+
+  .countDetailDCContainer {
+    .countDetailDCHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .countDetailDCHeaderLeft {
+        display: flex;
+        align-items: center;
+
+        button {
+          @include fontFSWH($secondary-font, 13px, 400, normal);
+          color: $black;
+          font-style: normal;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 11px, 400, 32px);
+          }
+        }
+      }
+
+      .countDetailDCHeaderRight {
+        .enableBulkCancelButton {
+          @include tertiary_button;
+          margin-left: 14px;
+        }
+
+        .addButton {
+          @include primary_button;
+          margin-left: 14px;
+        }
+      }
+    }
+
+    .countDetailDCBody {
+      margin-top: 20px;
+
+      @media (max-width: $extra-large) {
+        margin-top: 10px;
+      }
+
+      .noDataFoundText {
+        padding: 7.5px;
+        color: $primary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        border: none;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+        }
+      }
+
+      .selectCell {
+        display: flex;
+        justify-content: center;
+      }
+    }
+  }
+}

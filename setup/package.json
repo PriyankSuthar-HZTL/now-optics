@@ -1,0 +1,44 @@
+{
+  "name": "setup",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "env-cmd -f .env.local next dev -p 3009",
+    "build:local": "env-cmd -f .env.local next build",
+    "build:dev": "env-cmd -f .env.dev next build",
+    "build": "next build",
+    "start": "next start -p 3009",
+    "deploy": "node server.js",
+    "lint": "next lint",
+    "test": "jest --coverage"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@module-federation/nextjs-mf": "8.8.41",
+    "@mui/icons-material": "^5.18.0",
+    "@mui/material": "^5.18.0",
+    "@mui/x-date-pickers": "^6.20.2",
+    "@testing-library/react": "^14.0.0",
+    "@types/react-color": "^3.0.6",
+    "axios": "^1.12.2",
+    "dayjs": "^1.11.9",
+    "next": "14.2.32",
+    "next-images": "^1.8.5",
+    "react": "18.3.1",
+    "react-color": "^2.19.3",
+    "react-dom": "18.3.1",
+    "react-hook-form": "^7.54.2",
+    "react-imask": "^7.6.1",
+    "sass": "^1.61.0",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.16.5",
+    "@types/react": "^18.0.37",
+    "@types/react-dom": "^18.0.11",
+    "env-cmd": "^10.1.0",
+    "jest": "^30.2.0",
+    "ts-loader": "^9.4.3"
+  }
+}

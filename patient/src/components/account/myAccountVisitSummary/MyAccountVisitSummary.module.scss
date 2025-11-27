@@ -1,0 +1,27 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.myAccountVisitSummaryWrapper {
+  min-height: 700px;
+  margin: 0;
+  padding: 0;
+  .visitSummaryInnerWrapper {
+    margin: 20px;
+
+    @media (max-width: 768px) {
+      margin: 15px;
+    }
+    .visitSummaryTable {
+      .table {
+        border-left: 1px solid $primary-border;
+        .actions {
+          display: flex;
+          gap: 15px;
+          .actionItem {
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+}

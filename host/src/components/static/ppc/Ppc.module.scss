@@ -1,0 +1,104 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.ppcNewContainer {
+    background-color: $white;
+
+    .productSectionWrapper {
+        @include iris_container;
+        margin-bottom: 40px;
+        margin-top: 80px;
+    }
+}
+
+.modalWrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: $white;
+    outline: none;
+    border-radius: 8px;
+    min-width: 740px;
+
+    @media (max-width: $small) {
+        width: 90%;
+        height: 90%;
+        left: 5%;
+        top: 10%;
+        transform: none;
+        min-width: auto;
+        max-height: 500px;
+    }
+
+    .modalHeader {
+        position: absolute;
+        right: 0;
+        top: 1rem;
+
+        .crossBtn {
+            @include primary_link;
+        }
+    }
+
+    .modalBody {
+        display: flex;
+        background-size: 70% 100%;
+        background-position: 110%;
+        background-repeat: no-repeat;
+        align-items: center;
+        min-height: 415px;
+
+        @media (max-width: $small) {
+            display: block !important;
+            background-position: bottom !important;
+            background-size: contain !important;
+            height: 100% !important;
+        }
+
+        .content {
+            text-align: center;
+            padding: 3rem 0 0 2rem;
+            width: 50%;
+
+            @media (max-width: $small) {
+                padding: 2rem !important;
+                width: 100% !important;
+            }
+
+            .box1 {
+                font-size: 16px;
+                line-height: 28px;
+            }
+
+            .box2 {
+                font-size: 48px;
+                line-height: 48px;
+                font-weight: 600;
+                color: $primary-color;
+                font-family: $secondary-font;
+                margin-top: 1rem;
+            }
+
+            .box3 {
+                font-size: 16px;
+                line-height: 28px;
+                color: $secondary-text;
+                margin-bottom: 1.5rem;
+
+                @media (max-width: $small) {
+                    margin-bottom: 5.5rem;
+
+                }
+            }
+
+            .ctaButton {
+                @include quinary_button;
+                max-width: 319px;
+                width: 100%;
+                margin: auto;
+                margin-bottom: 2.5rem;
+            }
+        }
+    }
+}

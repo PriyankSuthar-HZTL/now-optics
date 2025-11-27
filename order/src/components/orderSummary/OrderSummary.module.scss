@@ -1,0 +1,108 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+body {
+  .order_confirmation_section {
+    max-width: 1150px;
+    margin: auto;
+    width: 100%;
+    background: $white;
+    border: 1px solid $grey;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+  }
+}
+
+.orderSummary {
+  background-color: $primary-bg;
+
+  .orderSummaryInnerContainer {
+    @include iris_container;
+
+    .orderSummaryContainer {
+      max-width: 800px;
+      padding: 20px 0;
+      margin: auto;
+    }
+
+    .heading {
+      @include fontFSWH($primary-font, 32px, 700, 32px);
+      color: $primary-color;
+    }
+
+    .subHeading {
+      @include fontFSWH($primary-font, 28px, 600, 28px);
+      color: $secondary-color;
+      margin: 16px 0 10px;
+    }
+
+    .description {
+      @include fontFSWH($primary-font, 14px, 400, 28px);
+      color: $secondary-color;
+    }
+
+    .orderDetails {
+      margin: 20px 0;
+      @include fontFSWH($primary-font, 14px, 400, 28px);
+      color: $secondary-color;
+
+      span {
+        display: block;
+      }
+    }
+
+    .shippingDetails {
+      @include fontFSWH($primary-font, 14px, 400, 28px);
+      color: $secondary-color;
+
+      span {
+        display: block;
+      }
+
+      .shippingDetailHeading {
+        @include fontFSWH($primary-font, 20px, 400, 28px);
+        color: $secondary-color;
+        margin: 16px 0 10px;
+      }
+    }
+
+    .productContianer {
+      padding: 16px;
+      border: 1px solid rgba($secondary-text, 0.3);
+      border-radius: 5px;
+      margin-top: 20px;
+      max-width: 800px;
+
+      .imageContainer {
+        display: flex;
+        align-items: center;
+        column-gap: 20px;
+
+        .productName {
+          display: block;
+          @include fontFSWH($primary-font, 20px, 600, 28px);
+          color: $primary-text;
+        }
+
+        .modelNumber {
+          display: block;
+          @include fontFSWH($primary-font, 16px, 400, 18px);
+          color: $primary-text;
+        }
+      }
+
+      .productSpecificationContainer {
+        margin: 20px 0;
+        display: flex;
+        justify-content: space-between;
+        @include fontFSWH($primary-font, 16px, 400, 18px);
+        color: $secondary-color;
+      }
+    }
+  }
+}
+
+.orderSummaryContainer {
+  min-height: 50vh;
+}

@@ -1,0 +1,81 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+.getStartedContainer {
+  @include iris_container;
+  background-color: $white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .bannerHeading {
+    color: $secondary-text;
+    margin-bottom: 25px;
+    text-align: center;
+    @include fontFSWH($primary-font, 22px, 500, 25px);
+    text-transform: uppercase;
+  }
+  .imageContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    @media (max-width: $large) {
+      flex-direction: column;
+      gap:20px;
+    }
+    .imageSection {
+      width: 33%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 200px;
+      margin-bottom: 20px;
+      @media (max-width: $large) {
+        flex-direction: row;
+        align-items: flex-start;
+        width: 50%;
+        gap: 30px;
+        margin-bottom: 0px;
+      }
+      @media (max-width: $small) {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap:15px;
+      }
+      .bannerImage {
+        border: none;
+        height: auto;
+        cursor: pointer;
+      }
+      .imageText {
+        margin: 0 auto;
+        text-align: center;
+        color: $secondary-text;
+        margin: 30px 0px 0px 0px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $small){
+          margin: 20px 0 0 0;
+          @include fontFSWH($primary-font, 16px, 400, 22px);
+        }
+      }
+    }
+  }
+  .btnContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+    .visionBtn {
+      @include secondary_button;
+      width: 50%;
+      @media (max-width: $small) {
+        width: 100%;
+        margin:0px;
+      }
+    }
+  }
+}

@@ -1,0 +1,144 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.editDeviceModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 3px;
+    border-bottom: 1px solid $tertiary-text;
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: 768px) {
+        padding-left: 10px;
+      }
+    }
+  }
+
+  .crossBtn {
+    justify-content: flex-end;
+  }
+
+  .deviceContainer {
+    max-height: 65vh;
+    overflow-y: auto;
+  }
+
+  .formWrapper {
+    margin-bottom: 35px;
+  }
+
+  .formGroup {
+    overflow-y: auto;
+    height: 100%;
+    max-height: 65vh;
+    margin-bottom: 20px;
+
+    @media (max-width: 768px) {
+      padding-left: 10px;
+      max-height: 60vh;
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 12px, 500, 18px);
+      color: $primary-text;
+      padding-top: 15px;
+      padding-bottom: 7px;
+    }
+
+    .textInput {
+      margin: auto;
+      width: 50%;
+
+      p {
+        margin-left: 0;
+        margin-top: 5px;
+      }
+
+      input {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+      }
+
+      label {
+        color: $tertiary-text;
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+      }
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+  }
+
+  .editBtn {
+    @include primary_button;
+  }
+
+  .formRowContainer {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+    }
+
+    .formFieldContainer {
+      padding: 10px;
+    }
+  }
+
+  .errorHelperText {
+    color: $red;
+    margin-left: 14px;
+  }
+
+  .tableHeadText {
+    @include fontFSWH($primary-font, 14px, 500, 17px);
+    font-style: normal;
+    color: $primary-text;
+  }
+
+  .removeDefault {
+    color: $primary-text;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .terminalInput {
+    margin: auto;
+
+    p {
+      margin-left: 0;
+      margin-top: 5px;
+    }
+
+    input {
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+    }
+
+    label {
+      color: $primary-text;
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+    }
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+
+  td {
+    color: $tertiary-text;
+    font-size: 14px;
+  }
+
+  #terminalInput {
+    padding: 0;
+  }
+
+  .disablePointer {
+    pointer-events: none;
+    cursor: default;
+  }
+}

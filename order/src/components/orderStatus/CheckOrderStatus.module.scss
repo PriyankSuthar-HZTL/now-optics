@@ -1,0 +1,300 @@
+@import "../../../../assets/styles/_variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.checkOrderStatusPageWrapper {
+  @include iris_container;
+  display: flex;
+  justify-content: center;
+
+  .checkStatusPage {
+    width: 75%;
+    margin-bottom: 50px;
+
+    @media (max-width: $medium) {
+      width: 100%;
+    }
+
+    .heading {
+      font-weight: 600;
+    }
+
+    .message {
+      @include fontFSWH($primary-font, 20px, 300, 40px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 300, 40px);
+      }
+
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 13px, 300, 25px);
+      }
+    }
+
+    .formWrapper {
+      display: flex;
+      gap: 50px;
+      max-width: 800px;
+      width: 100%;
+
+      @media (max-width: $small) {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      & > div {
+        margin: 15px 0px;
+      }
+
+      .label {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+        margin-bottom: 8px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 13px, 400, 17px);
+        }
+      }
+
+      .phoneOrderInputWrapper {
+        width: 100%;
+
+        .inputBox {
+          width: 100%;
+        }
+      }
+
+      .dobWrapper {
+        width: 100%;
+      }
+
+      .phoneOrderInput {
+        border-radius: 10px;
+        border: 1px solid $tertiary-text;
+        background-color: $white;
+        height: 45px;
+        font-family: $primary-font;
+
+        @media (max-width: $extra-large) {
+          height: 36px;
+          font-size: 13px;
+        }
+        @media (max-width: $small) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+
+        & > input::placeholder {
+          color: $primary-text;
+        }
+
+        color: $primary-text;
+
+        & > fieldset {
+          border-color: transparent !important;
+        }
+      }
+
+      .phoneOrderInputError {
+        border: 1px solid $red;
+      }
+    }
+
+    .bottomMessage {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      @include marginTBLR(20px, 0px, 0px, 0px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 13px, 400, 25px);
+      }
+    }
+
+    .checkStatusBtn {
+      @include primary_button;
+    }
+  }
+
+  .statusPageWrapper {
+    width: 75%;
+    margin: 20px auto 50px auto;
+
+    .headerContainer {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .description {
+      @include fontFSWH($primary-font, 24px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 20px, 400, 17px);
+      }
+
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+      }
+    }
+
+    .summary {
+      margin: 20px 0px;
+
+      & > p {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .orderDetailsContainer {
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      .phoneNumber {
+        margin-top: 20px;
+      }
+      & > :nth-child(2) {
+        border-right: 1px solid $primary-text;
+      }
+
+      & > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        & > p {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+
+      @media (max-width: $small) {
+        grid-template-columns: 1fr;
+
+        & > :nth-child(2) {
+          border-right: none;
+        }
+
+        row-gap: 20px;
+
+        & > div {
+          justify-content: flex-start;
+        }
+      }
+
+      column-gap: 20px;
+      justify-content: space-between;
+
+      .imageContainer {
+        width: 100%;
+        max-width: 200px;
+
+        .productImage {
+          width: 100%;
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+
+    .tooltip {
+      @include fontFSWH($primary-font, 12px, 400, 20px);
+      padding: 10px;
+      width: 250px;
+      opacity: 1;
+
+      @media (max-width: $small) {
+        width: 150px;
+      }
+    }
+
+    .addressContainer {
+      p {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .timings {
+        .icons {
+          margin: 10px 0px;
+        }
+
+        .time {
+          display: flex;
+          gap: 10px;
+          align-items: flex-start;
+          margin: 10px 0px;
+
+          .timeItem {
+            display: flex;
+            gap: 20px;
+            justify-content: flex-start;
+            .day {
+              width: 10%;
+            }
+          }
+
+          .highlight {
+            & > p {
+              @include fontFSWH($primary-font, 16px, 600, 20px);
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 500, 17px);
+              }
+            }
+          }
+        }
+
+        .arrowDown {
+          vertical-align: middle;
+          cursor: pointer;
+        }
+
+        .showTime {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          margin-top: 10px;
+        }
+      }
+    }
+  }
+
+  .orderStatusWrapper {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    width: 100%;
+    margin-top: 12px;
+    margin-bottom: 10px;
+  }
+
+  .header {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    margin-bottom: 10px;
+
+    .backIcon {
+      cursor: pointer;
+    }
+
+    & > p {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}

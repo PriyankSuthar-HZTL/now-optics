@@ -1,0 +1,297 @@
+@import "./../../../../../assets/styles/mixin";
+@import "./../../../../../assets/styles/variables";
+
+.myAccountProfileWrapper {
+  .myAccountProfileCard {
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: 1px solid $grey;
+
+    .menuItemHeading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-left: 10px;
+
+      .mainHeading {
+        display: flex;
+        @include fontFSWH($secondary-font, 28px, 400, 38px);
+      }
+    }
+
+    .personalDetails {
+      display: flex;
+      width: 100%;
+      max-width: 1100px;
+      justify-content: space-between;
+      padding-left: 10px;
+      @media (max-width: $medium) {
+        display: block;
+      }
+
+      & > last-child td,
+      & > last-child th,
+      th,
+      td {
+        border: 0;
+        padding: 10px 0px;
+        width: 50%;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        &:nth-child(even) {
+          color: $tertiary-text;
+        }
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .personalDetailsTable {
+        width: 100%;
+        max-width: 400px;
+        margin-bottom: 20px;
+        @media (max-width: $small) {
+          max-width: 100%;
+        }
+      }
+    }
+
+    .addressStyles {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 50%;
+    }
+
+    .addressWrapper {
+      display: flex;
+      gap: 100px;
+      flex: 2;
+      width: 100%;
+      max-width: 600px;
+      @media (max-width: $small) {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .address {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $tertiary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      .header {
+        color: $secondary-text;
+        margin-bottom: 10px;
+        @include fontFSWH($primary-font, 18px, 400, 22px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 19px);
+        }
+      }
+    }
+  }
+
+  .noRelation {
+    & > div {
+      margin: 0;
+
+      & > p {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $secondary-text;
+      }
+    }
+  }
+  .sms,
+  .email {
+    padding-right: 60px;
+    display: flex;
+    align-items: center;
+  }
+
+  .reminders {
+    padding-right: 90px;
+  }
+
+  .wrapper {
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding: 0px 10px;
+
+    .addressEditWrapper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .heading {
+      @include fontFSWH($secondary-font, 24px, 400, 32px);
+    }
+  }
+
+  .itemHeading {
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    margin: 25px 0px;
+  }
+
+  .progressBar {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 10px;
+    width: 100%;
+    max-width: 450px;
+    gap: 10px;
+
+    @media (max-width: $extra-large) {
+      max-width: 400px;
+      margin-right: 65px;
+    }
+    @media (max-width: $medium) {
+      justify-content: space-around;
+      max-width: 100%;
+      margin: 40px 0px;
+    }
+    @media (max-width: $small) {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .credit {
+      color: $secondary-text;
+    }
+
+    .profileCompletion {
+      color: $green;
+    }
+
+    .profileProgressWrapper {
+      height: fit-content;
+      cursor: pointer;
+    }
+
+    .circularProgress {
+      border-radius: 100%;
+      box-shadow: 0px 0px 0px 5px $grey inset;
+
+      @media (max-width: $extra-large) {
+        width: 150px !important;
+        height: 150px !important;
+      }
+    }
+  }
+
+  .prefrences {
+    display: flex;
+    align-items: center;
+    margin: 20px 0px;
+    @media (max-width: $medium) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  .communication {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .checkboxContainer {
+    margin-top: 30px;
+    @media (max-width: $small) {
+      margin-top: 5px;
+    }
+
+    span {
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .relationshipContent {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    margin: 10px 0px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .consentProvided {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .noConsent {
+    text-decoration: none;
+  }
+
+  .disclaimer {
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+  }
+
+  .btnAddAddress {
+    @include primary-button;
+    width: 100%;
+    max-width: 219px;
+    margin-top: 20px;
+  }
+
+  .edit {
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: $secondary-text;
+    gap: 5px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+  }
+
+  .relationShipContainer {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px 0px;
+
+    .relationshipList {
+      border-bottom: none;
+      @media (max-width: $small) {
+        & > td {
+          padding-right: 10px;
+        }
+      }
+    }
+
+    .name {
+      border-bottom: none;
+      padding: 0px;
+      margin: 0px;
+    }
+
+    .typeOfRelation {
+      border-bottom: none;
+      padding: 0px;
+    }
+
+    .typeOfAccount {
+      border-bottom: none;
+      padding: 0px;
+      .view {
+        cursor: pointer;
+      }
+    }
+  }
+}

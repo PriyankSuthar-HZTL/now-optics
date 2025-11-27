@@ -1,0 +1,66 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  padding: 6px;
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+
+  .scanModalContent {
+    display: flex;
+    flex-direction: column;
+    .paperCaptureFormControl {
+      max-height: 65vh;
+      overflow-y: auto;
+      @media (max-width: $large) {
+        max-height: 55vh;
+      }
+    }
+
+    .radioLabel {
+      > span {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, 24px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 16px);
+        }
+      }
+    }
+    .btnSection {
+      @include tertiary_button;
+      text-align: center;
+      width: 25%;
+      margin-top: 15px;
+    }
+  }
+  .noRecordText {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 16px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 14px, 400, 16px);
+    }
+  }
+}

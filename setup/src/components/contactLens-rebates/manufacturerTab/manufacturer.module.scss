@@ -1,0 +1,59 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.manufacturerContainer {
+  .manufacturerHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+    .headerRight {
+      .AddNewButton {
+        @include primary_button;
+      }
+    }
+    .viewDeactivatedManufacturersLabel {
+      .viewDeactivatedManufacturersText {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 19px);
+        }
+      }
+
+      @include marginTBLR(0, 0, 0, 40px);
+    }
+
+    .viewDeactivatedManufacturers {
+      color: $tertiary-text;
+    }
+  }
+  .borderLeft {
+    border-left: 1px solid $primary-border !important;
+  }
+  .customSwitchStyle {
+    width: 60px;
+    height: 38px;
+    .MuiSwitch-switchBase {
+      top: -2px;
+    }
+  }
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+  .statusText {
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+}

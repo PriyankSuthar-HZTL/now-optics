@@ -1,0 +1,174 @@
+parameters:
+    - name: nodeVersion
+      default: '16.x'
+    - name: buildConfiguration
+      default: 'Release'
+    - name: projectPath
+      default: 'host'
+    - name: npm_config_cache
+      default: ''
+    - name: npm_cache_hit
+      default: false
+    - name: dependentProjects
+      type: object
+      default:
+      - host
+    - name: stage
+      default: ''
+
+jobs:
+- job: BuildJob  
+
+  variables:
+    - name: npm_cache_hit
+      value:  'false'
+    - name: npm_config_cache
+      value: '$(Pipeline.Workspace)/.npm'
+    
+  steps:
+  
+   - checkout: self
+     clean: false
+
+   - task: NodeTool@0
+     inputs:
+        versionSpec:  '$(nodeVersion)'
+     displayName: 'Install Node.js'
+  
+   - task: Cache@2
+     displayName: Cache npm
+     inputs:
+       key: 'npm | "$(Agent.OS)" | $(Build.SourcesDirectory)/${{ parameters.projectPath }}/package.json'
+       path: $(npm_config_cache)
+       restoreKeys: |
+        npm | "$(Agent.OS)"
+       cacheHitVar: $(npm_cache_hit) 
+  
+   
+   - ${{ each value in parameters.dependentProjects }}:
+     - task: Npm@1
+       displayName: 'Installing packages for ${{ value }}'
+       inputs:
+        command: 'install'
+        workingDir: '$(Build.SourcesDirectory)/${{ value }}'
+    
+   - task: Npm@1
+     displayName: 'Lint for ${{ parameters.projectPath }}'
+     condition: ${{ eq(parameters.stage, 'dev') }}
+     inputs:
+       command: custom
+       verbose: true
+       workingDir: '${{ parameters.projectPath }}'
+       customCommand: 'run lint'
+  
+   - task: Npm@1
+     enabled: false
+     condition: ${{ eq(parameters.stage, 'dev') }}
+     displayName: Run Tests
+     inputs:
+      command: custom
+      customCommand: 'test'
+      workingDir: "$(Build.SourcesDirectory)/${{ parameters.projectPath }}"
+     continueOnError: true
+
+   - task: PublishTestResults@2
+     displayName: 'Publish Test Results '
+     inputs:
+        testResultsFormat: JUnit   
+        testRunTitle: 'Unit test results'
+        testResultsFiles: '**/test/junit.xml'        
+     condition: and(succeededOrFailed(), ${{ eq(parameters.stage, 'dev') }})
+    
+    
+   - task: PublishCodeCoverageResults@1
+     enabled: false
+     condition:  and(succeededOrFailed(), ${{ eq(parameters.stage, 'dev') }})
+     inputs:
+       codeCoverageTool: Cobertura
+       summaryFileLocation: "$(Build.SourcesDirectory)/${{ parameters.projectPath }}/coverage/cobertura-coverage.xml"
+   
+   - powershell: |
+       Get-ChildItem -Path Env:\ | Format-List 
+
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(Build.SourcesDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build:dev'
+     condition: ${{ eq(parameters.stage, 'dev') }}
+    
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(Build.SourcesDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build:qa'
+     condition: ${{ eq(parameters.stage, 'uat') }}
+   
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(Build.SourcesDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build:prod'
+     condition: ${{ eq(parameters.stage, 'prod') }}
+  
+   - powershell: |
+       Get-ChildItem -Path Env:\ | Format-List  
+  
+      
+   - task: CopyFiles@2
+     condition: succeeded()
+     inputs:
+      sourceFolder: '$(Build.SourcesDirectory)/${{ parameters.projectPath }}/.next/standalone'
+      contents: |
+           **/*
+           !server.js
+      targetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+     displayName: 'Copy standalone into the ${{ parameters.projectPath }} folder'
+    
+  
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(Build.SourcesDirectory)/${{ parameters.projectPath }}/.next/static'
+      Contents: '**/*'
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/.next/static'
+     displayName: 'Copy static into the .next folder'
+
+   - task: DownloadSecureFile@1
+     name: webconfigfile
+     displayName: 'Downloading web.config'
+     inputs:
+       secureFile: 'web.config'
+       retryCount: 3
+   - task: DownloadSecureFile@1
+     name: serverfile
+     displayName: 'Downloading server.js'
+     inputs:
+       secureFile: 'server.js'
+       retryCount: 3
+
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(Agent.TempDirectory)'
+      Contents: |
+        server.js
+        web.config
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/'
+ 
+   - task: ArchiveFiles@2
+     displayName: 'Archive files to ${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+     inputs:
+        rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+        replaceExistingArchive: true
+
+   - task: PublishPipelineArtifact@1
+     inputs:
+      targetPath: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+      artifact: '${{ parameters.projectPath }}-${{ parameters.stage }}'
+      publishLocation: 'pipeline'
+      

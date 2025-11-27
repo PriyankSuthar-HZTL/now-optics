@@ -1,0 +1,39 @@
+.skeletonContainer {
+    padding: 0 10px;
+    min-width: 25%;
+
+    @media (max-width: 900px) {
+        min-width: calc(50% - 60px);
+    }
+
+    @media (max-width: 600px) {
+        min-width: calc(70% - 60px);
+    }
+
+    @media (max-width: 500px) {
+        min-width: calc(100% - 60px);
+    }
+
+    .box1 {
+        object-fit: contain;
+        border-radius: 10px;
+        aspect-ratio: 1.5;
+        width: 100%;
+        height: auto;
+        margin-bottom: 0.4rem;
+        max-height: 249px;
+    }
+
+    .box2,
+    .box4 {
+        height: 1.4rem;
+    }
+
+    .box4 {
+        margin-top: 0.7rem;
+
+        @media screen and (max-width: 768px) {
+            display: none;
+        }
+    }
+}

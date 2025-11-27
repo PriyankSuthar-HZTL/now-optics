@@ -1,0 +1,34 @@
+@import "../../../../../assets/styles/_mixin.scss";
+@import "../../../../../assets/styles/_variables.scss";
+
+.pdModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .pdResultContainer {
+    display: flex;
+  }
+}

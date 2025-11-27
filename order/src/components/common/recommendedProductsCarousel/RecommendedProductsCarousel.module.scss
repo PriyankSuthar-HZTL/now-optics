@@ -1,0 +1,156 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.recommendedContainer {
+  @include iris_container;
+  padding-top: 0px;
+  padding-bottom: 90px;
+
+  @media (max-width: $medium) {
+    padding: 0 0 60px 0;
+  }
+}
+
+.recommendedContainerForCart {
+  background-color: $white;
+  margin-top: 20px;
+  padding: 24px;
+
+  @media (max-width: $medium) {
+    padding: 16px;
+  }
+
+  @media (max-width: $small) {
+    padding: 16px 0px;
+  }
+
+  &.right {
+    right: 0px !important;
+  }
+
+  border-radius: 0 0 5px 5px;
+  margin-bottom: 30px;
+}
+
+.productsWrapper {
+  position: relative;
+
+  .arrow {
+    position: absolute;
+    top: 50%;
+    cursor: pointer;
+    color: $tertiary-text;
+    z-index: 1;
+
+    &.left {
+      left: -18px;
+      @media (max-width: 768px) {
+        left: 10px;
+      }
+
+      &::after {
+        transform: rotate(-45deg);
+        margin-left: 2px;
+      }
+    }
+
+    &.right {
+      right: -18px;
+      @media (max-width: 768px) {
+        right: 10px;
+      }
+
+      &::after {
+        transform: rotate(135deg);
+        margin-left: -2px;
+      }
+    }
+
+    &::after {
+      content: "";
+      width: 24px;
+      height: 24px;
+      border-left: 2px solid rgba($footer-gray, 0.66);
+      border-top: 2px solid rgba($footer-gray, 0.66);
+    }
+  }
+
+  .widgetTitle {
+    padding: 0px 8px;
+
+    @include fontFSWH($primary-font, 18px, 400, 25px);
+
+    color: $primary-text;
+    display: block;
+
+    @media (max-width: $medium) {
+      padding: 0 24px;
+    }
+  }
+}
+.productsContainer {
+  margin-top: 2rem;
+  flex-wrap: nowrap !important;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+
+  @media (max-width: $medium) {
+    margin-top: 16px;
+  }
+
+  .productsCard {
+    max-width: 25%;
+    min-width: 25%;
+  }
+  .fromCart {
+    max-width: 33.33%;
+    min-width: 33.33%;
+  }
+
+  @media (max-width: 1060px) {
+    overflow: auto;
+
+    .fromCart {
+      min-width: calc(55% - 60px);
+    }
+  }
+
+  @media (max-width: 900px) {
+    overflow: auto;
+
+    .productsCard {
+      min-width: calc(50% - 60px);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .productsCard {
+      min-width: calc(70% - 60px);
+    }
+  }
+
+  @media (max-width: 500px) {
+    .productsCard {
+      min-width: calc(100% - 60px);
+    }
+  }
+}
+
+.productsContainer::-webkit-scrollbar-track {
+  display: none;
+}
+
+.productsContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.productsContainer::-webkit-scrollbar-thumb {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .productsCard:first-child {
+    margin-left: 20px;
+  }
+}

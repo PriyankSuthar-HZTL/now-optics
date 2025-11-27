@@ -1,0 +1,20 @@
+export const BASE_URL_REST_API = process.env.NEXT_PUBLIC_BASE_URL + "/";
+export const UserSetupUrlConstants = {
+  GET_DOCTOR_LICENSE: BASE_URL_REST_API + "usersetup/user/doctorlicense/grid",
+  DELETE_DOCTOR_LICENSE: BASE_URL_REST_API + "usersetup/user/doctorlicense/{0}",
+  ADD_DOCTOR_LICENSE: BASE_URL_REST_API + "usersetup/user/doctorlicense",
+  GET_USER_TYPE: BASE_URL_REST_API + "usersetup/usertype",
+  ADD_USER_SETUP: BASE_URL_REST_API + "usersetup/user",
+  GET_USER_SETUP_DETAILS: BASE_URL_REST_API + "usersetup/user/{0}",
+  GET_USER_SETUP_DOCTOR_LICENSE_INFO: BASE_URL_REST_API + "userSetup/user/doctorLicenseInfo/{0}",
+  PUT_USER_SETUP_DOCTOR_LICENSE_INFO: BASE_URL_REST_API + "userSetup/user/doctorlicense/updatedoctorlicense",
+  PUT_USER_SETUP_BASIC_INFO: BASE_URL_REST_API + "usersetup/user/basicinfo/updatebasicuserinfo",
+  PUT_USER_SETUP_AVILAIBILITY_INFO: BASE_URL_REST_API + "usersetup/user/useravailability/updateuseravailability",
+  ADD_USER_SETUP_PAY_INFO: BASE_URL_REST_API + "usersetup/user/doctorpayinfo",
+  GET_USER_SETUP_PAY_INFO_BY_ID: BASE_URL_REST_API + "userSetup/user/doctorPayInfo/{0}",
+  DELETE_USER_SETUP_PAY_INFO: BASE_URL_REST_API + "usersetup/user/doctorpayinfo/{0}",
+  PUT_USER_SETUP_PAY_INFO: BASE_URL_REST_API + "usersetup/user/doctorpayinfo/updatedoctorpayinfo",
+  PUT_USER_TYPE: BASE_URL_REST_API + "usersetup/user/{0}",
+  UNLINK_PATIENT_SETUP: BASE_URL_REST_API + "usersetup/user/patient/{0}",
+  LINK_PATIENT_SETUP: BASE_URL_REST_API + "usersetup/user/patient",
+};

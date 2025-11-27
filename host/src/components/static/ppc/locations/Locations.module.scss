@@ -1,0 +1,70 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.boxContainer {
+    background: $primary-bg;
+    padding-top: 2rem;
+
+    .locationsContainer {
+        @include iris_container;
+        position: relative;
+
+        .title {
+            padding-top: 80px;
+            font-size: 24px;
+            line-height: 33px;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            font-family: $secondary-font;
+
+            @media screen and (max-width: $small) {
+                padding-top: 0px;
+                font-size: 14px;
+                line-height: 21px;
+                text-align: left;
+                text-transform: uppercase;
+                font-family: poppins;
+            }
+        }
+
+        .list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            padding-bottom: 2rem;
+            max-width: calc(1070px + 1rem);
+            margin: auto;
+
+            @media screen and (max-width: $small) {
+                display: block;
+            }
+        }
+
+        .loadMoreContainer {
+            text-align: center;
+            padding-bottom: 2rem;
+
+            .loadMoreBtn {
+                @include primary_link;
+                color: $primary-color;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 25px;
+                margin-bottom: 0 !important;
+            }
+        }
+
+        .noStoresBox {
+            text-align: center;
+            padding: 4rem 0;
+            font-size: 18px;
+            line-height: 27px;
+
+            .noStoresSuggestion {
+                font-weight: 600;
+            }
+        }
+    }
+}

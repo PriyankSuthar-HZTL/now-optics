@@ -1,0 +1,67 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.addStoreModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .crossBtn {
+      justify-content: flex-end;
+    }
+  }
+  .accordions {
+    overflow-y: auto;
+    max-height: 70vh;
+  }
+
+  .summaryRoot {
+    padding: 10px 20px;
+    min-height: 50px;
+  }
+
+  .accordionRoot {
+    margin-bottom: 10px;
+    border: 1px solid $primary-border;
+    box-shadow: none;
+    border-radius: 5px;
+
+    &::before {
+      display: none;
+    }
+
+    .accordionSummary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+      margin: 0;
+    }
+
+    .accordionTitle {
+      margin-top: 0;
+      @include fontFSWH($primary-font, 18px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 19px);
+      }
+    }
+  }
+
+  .addButton {
+    margin-top: 20px;
+    @include primary_button;
+  }
+}

@@ -1,0 +1,47 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.myAccountOrderHistoryWrapper {
+  min-height: 700px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  .orderTableContainer {
+    margin: 20px;
+
+    @media (max-width: 768px) {
+      margin: 15px;
+    }
+    .orderHistoryTable {
+      border-left: 1px solid $primary-border;
+      .orderHistoryColumnHeading {
+        color: $black;
+        @include fontFSWH($primary-font, 14px, 400, 18px);
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        .printIcon {
+          cursor: pointer;
+        }
+        .reorderIcon {
+          cursor: pointer;
+        }
+      }
+    }
+  }
+  .reorderAndSaveWrapper {
+    margin: 20px;
+    .noRecordsFoundText {
+      color: $black;
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+      margin: 5px 0px 0px 5px;
+    }
+    .easyReorderTableRow {
+      border-left: 1px solid $primary-border;
+    }
+    .editIcon {
+      cursor: pointer;
+    }
+  }
+}

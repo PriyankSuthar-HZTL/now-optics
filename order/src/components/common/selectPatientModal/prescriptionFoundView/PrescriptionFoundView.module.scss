@@ -1,0 +1,105 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.selectPatientModalContainer {
+  background-color: $white;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  outline: none;
+  width: 100%;
+  max-width: 650px;
+
+  .heading {
+    text-align: left;
+  }
+
+  .crossIcon {
+    position: absolute;
+    cursor: pointer;
+    top: 28px;
+    right: 20px;
+  }
+
+  .prescriptionImageContainer {
+    max-height: 500px;
+    width: 100%;
+  }
+
+  .prescriptionImage {
+    height: 100%;
+    width: 100%;
+  }
+
+  .prescriptionScreenButtonContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 12px;
+    margin-top: 25px;
+
+    .backButton {
+      @include secondary_button;
+      padding: 12px 70px;
+      margin: 0;
+    }
+
+    .nextButton {
+      @include primary_button;
+      padding: 12px 70px;
+    }
+  }
+
+  .valuesContianer {
+    display: flex;
+    width: fit-content;
+    margin: auto;
+    column-gap: 50px;
+    padding: 20px;
+
+    @media (max-width: $small) {
+      padding: 10px;
+      column-gap: 20px;
+    }
+
+    .verticleLine {
+      width: 0.2px;
+      background-color: $black;
+    }
+
+    h2 {
+      margin: 20px 0;
+    }
+
+    .objectKeysContianer {
+      h2 {
+        @include fontFSWH($primary-font, 18px, 600, 20px);
+        color: transparent;
+      }
+
+      .key {
+        @include fontFSWH($primary-font, 16px, 400, 18px);
+        color: $secondary-text;
+        text-align: left;
+      }
+    }
+
+    .valuesContainer {
+      h2 {
+        @include fontFSWH($primary-font, 18px, 600, 20px);
+        color: $secondary-text;
+      }
+    }
+
+    .column {
+      display: flex;
+      flex-direction: column;
+      row-gap: 10px;
+
+      .value {
+        @include fontFSWH($primary-font, 16px, 400, 18px);
+      }
+    }
+  }
+}

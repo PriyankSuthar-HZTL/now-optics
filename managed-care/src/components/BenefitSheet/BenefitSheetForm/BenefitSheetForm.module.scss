@@ -1,0 +1,142 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $primary-border;
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 18px, 400, 20px);
+      }
+    }
+  }
+  .formGroup {
+    overflow-y: auto;
+    height: 100%;
+    max-height: 70vh;
+    .benefitSheetFormTableCell {
+      padding-bottom: 5px;
+      border-bottom: none;
+    }
+    .benefitSheetFormTableHeading {
+      border-bottom: 1px solid $primary-border;
+      margin-bottom: 10px;
+    }
+    .benefitSheetFormTableContainer {
+      padding: 10px;
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+    }
+    .benefitSheetFormTableHeadingText {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+      padding-bottom: 10px;
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      padding-top: 10px;
+      padding-bottom: 10px;
+      color: $black;
+    }
+    .insurenceMaskingInputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      padding-top: 10px;
+      padding-bottom: 5px;
+    }
+    .textInput {
+      margin: auto;
+      input {
+        padding: 10px 15px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      textArea {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+    .multipleSelectInput {
+      width: 100%;
+      fieldset {
+        border-radius: 10px;
+      }
+      div {
+        div {
+          display: flex;
+          align-items: center;
+          justify-content: flex-start;
+          padding: 3px 0px 3px 8px;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+
+    .selectInput {
+      width: 100%;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+
+      div {
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+  }
+  .submitButton {
+    @include primary_button;
+    margin-top: 10px;
+  }
+}
+
+.menuItem {
+  &:hover {
+    cursor: pointer;
+    background-color: $primary-border;
+  }
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+  color: $black;
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

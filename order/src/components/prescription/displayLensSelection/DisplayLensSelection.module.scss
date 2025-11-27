@@ -1,0 +1,68 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.container {
+  .dfexSpaceBetween {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .framePriceContainer {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .ml10 {
+    margin-left: 10px;
+  }
+  .bundleItemSummary {
+    .title {
+      margin-left: 10px;
+      @include fontFSWH($primary-font, 16px, 300, 20px);
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 300, 17px);
+      }
+      .editBtn {
+        margin-left: 10px;
+        @include fontFSWH($primary-font, 16px, 300, 20px);
+        color: $secondary-text;
+        text-decoration: underline;
+        text-transform: capitalize;
+        padding: 0;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 300, 17px);
+        }
+      }
+    }
+  }
+
+  .title {
+    @include fontFSWH($primary-font, 16px, 300, 20px);
+    color: $black;
+    margin-bottom: 10px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 14px, 300, 18px);
+    }
+  }
+
+  .prices {
+    @include fontFSWH($primary-font, 18px, 400, 22px);
+    margin-left: 10px;
+    color: $black;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+    @media (max-width: $large) {
+      @include fontFSWH($primary-font, 14px, 300, 18px);
+    }
+    .oldPrice {
+      margin-right: 5px;
+      text-decoration: line-through;
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 300, 16px);
+      }
+    }
+  }
+}

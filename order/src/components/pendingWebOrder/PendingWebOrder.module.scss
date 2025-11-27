@@ -1,0 +1,23 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.pendingWebOrderWrap {
+  @include iris_container;
+  .pendingWebOrderContainerWrapper {
+    .borderLeft {
+      border-left: 1px solid $primary-border !important;
+    }
+    .pendingWebOrderHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .linkStyle {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: $primary-color;
+    }
+  }
+}

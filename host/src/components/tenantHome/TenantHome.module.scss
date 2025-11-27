@@ -1,0 +1,287 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.pageWrapper {
+  padding: 0;
+
+  .heroSectionWrapper {
+    line-height: 18px;
+    font-family: Open Sans, Arial, $primary-font, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: #fff;
+    background-position: 50%;
+    background-size: cover;
+
+    .heroSectionContainer {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 50px;
+      margin-top: 50px;
+
+      h2 {
+        font-family: Nunito, Helvetica, Arial, Lucida, $primary-font, sans-serif;
+        font-size: 60px;
+        font-weight: 500;
+        line-height: 1em;
+        color: #fff;
+        padding-bottom: 10px;
+        margin: 0;
+        text-align: center;
+        padding-top: 22px;
+        letter-spacing: -1px;
+
+        @media screen and (max-width: 1080px) {
+          font-size: 45px;
+        }
+        @media screen and (max-width: 768px) {
+          font-size: 35px;
+        }
+        @media screen and (max-width: $small) {
+          font-size: 20px;
+        }
+      }
+      p {
+        font-family: Nunito, Helvetica, Arial, Lucida, $primary-font, sans-serif;
+        font-size: 22px;
+        font-weight: 500;
+        line-height: 2.1em;
+        color: #fff;
+        padding-bottom: 10px;
+        margin: 0;
+
+        @media screen and (max-width: $small) {
+          font-size: 12px;
+          line-height: 1.7em;
+        }
+      }
+
+      @media screen and (max-width: $small) {
+        margin-bottom: 10px;
+        margin-top: 10px;
+      }
+    }
+  }
+
+  .wwsfSectionWrapper {
+    line-height: 18px;
+    font-family: Open Sans, Arial, $primary-font, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    .wwsfSectionContainer {
+      line-height: 18px;
+      font-family: Open Sans, Arial, $primary-font, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-bottom: 40px;
+      width: 100%;
+
+      &.ImgLeft {
+        padding-right: 30px;
+
+        @media screen and (max-width: $medium) {
+          padding: 0 20px !important;
+        }
+      }
+      &.ImgRight {
+        padding-left: 30px;
+
+        @media screen and (max-width: $medium) {
+          padding: 0 20px !important;
+        }
+      }
+
+      .wwsfGrid {
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        flex-direction: row;
+
+        &.mobile {
+          flex-direction: column;
+        }
+
+        .wwsfGrid2 {
+          box-sizing: border-box;
+          margin: 0;
+          flex-direction: row;
+          max-width: 50%;
+
+          &.mobile {
+            max-width: 100%;
+          }
+
+          &.forMobile {
+            display: none;
+
+            @media screen and (max-width: $medium) {
+              display: block;
+            }
+          }
+          &.forDesktop {
+            display: block;
+
+            @media screen and (max-width: $medium) {
+              display: none;
+            }
+          }
+
+          img {
+            @media screen and (max-width: $medium) {
+              margin: 0 -20px !important;
+              width: calc(100% + 40px) !important;
+            }
+          }
+
+          @media screen and (max-width: $medium) {
+            max-width: 100%;
+          }
+        }
+
+        @media screen and (max-width: $medium) {
+          flex-direction: column;
+        }
+      }
+
+      @media screen and (max-width: $medium) {
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  .wwsfSectionDesc {
+    line-height: 18px;
+    font-family: Open Sans, Arial, $primary-font, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    width: 100%;
+
+    &.ImgLeft {
+      padding-left: 12%;
+      padding-right: 10%;
+
+      @media screen and (max-width: $medium) {
+        padding-left: 0%;
+        padding-right: 0%;
+      }
+    }
+    &.ImgRight {
+      padding-right: 12%;
+      padding-left: 10%;
+
+      @media screen and (max-width: $medium) {
+        padding-right: 0%;
+        padding-left: 0%;
+      }
+    }
+
+    &.descOnly {
+      padding: 0;
+      @media screen and (min-width: $medium) and (max-width: 1400px) {
+        padding: 0 50px;
+      }
+    }
+
+    .wwsfSectionHeading {
+      h2 {
+        font-family: Lato, Helvetica, Arial, Lucida, $primary-font, sans-serif;
+        font-size: 30px;
+        font-weight: 500;
+        line-height: 1.4em;
+        color: #383838;
+
+        @media screen and (max-width: $small) {
+          font-size: 22px;
+          line-height: 1.2em;
+        }
+      }
+    }
+
+    h3 {
+      font-family: Lato, Helvetica, Arial, Lucida, $primary-font, sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1em;
+      color: #383838;
+
+      @media screen and (max-width: $small) {
+        font-size: 14px;
+      }
+    }
+
+    ul,
+    ol {
+      padding-left: 15px;
+    }
+
+    p {
+      padding-bottom: 1em;
+      margin: 0;
+      color: #383838;
+      font-family: Open Sans, Arial, $primary-font, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+
+      @media screen and (max-width: $small) {
+        font-size: 12px;
+        line-height: 20px;
+      }
+
+      strong {
+        font-weight: 700;
+      }
+    }
+
+    .appointmentBtn {
+      @include primary_button;
+      display: flex;
+      margin: auto;
+    }
+  }
+
+  .wwsfSectionImage {
+    display: block;
+    line-height: 18px;
+    font-family: Open Sans, Arial, $primary-font, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    object-fit: cover;
+    color: transparent;
+
+    &.mobile {
+      display: none;
+    }
+
+    @media screen and (max-width: $medium) {
+      &.desktop {
+        display: none;
+      }
+      &.mobile {
+        display: block;
+      }
+    }
+  }
+
+  .container {
+    @include iris_container;
+  }
+}

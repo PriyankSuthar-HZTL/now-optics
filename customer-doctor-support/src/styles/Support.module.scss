@@ -1,0 +1,11 @@
+@import "../../.././assets/styles/_variables.scss";
+@import "../../.././assets/styles/_mixin.scss";
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+  @include fontFSWH($primary-font, 16px, 400, 19px);
+}

@@ -1,0 +1,62 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.appointmentModalWrapper {
+  @include iris_modal_container;
+  max-width: 1600px;
+  width: 95%;
+  background: $white;
+  border-radius: 5px;
+  @include paddingTBLR(20px, 20px, 20px, 20px);
+
+  @media (max-width: $extra-large) {
+    @include paddingTBLR(15px, 15px, 15px, 15px);
+    max-width: 1320px;
+  }
+
+  .headingOuterWrappper {
+    @include displayFlex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+
+    .headingWrapper {
+      @include displayFlex;
+      justify-content: flex-start;
+      align-items: center;
+
+      .heading {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+        }
+      }
+    }
+
+    .closeIconWrapper {
+      @include displayFlex;
+      align-items: center;
+    }
+  }
+
+  .divider {
+    border: 1px solid $primary-border;
+    @include marginTBLR(12px, 12px, 0px, 0px);
+
+    @media (max-width: $extra-large) {
+      @include marginTBLR(10px, 0px, 0px, 0px);
+    }
+  }
+
+  .footerContent {
+    @include paddingTBLR(10px, 10px, 0px, 0px);
+    background: $white;
+
+    @media (max-width: $extra-large) {
+      margin: 0;
+      padding: 0;
+    }
+  }
+}

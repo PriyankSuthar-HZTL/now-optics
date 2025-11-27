@@ -1,0 +1,135 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.eyeExamContainer {
+    text-align: center;
+    padding: 40px 0;
+
+    .title {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 44px;
+        font-family: $secondary-font;
+
+        @media (max-width: $small) {
+            font-size: 28px;
+            line-height: 30px;
+        }
+    }
+
+    .subTitle {
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 30px;
+
+        @media (max-width: $small) {
+            font-size: 10px;
+        }
+    }
+
+    .iconContainer {
+        display: flex;
+        justify-content: space-between;
+        @include iris_container;
+        margin: 3rem auto 4rem auto;
+        padding: 0 50px;
+        max-width: 1090px !important;
+
+        @media screen and (max-width: $small) {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .imageContainer {
+            @media (max-width: $small) {
+                width: calc(50% - 10px);
+            }
+        }
+
+        .imageBox {
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+
+            @media (max-width: $small) {
+                transform: scale(0.75);
+            }
+        }
+
+        .imageText {
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 24px;
+            color: $secondary-text;
+
+            @media (max-width: $small) {
+                font-size: 14px;
+                line-height: 16px;
+            }
+        }
+    }
+
+    .tableContainer {
+        @include iris_container;
+        max-width: 1090px !important;
+
+        table {
+            width: 100%;
+            border-spacing: 0;
+            color: $secondary-text;
+        }
+
+        table tr:last-child {
+            font-weight: 600;
+        }
+
+        table tr:last-child td:last-child {
+            color: $primary-color;
+        }
+
+        .tableHead {
+            font-size: 10px;
+            line-height: 16px;
+            padding: 10px;
+        }
+
+        .tableBody {
+            font-size: 1rem;
+            font-weight: 500;
+
+            @media (max-width: $small) {
+                font-size: 14px;
+                line-height: 16px;
+            }
+
+            td {
+                border: 1px solid $primary-border;
+                padding: 10px;
+            }
+        }
+    }
+
+    .disclaimerBtnBox {
+        width: 100%;
+        text-align: left;
+    }
+
+    .popperContainer {
+        z-index: 3;
+        font-size: 16px;
+
+        @media screen and (max-width: 1340px) {
+            font-size: 14px;
+        }
+    }
+
+    .disclaimerBtn {
+        @include primary_link;
+        font-size: 12px;
+        line-height: 18px;
+    }
+}

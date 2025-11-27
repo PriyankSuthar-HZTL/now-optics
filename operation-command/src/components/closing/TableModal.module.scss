@@ -1,0 +1,29 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.closingTableModalWrapper {
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      font-style: normal;
+      color: $black;
+      margin: 0px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+      }
+    }
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        width: 12px;
+        height: 12px;
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.storeContainer {
+  .storeHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 13px;
+    align-items: center;
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+      .viewDeactivatedStoreCheckBoxLabel {
+        .viewDeactivatedStoreCheckBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+      .viewDeactivatedStoreCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  th {
+    &:last-child {
+      border-right: none;
+    }
+    @include fontFSWH($primary-font, 14px, 400, 16px);
+    @include paddingTBLR(16px, 16px, 10px, 5px);
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+    padding-right: 5px;
+  }
+
+  #editIcon {
+    height: 20px;
+    width: 22px;
+  }
+
+  #deleteIcon {
+    height: 20px;
+    width: 20px;
+  }
+}
+
+.filterWrapper {
+  border: 2px solid $grey;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 22px;
+
+  .filterHeading {
+    @include fontFSWH($secondary-font, 28px, 500, 34px);
+    color: $secondary-color;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 22px, 500, 28px);
+    }
+  }
+
+  .wrapper {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    .multiSelectWidth {
+      min-width: 30%;
+
+      @media (max-width: $extra-large) {
+        min-width: 26%;
+      }
+    }
+
+    .btnWrapper {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 31px;
+      .btn {
+        @include primary_button;
+      }
+      .secondary_btn {
+        @include tertiary_button;
+      }
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}

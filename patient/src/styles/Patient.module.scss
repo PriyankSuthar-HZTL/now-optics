@@ -1,0 +1,9 @@
+@import "../../../assets/styles/variables";
+@import "../../../assets/styles/_mixin.scss";
+
+.patientPageContainer {
+  .pageHeadingSection {
+    display: flex;
+    align-items: center;
+  }
+}

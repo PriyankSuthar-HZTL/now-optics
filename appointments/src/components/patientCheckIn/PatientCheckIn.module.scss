@@ -1,0 +1,10 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.patientCheckInWrapper {
+  @include marginTBLR(0px, 13px, 0px, 0px);
+  .patientCheckInButton {
+    @include primary_button;
+    width: 100%;
+  }
+}

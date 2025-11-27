@@ -1,0 +1,170 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.addRelationFormContainer {
+  .formNameHeading {
+    color: $primary-text;
+    @include fontFSWH($secondary-font, 20px, 400, normal);
+    font-style: normal;
+    @include marginTBLR(25px, 10px, 5px, 5px);
+    text-transform: capitalize;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 18px, 400, normal);
+    }
+  }
+
+  .formFields {
+    display: flex;
+    flex-direction: column;
+
+    .formLabel {
+      color: $primary-text;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      font-style: normal;
+      margin-top: 20px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+      }
+    }
+
+    .mobileInput {
+      display: grid;
+
+      .mobileNumber {
+        width: 100%;
+      }
+
+      .countryCode {
+        margin-top: 9px;
+        height: 51px;
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        align-items: center;
+        padding-top: 4px;
+        border-radius: 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+          height: 36px;
+        }
+
+        > div {
+          margin: 0px;
+          height: auto !important;
+        }
+      }
+    }
+
+    .selectSection {
+      > label {
+        padding-top: 4px;
+      }
+
+      > div {
+        margin-top: 9px;
+        height: 45px;
+        border-radius: 10px;
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        align-items: center;
+        padding-top: 4px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+          height: 36px;
+        }
+      }
+    }
+
+    .genderRadioBox {
+      margin-top: 20px;
+
+      .genderInput {
+        margin-top: 15px;
+
+        label > span {
+          @include fontFSWH($primary-font, 16px, 400, normal);
+          font-style: normal;
+          @include paddingTBLR(0px, 0px, 14px, 0px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, normal);
+          }
+        }
+      }
+    }
+
+    .consentRadioBox {
+      margin-top: 20px;
+
+      .consentInput {
+        margin-top: 15px;
+
+        label > span {
+          color: $secondary-text;
+          @include fontFSWH($primary-font, 16px, 400, normal);
+          font-style: normal;
+          @include paddingTBLR(0px, 0px, 14px, 0px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, normal);
+          }
+        }
+      }
+    }
+
+    .dobPicker {
+      margin: 0px;
+    }
+
+    .genderErrorText {
+      color: $red;
+      margin-top: 10px;
+      margin-left: 16px;
+    }
+  }
+
+  .textInput {
+    margin: 0px;
+
+    > div {
+      margin-top: 9px;
+      margin-bottom: 0px;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        height: 36px;
+      }
+    }
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 18px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 15px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $secondary-text;
+    }
+  }
+
+  .disabledInput {
+    background-color: $primary-border;
+  }
+
+  .createAccBtn {
+    position: fixed;
+    bottom: 15px;
+    width: 93% !important;
+    @include primary_button;
+  }
+}

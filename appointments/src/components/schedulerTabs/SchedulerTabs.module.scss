@@ -1,0 +1,47 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.schedulerTabsWrapper {
+  margin-bottom: 10px;
+  .schedulerTabs {
+    min-height: 35px;
+    @media (max-width: $extra-large) {
+      min-height: 28px;
+    }
+    .schedulerTab {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      @include paddingTBLR(8px, 8px, auto, auto);
+      text-align: center;
+      color: $secondary-text;
+      background: $white;
+      text-transform: none;
+      min-height: 35px;
+      border-radius: 2px;
+      opacity: 0.8;
+      @media (max-width: $extra-large) {
+        min-height: 28px;
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+      &:active {
+        background: $secondary-color;
+        color: white;
+      }
+    }
+    .schedulerSelectedTab {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      @include paddingTBLR(8px, 8px, auto, auto);
+      text-align: center;
+      background: $secondary-color;
+      text-transform: none;
+      min-height: 35px;
+      color: $white;
+      border-radius: 2px;
+      opacity: 1;
+
+      @media (max-width: $extra-large) {
+        min-height: 28px;
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+  }
+}

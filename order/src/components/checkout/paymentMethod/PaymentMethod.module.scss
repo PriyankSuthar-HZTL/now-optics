@@ -1,0 +1,175 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.paymentMethod {
+  display: flex;
+  flex-direction: column;
+  row-gap: 26px;
+
+  .hr {
+    width: 100%;
+    height: 0.1px;
+    background-color: rgba($secondary-text, 0.2);
+  }
+
+  .creditAmount {
+    background-color: $white;
+    border-radius: 10px;
+    border: 1px solid $grey;
+
+    .taxExemptContainer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+
+      .title {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 18px);
+        }
+      }
+    }
+
+    .overrideContainer {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0px 20px;
+      .creditAmountInputContainer {
+        display: flex;
+        align-items: center;
+        column-gap: 28px;
+      }
+      .applyCreditBtn {
+        @include primary_button;
+        cursor: pointer;
+      }
+    }
+
+    .creditAmountContainer {
+      padding: 0px 20px;
+
+      .AvailableBalanceContiner {
+        display: flex;
+        align-items: center;
+        column-gap: 28px;
+      }
+      .creditAmountInputContainer {
+        display: flex;
+        align-items: center;
+        column-gap: 28px;
+      }
+      .applyCreditBtn {
+        @include primary_button;
+        cursor: pointer;
+      }
+      .btnDisabled {
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .checkboxLabelText {
+    > span {
+      @include fontFSWH($secondary-font, 16px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .checkboxLabelTextDisabled {
+    > span {
+      color: $footer-gray;
+      cursor: not-allowed;
+    }
+  }
+
+  .textInput {
+    margin: 0px;
+
+    > div {
+      margin-top: 9px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      height: 45px;
+
+      @media (max-width: $extra-large) {
+        margin-bottom: 5px;
+        height: 36px;
+      }
+    }
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+  }
+
+  .errorText {
+    color: $red;
+    margin-left: 10px;
+  }
+}
+
+.paymentMethodForAgent {
+  background-color: $white;
+  border-radius: 10px;
+  border: 1px solid $grey;
+  display: flex;
+  flex-direction: column;
+  row-gap: 26px;
+  padding: 10px 16px;
+
+  .title {
+    @include fontFSWH($secondary-font, 26px, 400, 34px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 20px, 400, 28px);
+    }
+  }
+
+  .btnCopy {
+    @include primary_button;
+
+    @media (max-width: $medium) {
+      display: none !important;
+    }
+  }
+
+  .btnText {
+    color: $white !important;
+  }
+
+  .copiedIcon {
+    color: $green;
+    font-size: 20px;
+    margin-left: 0.5em;
+  }
+}

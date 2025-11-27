@@ -1,0 +1,43 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.headerWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+
+  div {
+    margin-right: 40px;
+    margin-bottom: 15px;
+  }
+
+  .labelHeader {
+    @include fontFSWH($primary-font, 16px, 500, 20px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 500, 17px);
+    }
+
+    margin-right: 15px;
+  }
+
+  .descriptionHeader {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $tertiary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}
+
+.headerRight {
+  display: flex;
+  justify-content: flex-end;
+
+  .addButton {
+    margin-right: 10px;
+    @include primary_button;
+  }
+}

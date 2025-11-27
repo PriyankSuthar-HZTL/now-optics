@@ -1,0 +1,862 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.sideBarDrawerContainer {
+  padding: 20px !important;
+
+  @media screen and (max-width: $medium) {
+    padding: 0px !important;
+  }
+
+  .sidebarContainer {
+    max-width: 600px;
+    width: 485px;
+    padding: 0px !important;
+    overflow: hidden;
+
+    @media screen and (max-width: $medium) {
+      max-width: 100%;
+      width: 99vw;
+      padding: 20px 0px 20px 20px !important;
+    }
+
+    .checkBoxWrapper {
+      width: 75%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      @media screen and (max-width: $medium) {
+        width: 100%;
+      }
+
+      .checkBoxController {
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+
+      .checkBox {
+        color: $tertiary-text;
+      }
+
+      .checkBoxLabelText {
+        @include fontFSWH($secondary-font, 15px, 400, 18px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 13px, 400, 16px);
+        }
+
+        @media screen and (max-width: $medium) {
+          @include fontFSWH($secondary-font, 11px, 400, 14px);
+        }
+
+        color: $secondary-text;
+      }
+    }
+
+    .storeExpandSummary {
+      display: flex;
+      justify-content: center;
+      padding: 0px 20px;
+      min-height: 0px;
+      margin-left: 20px;
+      width: fit-content;
+    }
+
+    .sidebarHeader {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 8px;
+      padding-right: 20px;
+
+      @media screen and (max-width: $medium) {
+        padding-top: 12px;
+        padding-right: 36px;
+      }
+    }
+
+    .yourClosestStoreHeading {
+      @include fontFSWH($secondary-font, 24px, 400, 33px);
+      letter-spacing: -0.03em !important;
+      color: $black;
+
+      @media screen and (max-width: $medium) {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+      }
+    }
+
+    .yourClosestStoreContainer {
+      // padding: 24px 10px;
+      display: flex;
+      flex-direction: row;
+
+      @media screen and (max-width: $medium) {
+        padding: 15px 10px;
+        flex-direction: column;
+      }
+    }
+
+    .selectStoreContainer {
+      padding: 24px 10px;
+      display: flex;
+      flex-direction: row;
+
+      @media screen and (max-width: $small) {
+        padding: 15px 10px 0px 10px;
+        flex-direction: column-reverse;
+      }
+    }
+
+    .beePrism {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+    }
+
+    .storeHoursContainer {
+      width: 265px;
+      background-color: $white;
+      border: 1px solid $primary-border;
+      padding: 15px;
+      border-radius: 10px;
+      position: relative;
+
+      .storeHourLoadingBox {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .storeHourLoadingText {
+          @include fontFSWH($primary-font, 18px, 400, 22px);
+
+          @media screen and (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 16px, 400, 18px);
+          }
+        }
+
+        .loadingDots {
+          display: inline-block;
+          width: 1em;
+          text-align: center;
+          overflow: hidden;
+
+          &::before,
+          &::after,
+          & {
+            content: "\2026"; // Unicode for ellipsis (...)
+            animation: dots 1.5s infinite;
+          }
+
+          @keyframes dots {
+
+            0%,
+            20% {
+              transform: translateY(0);
+            }
+
+            50% {
+              transform: translateY(-0.25em);
+            }
+
+            100% {
+              transform: translateY(0);
+            }
+          }
+        }
+      }
+
+      & .storeHoursVerticalBar {
+        position: absolute;
+        border: 1px solid $primary-border;
+        height: 185px;
+        width: 0;
+        top: 50px !important;
+        margin-left: 50px;
+      }
+
+      & .storeHoursVerticalBarFloated {
+        position: absolute;
+        border: 1px solid $primary-border;
+        height: 200px;
+        width: 0;
+        top: 21px !important;
+        margin-left: 50px;
+      }
+    }
+
+    .storeHoursHeading {
+      display: flex;
+      align-items: center;
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      letter-spacing: 0em;
+      text-align: left;
+      margin-bottom: 20px;
+
+      & span {
+        margin-left: 5px;
+      }
+    }
+
+    .storeHoursTimingItem {
+      letter-spacing: 0em;
+      text-align: left;
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-start;
+      color: $tertiary-text;
+
+      & .day {
+        width: 60px;
+
+        .highlightedDay {
+          @include fontFSWH($primary-font, 14px, 500, 17px);
+
+          @media screen and (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 12px, 500, 14px);
+          }
+        }
+
+        .normalDay {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+
+          @media screen and (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 12px, 400, 14px);
+          }
+        }
+      }
+    }
+
+    .defaultAddressContainer {
+      display: flex;
+      justify-content: flex-start;
+
+      & .defaultAddressOrder {
+        letter-spacing: 0em;
+        text-align: center;
+        margin-right: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        border-radius: 50%;
+
+        height: 32px;
+        color: $white;
+        background-color: $tertiary-color;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      & .selectStoreDefaultAddressWidth {
+        width: 37px;
+      }
+
+      & .closestStoreDefaultAddressWidth {
+        width: 32px;
+      }
+
+      & .defaultAddressHeading {
+        margin-top: 3px;
+        text-align: left;
+        @include fontFSWH($secondary-font, 24px, 400, 30px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 20px, 400, 26px);
+        }
+
+        @media screen and (max-width: $medium) {
+          @include fontFSWH($secondary-font, 16px, 400, 22px);
+        }
+      }
+
+      & .changeStoreSerialNo {
+        margin-top: 3px;
+        margin-right: 20px;
+        @include fontFSWH($secondary-font, 24px, 400, 32px);
+      }
+    }
+
+    .storeExpandHeading {
+      @include fontFSWH($primary-font, 14px, 500, 19px);
+      color: $primary-text;
+    }
+
+    .storeHoursTimingItem {
+      letter-spacing: 0em;
+      text-align: left;
+      margin-top: 10px;
+      @include fontFSWH($primary-font, 16px, 400, 17px);
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      color: $primary-text;
+
+      .dayHeading {
+        width: 22%;
+        @include fontFSWH($primary-font, 18px, 400, 26px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 19px);
+        }
+      }
+
+      .statusHeading {
+        width: 60%;
+        margin-left: 20px;
+        @include fontFSWH($primary-font, 18px, 400, 23px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 19px);
+        }
+      }
+
+      & .day {
+        width: 40%;
+        @include fontFSWH($primary-font, 15px, 400, 19px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+        }
+      }
+
+      .status {
+        width: 100%;
+
+        .normalStatus {
+          @include fontFSWH($primary-font, 15px, 400, 19px);
+
+          @media screen and (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 16px);
+          }
+        }
+
+        .highlightedStatus {
+          @include fontFSWH($primary-font, 15px, 500, 19px);
+
+          @media screen and (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 500, 17px);
+          }
+        }
+      }
+    }
+
+    .storeChangeTiming {
+      width: 60%;
+    }
+
+    .defaultAddressTiming {
+      letter-spacing: 0em;
+      text-align: left;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $secondary-text;
+      margin-top: 16px;
+      margin-bottom: 25px;
+
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      @media screen and (max-width: $medium) {
+        @include fontFSWH($primary-font, 12px, 400, 15px);
+      }
+    }
+
+    .defaultStoreAddress {
+      display: flex;
+      justify-content: flex-end;
+      margin: 10px 0px 16px 0px;
+      color: $tertiary-text;
+      letter-spacing: 0em;
+      align-items: center;
+      text-align: left;
+      @include fontFSWH($secondary-font, 14px, 400, 17px);
+
+      & .eyeLabCircle {
+        border-radius: 50%;
+        width: 14px;
+        height: 14px;
+        display: inline-block;
+        margin-right: 5px;
+        margin-top: -3px;
+      }
+
+      & .eyelab {
+        border: 1px solid $primary-border;
+        width: 0;
+        height: 12px;
+        margin: 0px 5px;
+      }
+    }
+
+    .defaultStoreSO {
+      & .eyeLabCircle {
+        background-color: #fc8100;
+      }
+
+      & .brandName {
+        color: #fc8100;
+      }
+    }
+
+    .defaultStoreMYEYELAB {
+      & .eyeLabCircle {
+        background-color: #0082ca;
+      }
+
+      & .brandName {
+        color: #0082ca;
+      }
+    }
+
+    .defaultAddressEyeLab {
+      display: flex;
+      width: 100%;
+      justify-content: flex-start;
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      letter-spacing: 0em;
+      align-items: center;
+      text-align: left;
+      margin-bottom: 16px;
+      color: $tertiary-text;
+
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 17px);
+      }
+
+      & .eyeLabCircle {
+        border-radius: 50%;
+        width: 14px;
+        height: 14px;
+        display: inline-block;
+        margin-right: 5px;
+      }
+
+      & .eyelab {
+        border: 1px solid $tertiary-text;
+        width: 0;
+        height: 12px;
+        margin-left: 5px;
+        margin-right: 5px;
+      }
+    }
+
+    .defaultAddressEyeLabMobile {
+      display: flex;
+      width: 100%;
+      justify-content: flex-end;
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      letter-spacing: 0em;
+      align-items: center;
+      text-align: left;
+      margin-bottom: 16px;
+      color: $tertiary-text;
+
+      @media screen and (max-width: $medium) {
+        display: none;
+      }
+
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 17px);
+      }
+
+      & .eyeLabCircle {
+        border-radius: 50%;
+        width: 14px;
+        height: 14px;
+        background-color: $tertiary-text;
+        display: inline-block;
+        margin-right: 5px;
+      }
+
+      & .eyelab {
+        border: 1px solid $tertiary-text;
+        width: 0;
+        height: 12px;
+        margin-left: 5px;
+        margin-right: 5px;
+      }
+    }
+
+    .directionBox {
+      margin-bottom: 30px;
+    }
+
+    .mobileDirectionBox {
+      display: flex;
+      width: fit-content;
+      justify-content: flex-start;
+      margin: 10px 0px;
+
+      @media screen and (max-width: $small) {
+        margin-bottom: 0px 20px 0px 0px;
+      }
+    }
+
+    .noStoreText {
+      width: 100%;
+      display: flex;
+      justify-content: flex-start;
+      margin: 10px 0px;
+
+      p {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 18px);
+        }
+      }
+    }
+
+    .directionbtn {
+      @include secondary_button;
+      @include fontFSWH($primary-font, 10px, 400, 17px);
+      width: 100%;
+      margin: 0;
+      padding: 5px 10px !important;
+      border-radius: 5px;
+      font-size: 10px !important;
+
+      @media screen and (max-width: $small) {
+        margin-right: 10px;
+      }
+    }
+
+    .showDetailsBtn {
+      margin: 40px 20px;
+
+      @media screen and (max-width: $medium) {
+        margin: 40px 0px;
+      }
+    }
+
+    .storeHourBtn {
+      width: 100%;
+      margin-right: 10px;
+    }
+
+    .defaultAddressDetails {
+      width: 130px;
+      @include fontFSWH($primary-font, 14px, 400, 24px);
+      color: $secondary-text;
+      letter-spacing: 0em;
+      text-align: left;
+      margin-bottom: 7px;
+
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 18px);
+      }
+    }
+
+    .onSiteDoctorWrapper {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 16px;
+
+      @media screen and (max-width: $small) {
+        display: none;
+      }
+    }
+
+    .defaultAddressSameDay {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: fit-content;
+      @include fontFSWH($primary-font, 14px, 400, 24px);
+
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 18px);
+      }
+
+      @media screen and (max-width: $medium) {
+        @include fontFSWH($primary-font, 10px, 500, 16px);
+      }
+    }
+
+    .centerBtn {
+      padding-bottom: 20px;
+      margin: 50px 0px;
+      display: flex;
+      justify-content: center;
+
+      @media screen and (max-width: $small) {
+        margin: 20px 0px;
+      }
+    }
+
+    .loadMoreSkeleton {
+      display: flex;
+      justify-content: center;
+      padding: 50px 0px;
+    }
+
+    .btnColor {
+      @include primary_button;
+      width: 100%;
+
+      @media screen and (max-width: $medium) {
+        @include fontFSWH($primary-font, 12px, 400, 15px);
+        padding: 10px 4px;
+      }
+    }
+
+    .loadMoreBtn {
+      @include tertiary_button;
+      width: fit-content;
+    }
+
+    .sideBarBtn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+
+      @media screen and (max-width: $medium) {
+        padding: 10px;
+      }
+    }
+
+    .storeBtnMarginLeft {
+      margin-left: 10px;
+    }
+
+    .changeStoreSelectBtnBoxWrapper {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+
+      @media screen and (max-width: $small) {
+        display: none;
+      }
+    }
+
+    .changeStoreSelectBtnBox {
+      width: fit-content;
+
+      @media screen and (max-width: $small) {
+        width: 100%;
+      }
+    }
+
+    .changeStoreBtnBox {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 25px;
+
+      @media screen and (max-width: $small) {
+        display: none;
+      }
+    }
+
+    .btnBox {
+      display: flex;
+      width: 100%;
+      align-items: center;
+
+      @media screen and (max-width: $small) {
+        display: none;
+      }
+    }
+
+    .drawerActionBtn {
+      @include tertiary_button;
+      padding: 10px 40px;
+    }
+
+    .drawerEyeExamBtn {
+      @include primary_button;
+      width: 100%;
+      margin: 0px 20px;
+    }
+
+    .drawerStoreDetailsBtn {
+      @include secondary_button;
+      width: 100%;
+      margin: 0px 20px;
+    }
+
+    .storeLink {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      cursor: pointer;
+      text-decoration: underline;
+      color: $primary-color !important;
+
+      &:hover {
+        color: $primary-color !important;
+      }
+    }
+
+    .lookupDisable:hover {
+      cursor: not-allowed;
+    }
+
+    .lookupAllow:hover {
+      cursor: pointer;
+    }
+
+    .lookup {
+      justify-content: flex-start;
+      margin-top: 20px;
+      margin-bottom: 15px;
+      display: flex;
+
+      & .useMyCurrLoc {
+        color: $secondary-text;
+        text-transform: lowercase;
+
+        &:first-letter {
+          text-transform: uppercase;
+        }
+
+        @include fontFSWH($primary-font, 16px, 500, 19px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 500, 17px);
+        }
+
+        @media screen and (max-width: $medium) {
+          @include fontFSWH($primary-font, 12px, 500, 14px);
+        }
+      }
+    }
+
+    .lookupSearch {
+      display: flex;
+
+      margin-bottom: 25px;
+
+      fieldset {
+        border-radius: 20px;
+      }
+
+      input {
+        padding: 10px 15px;
+
+        @media screen and (max-width: $extra-large) {
+          height: 24px;
+        }
+
+        @media screen and (max-width: $medium) {
+          height: 18px;
+        }
+      }
+
+      & .lookupBtn {
+        @include primary_button;
+        width: fit-content;
+        margin-left: 10px;
+      }
+
+      .width {
+        width: 100%;
+      }
+
+      .height {
+        display: flex;
+        height: 100%;
+        width: 70%;
+
+        @media screen and (max-width: $medium) {
+          width: 60%;
+        }
+
+        @media screen and (max-width: $small) {
+          width: 100%;
+        }
+      }
+
+      .flexBox {
+        display: flex;
+      }
+
+      .marginR {
+        margin-right: 2.5px;
+      }
+
+      .marginL {
+        margin-left: 2.5px;
+      }
+
+      .btnapply {
+        margin-top: 23px;
+        width: 100%;
+      }
+    }
+
+    .baMessage {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      color: $red;
+    }
+
+    .toggleButtonWrapper {
+      width: 100%;
+      padding-top: 20px;
+      display: flex;
+      justify-content: flex-end;
+
+      .toggleBtn {
+        border-color: $primary-color;
+        color: $primary-text;
+        padding: 10px;
+        width: fit-content;
+        min-width: 80px;
+        height: 40px;
+        @include fontFSWH($primary-font, 16px, 500, 19px);
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 500, 17px);
+        }
+
+        @media screen and (max-width: $medium) {
+          @include fontFSWH($primary-font, 12px, 500, 14px);
+        }
+
+        &:hover {
+          color: $primary-color;
+          background-color: $secondary-text;
+          transition: all 0.5s ease;
+        }
+      }
+    }
+
+    .headerDrawer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-left: 18px;
+      padding-bottom: 8px;
+
+      @media screen and (max-width: $medium) {
+        margin-bottom: 6px;
+        padding-bottom: 0px;
+      }
+
+      & .loggedInUser {
+        color: $tertiary-text;
+        cursor: pointer;
+        @include fontFSWH($primary-font, 16px, 500, 19px);
+        letter-spacing: 0em;
+        text-align: left;
+
+        @media screen and (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 500, 15px);
+        }
+
+        @media screen and (max-width: $medium) {
+          @include fontFSWH($primary-font, 11px, 500, 14px);
+        }
+      }
+    }
+
+    .grandOpening {
+      color: $secondary-color;
+    }
+  }
+
+}

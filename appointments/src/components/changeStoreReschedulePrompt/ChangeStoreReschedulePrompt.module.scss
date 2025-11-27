@@ -1,0 +1,30 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+.changeStorePrompt {
+  .content {
+    padding: 24px;
+    @media (max-width: $extra-large) {
+      padding: 20px;
+    }
+    .closeIconWrapper {
+      @include displayFlex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .title {
+      @include fontFSWH($primary-font, 20px, 400, auto);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, auto);
+      }
+    }
+    .dialogActionWrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 15px;
+      button:nth-child(1) {
+        margin-right: 35px;
+      }
+    }
+  }
+}

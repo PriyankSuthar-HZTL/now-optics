@@ -1,0 +1,69 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.confirmModalWrapper {
+  .confirmModalHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+    .heading {
+      @include fontFSWH($secondary-font, 20px, 400, normal);
+      color: $secondary-color;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+  }
+  .confirmContent {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    text-align: center;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .formGroup {
+    margin: 10px 0;
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 10px;
+      padding-bottom: 10px;
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        padding-top: 8px;
+        padding-bottom: 8px;
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .textInput {
+      width: 100%;
+      margin: auto;
+      input {
+        padding: 12px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+    .errorHelperText {
+      color: $red;
+      margin-left: 14px;
+    }
+  }
+
+  .saveButton {
+    @include primary_button;
+    margin-top: 20px;
+  }
+}

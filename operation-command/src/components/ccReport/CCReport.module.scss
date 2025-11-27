@@ -1,0 +1,89 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.ccReportWrapper {
+  @include iris_container;
+  .ccReportContainerWrapper {
+    .borderLeft {
+      border-left: 1px solid $primary-border !important;
+    }
+    .tableHeadText {
+      @include fontFSWH($primary-font, 14px, 500, 17px);
+      font-style: normal;
+      color: $white;
+      padding: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 500, 14px);
+        padding: 5px 0px;
+      }
+    }
+    .ccReportHeader {
+      margin-bottom: 10px;
+      .ccReportFilterSectionWrapper {
+        display: flex;
+        justify-content: space-between;
+        .ccReportFilterSection {
+          display: flex;
+          align-items: flex-start;
+          gap: 20px;
+          .textInput {
+            border-radius: 10px;
+            border: 1px solid $tertiary-text;
+            background-color: $white;
+            height: 45px;
+            @include fontFSWH($primary-font, 16px, 400, 19px);
+            @media (max-width: $extra-large) {
+              height: 36px;
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+
+            font-family: $primary-font;
+            & > input::placeholder {
+              color: $tertiary-text;
+            }
+            color: $black;
+            & > input {
+              @include fontFSWH($primary-font, 16px, 400, 19px);
+              @media (max-width: $extra-large) {
+                height: 36px;
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+              }
+            }
+            & > fieldset {
+              border-color: transparent !important;
+            }
+          }
+          .inputError {
+            border: 1px solid $red !important;
+          }
+          .searchButton {
+            margin-top: 15px;
+            @include primary_button;
+          }
+          .resetButton {
+            margin-top: 15px;
+            @include tertiary_button;
+          }
+        }
+        .exportButtonWrapper {
+          display: flex;
+          align-items: flex-start;
+          margin-top: 15px;
+          .exportExcelButton {
+            @include primary_button;
+          }
+        }
+      }
+    }
+    .patientId {
+      color: $primary-color;
+      cursor: pointer;
+    }
+    .patientId {
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+}

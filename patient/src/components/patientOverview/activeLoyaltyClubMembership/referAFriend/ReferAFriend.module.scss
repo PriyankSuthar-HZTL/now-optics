@@ -1,0 +1,85 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.referContainer {
+  .paginationWrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 18px;
+  }
+
+  .paginationItem {
+    border-radius: 0px;
+    margin: 0px 0px 0px 2px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 500, 17px);
+      min-width: 35px;
+      height: 35px;
+    }
+  }
+
+  .referBox {
+    padding: 0 16px 16px 0;
+    background: $white;
+    height: fit-content;
+    box-sizing: border-box;
+
+    .detailsWrapper {
+      display: flex;
+      align-items: center;
+
+      .titleContent {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .valueContent {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        margin-left: 15px;
+        color: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17x);
+        }
+      }
+    }
+
+    .tablewrapper {
+      .tableRow {
+        .tableHeadContent {
+          padding: 12px 12px 12px 0;
+        }
+
+        .tableRowContent {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $tertiary-text;
+          border-bottom: none;
+          padding: 12px 12px 5px 0px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .tableHeadText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+  }
+  ::-webkit-scrollbar {
+    height: 5px;
+  }
+  .tableContainerSection {
+    scrollbar-width: thin;
+  }
+}

@@ -1,0 +1,213 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.innerContainer {
+  position: relative;
+  padding: 25px;
+  background-color: $white;
+  border-radius: 10px;
+  max-width: 900px;
+  width: 100%;
+  border: none;
+  outline: none;
+  @media (max-width: $medium) {
+    width: 95%;
+    max-width: none;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .inputBox {
+    height: 45px;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid $primary-color;
+
+    input {
+      box-sizing: border-box;
+      width: 90%;
+      border: none;
+      height: 100%;
+      padding: 10px 16px;
+      border-top-left-radius: 10px;
+      border-bottom-left-radius: 10px;
+
+      @media (max-width: $medium) {
+        width: 80%;
+      }
+
+      ::placeholder {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .applyButton {
+      height: 100%;
+      width: 100px;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+      background-color: $primary-color;
+      color: $black;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .activeTitle {
+    @include fontFSWH($secondary-font, 18px, 400, 22px);
+    margin-top: 15px;
+    color: $primary-text;
+    padding-bottom: 10px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+    }
+  }
+
+  .activeTitleViewPromotion {
+    @include fontFSWH($secondary-font, 18px, 400, 22px);
+    color: $primary-text;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+    }
+  }
+
+  .noPromotion {
+    margin: 20px;
+    @include fontFSWH($primary-font, 20px, 400, 17px);
+  }
+
+  .activePromotionsBox {
+    max-height: 60vh;
+    height: 100%;
+    overflow: auto;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding-right: 10px;
+
+    .card {
+      box-sizing: border-box;
+      border: 1px solid $primary-border;
+      padding: 10px;
+      position: relative;
+
+      @media (max-width: $small) {
+        width: 100%;
+      }
+    }
+
+    .cardTitle {
+      @include fontFSWH($primary-font, 16px, 400, 26px);
+      color: $primary-text;
+      text-align: center;
+      word-break: break-all;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .cardDescription {
+      @include fontFSWH($primary-font, 10px, 400, 16px);
+      text-align: center;
+      color: $secondary-text;
+      margin: 10px 0;
+      word-break: break-all;
+    }
+
+    .buttonWrapper {
+      display: flex;
+      align-items: center;
+
+      .apply {
+        box-sizing: border-box;
+        @include primary_button;
+        width: 100%;
+        justify-content: center;
+        cursor: pointer;
+        text-transform: capitalize;
+      }
+
+      .applyBtnDisabled {
+        cursor: not-allowed;
+        pointer-events: unset;
+      }
+    }
+  }
+
+  .textInput {
+    width: 100%;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    div {
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border: none;
+    }
+  }
+
+  .cursorIcon {
+    cursor: pointer;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: -10px;
+    background: $tertiary-text;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    z-index: 9999;
+
+    svg {
+      fill: $secondary-text;
+    }
+  }
+
+  .closeIconWrapper {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: flex-end;
+    justify-content: flex-end;
+    cursor: pointer;
+  }
+
+  .viewPromotionCrossIconContainer {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    .iconStyle {
+      cursor: pointer;
+      height: 20px;
+      width: 20px;
+    }
+  }
+}
+.promoTootltip {
+  max-width: 400px;
+  max-height: 250px;
+  overflow: auto;
+  text-align: justify;
+  padding: 10px;
+  @include fontFSWH($primary-font, 11px, 400, 18px);
+}

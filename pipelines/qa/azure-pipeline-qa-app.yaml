@@ -1,0 +1,50 @@
+name: Iris-UI-App-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'host/*'
+    exclude:
+      - 'pipelines/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-qa-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'host'
+      stage: qa
+      projectWorkingDirectory: '$(System.DefaultWorkingDirectory)/Iris-UI'
+      dependentProjects:
+            - host
+            - patient
+            - home
+            - intake
+            - appointments
+
+ - template: ../shared/stage-test-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      projectPath: 'host'
+      stage: 'qa'
+     
+
+ - template: ../shared/stage-deploy-app.yml
+   parameters :
+        serviceConnection: 'no-iris-qa-sc'
+        agentName: 'no-iris-qa-pool'
+        resourceGroupName: 'no-iris-web-qa-sc-rg'
+        environmentName: 'no-iris-qa-sc-app-01'
+        stage: 'qa'
+        sourceSlotName: 'preview'
+        destSlotName: 'production'
+        moduleName: 'host'
+        notifyUsers: 'pnaik@nowoptics.com'

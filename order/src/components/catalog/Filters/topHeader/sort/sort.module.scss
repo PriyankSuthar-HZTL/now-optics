@@ -1,0 +1,107 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/_mixin.scss";
+
+.sortMenu {
+  @media (max-width: $small) {
+    display: none;
+  }
+}
+.sortMobile {
+  transition: width 0.3s ease-in;
+
+  @media (max-width: $small) {
+    position: fixed;
+    transition: bottom 0.3s ease-in;
+    background: $white;
+    z-index: 9999;
+    height: auto;
+    left: 0;
+    max-height: 100vh;
+    overflow: auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+}
+
+.sortOpen {
+  @media (max-width: $small) {
+    bottom: 0;
+    width: 100%;
+  }
+}
+
+.sortClose {
+  overflow: hidden;
+  @media (max-width: $small) {
+    bottom: -100%;
+    width: 100%;
+  }
+}
+
+.sortSlider {
+  width: 310px;
+  padding: 20px;
+  padding-left: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+  @media screen and (max-width: $small) {
+    width: 100%;
+    margin-top: 0;
+    padding: 20px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    h2 {
+      @include fontFSWH($secondary-font, 21px, 600, 25px);
+      margin: 0;
+    }
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+  .sortList {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    .sortItem {
+      padding: 4px 8px;
+      border: 1px solid $tertiary-text;
+      border-radius: 16px;
+      @include fontFSWH($primary-font, 12px, 500, 16px);
+      display: flex;
+      justify-content: center;
+      cursor: pointer;
+      text-transform: uppercase;
+      &.active {
+        background-color: $primary-border;
+      }
+    }
+  }
+  .seeResultsButton {
+    display: none;
+    @media screen and (max-width: $small) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 7px;
+      background-color: transparent;
+      color: $primary-color;
+      @include fontFSWH($primary-font, 14px, 600, 18px);
+      margin: 28px 0 12px;
+      border-radius: 16px;
+      border: 1px solid $primary-color;
+      
+      &:hover {
+        background-color: $primary-color;
+        color: #fff;
+      }
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "id": "home",
+  "name": "home",
+  "metaData": {
+    "name": "home",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "0.1.0",
+      "buildName": "home"
+    },
+    "remoteEntry": {
+      "name": "static/chunks/remoteEntry.js",
+      "path": "",
+      "type": "window"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "home",
+    "pluginVersion": "0.19.1",
+    "prefetchInterface": false,
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "id": "home:axios",
+      "name": "axios",
+      "version": "1.13.2",
+      "singleton": true,
+      "requiredVersion": "^1.12.2",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_axios_index_js-_70bb0.js",
+            "static/chunks/node_modules_axios_index_js-_70bb1.js",
+            "static/chunks/host_node_modules_axios_index_js-_14cc0.js",
+            "static/chunks/host_node_modules_axios_index_js-_14cc1.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/dynamic",
+      "name": "next/dynamic",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_dynamic_js-_73d40.js",
+            "static/chunks/node_modules_next_dynamic_js-_73d41.js",
+            "static/chunks/node_modules_next_dynamic_js-_73d42.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/head",
+      "name": "next/head",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_head_js-_88490.js",
+            "static/chunks/node_modules_next_head_js-_88491.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/image",
+      "name": "next/image",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_image_js-_05350.js",
+            "static/chunks/node_modules_next_image_js-_05351.js",
+            "static/chunks/node_modules_next_image_js-_05352.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/link",
+      "name": "next/link",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_link_js-_75b30.js",
+            "static/chunks/node_modules_next_link_js-_75b31.js",
+            "static/chunks/node_modules_next_link_js-_75b32.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/router",
+      "name": "next/router",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_router_js-_1bb60.js",
+            "static/chunks/node_modules_next_router_js-_1bb61.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:next/script",
+      "name": "next/script",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_script_js-_e4ba0.js",
+            "static/chunks/node_modules_next_script_js-_e4ba1.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:react-dom/client",
+      "name": "react-dom/client",
+      "version": "18.3.1",
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react-dom_client_js-_af810.js",
+            "static/chunks/node_modules_react-dom_client_js-_af811.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:react-dom",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react-dom_index_js.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:react/jsx-dev-runtime",
+      "name": "react/jsx-dev-runtime",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_jsx-dev-runtime_js-_57770.js",
+            "static/chunks/node_modules_react_jsx-dev-runtime_js-_57771.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:react/jsx-runtime",
+      "name": "react/jsx-runtime",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_jsx-runtime_js-_34d00.js",
+            "static/chunks/node_modules_react_jsx-runtime_js-_34d01.js",
+            "static/chunks/host_node_modules_react_jsx-runtime_js-_b3120.js",
+            "static/chunks/host_node_modules_react_jsx-runtime_js-_b3121.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:react",
+      "name": "react",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_index_js.js",
+            "static/chunks/host_node_modules_react_index_js.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:styled-jsx/style",
+      "name": "styled-jsx/style",
+      "version": "5.1.1",
+      "singleton": true,
+      "requiredVersion": "^5.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_styled-jsx_style_js-_58910.js",
+            "static/chunks/node_modules_styled-jsx_style_js-_58911.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "home:styled-jsx",
+      "name": "styled-jsx",
+      "version": "5.1.1",
+      "singleton": true,
+      "requiredVersion": "^5.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_styled-jsx_index_js-_0bdb0.js",
+            "static/chunks/node_modules_styled-jsx_index_js-_0bdb1.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "federationContainerName": "host",
+      "moduleName": "BackdropLoader",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "host",
+      "moduleName": "SideBar",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "host",
+      "moduleName": "Breadcrumb",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "host",
+      "moduleName": "IconSVG",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "host",
+      "moduleName": "ConfirmationModal",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "host",
+      "moduleName": "UserMarketingConsent",
+      "alias": "Host",
+      "entry": "http://localhost:3000/_next/static/chunks/remoteEntry.js"
+    }
+  ],
+  "exposes": [
+    {
+      "id": "home:BookEyeExam",
+      "name": "BookEyeExam",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_BookEyeExam.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./BookEyeExam"
+    }
+  ]
+}

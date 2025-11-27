@@ -1,0 +1,100 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.mobile {
+    display: none !important;
+
+    @media screen and (max-width: $small) {
+        display: block !important;
+
+        .reviewCtaButton {
+            width: 100% !important;
+            margin-bottom: 2rem !important;
+        }
+
+        .reviewerDetails {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .reviewImageContainer {
+            margin-top: 0 !important;
+        }
+
+        .reviewImage {
+            height: 100px !important;
+            width: 100px !important;
+        }
+    }
+}
+
+.desktop {
+    display: flex !important;
+
+    @media screen and (max-width: $small) {
+        display: none !important;
+    }
+}
+
+.reviewContainer {
+    max-width: 768px;
+    margin: auto;
+    display: flex;
+    gap: 2rem;
+    border: 1px solid $primary-color;
+    border-radius: 8px;
+    padding: 2rem;
+    color: $secondary-text;
+
+    @media screen and (max-width: $small) {
+        margin: 1rem !important;
+    }
+
+    .reviewImageContainer {
+        margin-top: 35px;
+
+        .reviewImage {
+            border-radius: 50%;
+            height: 150px;
+            width: 150px;
+            object-fit: cover;
+        }
+    }
+
+    .reviewContent {
+        .reviewCtaButton {
+            @include quinary_button;
+            width: 266px;
+        }
+
+        .reviewText {
+            margin: 1rem 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+
+            @media screen and (max-width: $small) {
+                font-size: 13px;
+            }
+        }
+
+        .reviewerName {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .reviewerLocation {
+            font-size: 12px;
+        }
+
+        .dot {
+            height: 4px;
+            width: 4px;
+            background-color: $secondary-text;
+            border-radius: 50%;
+            display: inline-block;
+            margin: 0 8px 2px 8px;
+        }
+    }
+}

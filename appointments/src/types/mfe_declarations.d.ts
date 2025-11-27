@@ -1,0 +1,16 @@
+// HOST MODULE 
+declare module "host/PrimaryModal";
+declare module "host/IconSVG";
+declare module "host/ImageSlider";
+declare module "host/ImageWithButton";
+declare module "host/IconSVGDTO";
+declare module "host/Breadcrumb";
+declare module "host/BackdropLoader";
+declare module "host/SideBar";
+declare module "host/CustomTablePagination";
+declare module "host/AddPatientModal";
+declare module "host/TableFilter";
+declare module "host/LoadingScreen";
+declare module "host/AdvancedSearchForm";
+declare module "host/SelectPatientForMergeModal";
+declare module "host/SearchPatientBar";

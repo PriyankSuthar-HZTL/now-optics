@@ -1,0 +1,30 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.cartContainer {
+  .pageHeadingSection {
+    display: flex;
+    align-items: center;
+    .headingIcon {
+      margin-left: 20px;
+      cursor: pointer;
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+  }
+  .actionIconWrapper {
+    display: flex;
+    justify-content: flex-start !important;
+    column-gap: 12px;
+  }
+  .delImageStyle {
+    cursor: pointer;
+  }
+  .orderTypeImageStyle {
+    margin-left: 20px;
+  }
+  .headerIcon {
+    cursor: pointer;
+  }
+}

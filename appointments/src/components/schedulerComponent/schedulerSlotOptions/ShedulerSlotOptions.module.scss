@@ -1,0 +1,125 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.schedulerOptionsMenu {
+  div {
+    border: 1px solid $primary-border;
+    border-radius: 10px;
+    box-shadow: none;
+  }
+  div > ul {
+    @include paddingTBLR(9px, 18px, 19px, 19px);
+    width: 300px;
+    background: $white;
+    @media (max-width: $extra-large) {
+      width: 240px;
+      @include paddingTBLR(9px, 15px, 16px, 16px);
+    }
+    li {
+      @include marginTBLR(10px, 0px, 0px, 0px);
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      border-radius: 8px;
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include marginTBLR(8px, 0px, 0px, 0px);
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+      }
+      span:nth-child(2) {
+        padding-top: 2px;
+      }
+      img {
+        margin-left: 15.2px;
+      }
+    }
+    li:hover,
+    :active {
+      background-color: $secondary-color;
+      color: white;
+    }
+
+    li:disabled {
+      color: red;
+    }
+    .changeStatusMenuItem {
+      @include displayFlex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    .disabled {
+      color: $primary-border;
+      background: none;
+      cursor: not-allowed;
+    }
+    .disabled:hover {
+      background-color: none;
+    }
+  }
+}
+
+.changeStatusMenu {
+  div > ul {
+    background: $white;
+    width: 300px;
+    @include paddingTBLR(20px, 20px, 20px, 20px);
+    @media (max-width: $extra-large) {
+      width: 240px;
+      @include paddingTBLR(16px, 16px, 16px, 16px);
+    }
+
+    .changeStatusHeading {
+      @include fontFSWH($primary-font, 20px, 400, 17px);
+      @include paddingTBLR(0px, 9px, 9px, 0px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+        @include paddingTBLR(0px, 7px, 9px, 0px);
+      }
+    }
+
+    .changeStatusButtonWrapper {
+      @include displayFlex;
+      @include paddingTBLR(18px, 0px, 9px, 0px);
+      justify-content: space-between;
+      @media (max-width: $extra-large) {
+        @include paddingTBLR(15px, 0px, 9px, 0px);
+      }
+      button:nth-child(1) {
+        @include tertiary_button;
+        @include paddingTBLR(10px, 10px, 24px, 25px);
+      }
+      button:nth-child(2) {
+        @include primary_button;
+        @include paddingTBLR(10px, 10px, 22px, 22px);
+      }
+    }
+    .radioButtonFormControl {
+      @include marginTBLR(0px, 0px, 0px, 0px);
+      svg {
+        width: 24px;
+        height: 24px;
+        fill: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          width: 20px;
+          height: 20px;
+        }
+      }
+      span:nth-child(2) {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+        color: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+        }
+      }
+    }
+  }
+}
+
+.changeStatusMenu > div {
+  margin-left: 1px;
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+  box-shadow: none;
+}

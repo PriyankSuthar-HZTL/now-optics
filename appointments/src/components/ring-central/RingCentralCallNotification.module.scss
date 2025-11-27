@@ -1,0 +1,29 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.ringCentralCallNotiWrapper {
+  .callNotificationStack {
+    position: fixed;
+    top: 130px;
+    right: 0px;
+    min-width: 300px;
+    .callNotiStackItem {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: $secondary-color;
+      border-radius: 14px;
+
+      .callNotiMessage {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        cursor: move; /* Cursor indicates the header can be dragged */
+      }
+      .snackAcceptButton {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: var(--primary-color);
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+parameters:
+    - name: nodeVersion
+      default: '18.x'
+    - name: buildConfiguration
+      default: 'Release'
+    - name: projectPath
+      default: 'host'
+    - name: dependentProjects
+      type: object
+      default:
+      - host
+    - name: stage
+      default: ''
+    
+
+stages:
+- stage: 'build_stage'
+  displayName: '${{ parameters.projectPath }} Build Stage'
+  pool: $(agent_pool_name)
+
+  variables:
+     npm_cache_hit: false
+
+  jobs:
+     - template: job-build-nodejs.yml              
+       parameters:
+          nodeVersion: '${{ parameters.nodeVersion }}'
+          projectPath: '${{ parameters.projectPath }}'
+          dependentProjects: '${{ parameters.dependentProjects }}'
+          stage: '${{ parameters.stage }}'
+          
+

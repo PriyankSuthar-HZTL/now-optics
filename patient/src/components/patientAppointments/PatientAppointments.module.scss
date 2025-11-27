@@ -1,0 +1,17 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.headingIcon {
+  margin-left: 20px;
+  cursor: pointer;
+}
+.actionDivContent {
+  padding: 0px 10px;
+}
+.viewImageStyle {
+  cursor: pointer;
+}
+
+.disabled {
+  cursor: not-allowed !important;
+}

@@ -1,0 +1,106 @@
+@import "../../../../assets/styles/_mixin.scss";
+@import "../../../../assets/styles/_variables.scss";
+
+.modalHeader {
+  @include flex(center, space-between, row);
+  width: 100%;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid $primary-border;
+
+  & > h4 {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+}
+
+.actionButtons {
+  @include flex(center, flex-start, row);
+  width: 100%;
+  & > button {
+    @include primary_button;
+    cursor: pointer;
+    margin-right: 5px;
+  }
+  margin-top: 16px;
+
+  & > p {
+    margin-left: auto;
+    font-weight: bold !important;
+  }
+}
+
+.contentHeader {
+  @include flex(center, space-between, row);
+}
+
+.overrideContainer,
+.adjustContainer {
+  margin-top: 16px;
+  @include flex(flex-start, flex-start, row);
+  & > * {
+    margin-right: 8px;
+  }
+
+  & > div {
+    @include flex(flex-start, flex-start, column);
+  }
+
+  & button {
+    @include primary_button;
+    cursor: pointer;
+    margin-left: 12px;
+  }
+
+  & .paymentTypeInput {
+    & > div {
+      min-width: 175px;
+      width: 100%;
+    }
+  }
+}
+
+.editModalContent {
+  @include flex(flex-start, center, column);
+
+  & > *:first-child {
+    margin-top: 16px;
+  }
+
+  & > * {
+    margin-bottom: 16px;
+    width: 100%;
+  }
+
+  .error {
+    margin-left: 10px;
+    color: $red;
+    margin-top: -10px;
+  }
+}
+
+.editModalFooter {
+  @include flex(center, space-between, row);
+  width: 100%;
+  margin-top: 16px;
+  & > button {
+    @include primary_button;
+    cursor: pointer;
+  }
+
+  & > button:first-child {
+    @include tertiary_button;
+  }
+}
+
+.editLabelIcon {
+  font-weight: bold !important;
+  cursor: pointer;
+}
+
+.hiddenElement {
+  visibility: hidden;
+  margin-bottom: 8px;
+}

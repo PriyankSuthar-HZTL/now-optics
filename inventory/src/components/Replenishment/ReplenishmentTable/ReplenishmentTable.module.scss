@@ -1,0 +1,142 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.container {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    .noDataFoundText {
+      padding: 7.5px;
+      color: $primary-text;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      font-style: normal;
+      border: none;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+      }
+    }
+
+    .controls {
+      display: flex;
+      gap: 30px;
+
+      @media (max-width: $medium) {
+        flex-direction: column;
+      }
+      .selectOptionBox {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        @media (max-width: $medium) {
+          width: 100%;
+        }
+
+        .formLabel {
+          margin-left: 5px;
+        }
+
+        .selectBox {
+          width: 200px;
+          height: 39px !important;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          border-radius: 10px;
+          @media (max-width: $extra-large) {
+            height: 41px !important;
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+
+          .selectStyle {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $secondary-text;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+        }
+      }
+
+      .searchBox {
+        width: 550px;
+        display: flex;
+        align-items: flex-end;
+        gap: 20px;
+        @media (max-width: $extra-large) {
+          width: 450px;
+        }
+
+        .searchButton {
+          margin-bottom: 2px;
+        }
+
+        .buttonsBox {
+          display: flex;
+          gap: 10px;
+        }
+      }
+    }
+
+    .textInput {
+      margin: 0px;
+
+      > div {
+        margin-bottom: 0px;
+        height: 42px;
+        border-radius: 10px;
+      }
+
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        text-align: left;
+        height: auto;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      input:-webkit-autofill {
+        -webkit-box-shadow: 0 0 0px 1000px white inset;
+      }
+    }
+
+    .primaryButton {
+      @include primary_button;
+      text-transform: uppercase;
+      height: fit-content;
+
+      &:hover {
+        border: none;
+      }
+    }
+
+    .secondaryButton {
+      @include tertiary_button;
+      text-transform: uppercase;
+      height: fit-content;
+
+      &:hover {
+        border: none;
+      }
+    }
+  }
+}
+
+ul {
+  .option {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    margin: 3px 0;
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}

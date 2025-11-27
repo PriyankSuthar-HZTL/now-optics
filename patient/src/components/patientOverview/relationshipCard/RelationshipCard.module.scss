@@ -1,0 +1,68 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.relationshipContent {
+  box-sizing: border-box;
+  padding: 25px;
+  width: 100%;
+  height: fit-content;
+  margin-top: 20px;
+  @media (max-width: $large) {
+    padding: 16px;
+  }
+  .headingContent {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    font-style: normal;
+    color: $black;
+    padding: 0px;
+    margin-bottom: 10px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+  .tableHeadContent {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    font-style: normal;
+    border-bottom: none;
+    color: $black;
+    padding: 10px 10px 10px 0px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    &:nth-child(1) {
+      width: 50%;
+    }
+  }
+  .tableRowContent {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    font-style: normal;
+    border-bottom: none;
+    color: $secondary-text;
+    padding: 10px 10px 10px 0px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .linkText {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    cursor: pointer;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    color: $tertiary-text;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .viewAllText {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    cursor: pointer;
+    text-decoration: underline;
+    display: flex;
+    justify-content: flex-end;
+    color: $tertiary-text;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}

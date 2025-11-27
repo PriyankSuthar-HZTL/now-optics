@@ -1,0 +1,16 @@
+export const ShedulerSlotOptionsConstant = {
+  PATIENT_DETAILS: "Patient Details",
+  EDIT: "Edit",
+  DOUBLE_BOOK: "Double Book",
+  RESHUDULE: "Reschedule",
+  CHANGE_STATUS: "Change Status",
+  CHANGE_STORE: "Change Store",
+  VIEW_APPOINTMENT_HISTORY: "View Appointment History",
+  ARRIVED: "Arrived",
+  CANCELLED: "Cancelled",
+  NO_SHOW: "No Show",
+  UPDATE: "Update",
+  CANCEL: "Cancel",
+  CUT: "Cut",
+  PASTE: "Paste",
+};

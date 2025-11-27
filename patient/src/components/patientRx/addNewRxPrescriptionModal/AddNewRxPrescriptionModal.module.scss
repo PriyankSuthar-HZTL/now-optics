@@ -1,0 +1,424 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+@media print {
+  .rxModalWrapper {
+    page-break-inside: avoid;
+  }
+}
+.rxModalWrapper {
+  border-radius: 5px;
+  .headFormWrapper {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    @media (max-width: $small) {
+      flex-direction: column;
+    }
+    & > div:nth-child(3) {
+      @media (max-width: $medium) {
+        width: 100%;
+      }
+    }
+  }
+  .selectInput {
+    display: block;
+  }
+  .dobWrapper {
+    display: flex;
+    flex-direction: column;
+
+    .label {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+    }
+
+    @media (max-width: $extra-large) {
+      .label {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .dobPicker {
+      margin-top: 5px;
+
+      @media (max-width: $extra-large) {
+        div {
+          height: 36px;
+        }
+      }
+    }
+  }
+  .textInput {
+    input {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+      text-align: left;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+  }
+
+  .rxModalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @media print {
+      .headingTitle {
+        margin-top: 10px;
+      }
+    }
+    .headingTitle {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+    .qMark,
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+  .rxTypeDropdown {
+    width: 100%;
+    max-width: 230px;
+    @media (max-width: $small) {
+      max-width: 100%;
+    }
+    @media (max-width: $medium) {
+      max-width: 100%;
+    }
+  }
+  .divider {
+    color: $tertiary-text;
+    margin: 13px 0px;
+  }
+  .gap {
+    margin: 20px 0px;
+  }
+  .input {
+    border-radius: 10px;
+    border: 1px solid $tertiary-text;
+    background-color: $white;
+    height: 45px;
+    @media (max-width: $extra-large) {
+      height: 36px;
+    }
+
+    width: 100%;
+    max-width: 300px;
+    @media (max-width: $medium) {
+      max-width: 100%;
+    }
+    font-family: primary-font;
+    & > input::placeholder {
+      color: $tertiary-text;
+    }
+    & > fieldset {
+      border-color: transparent !important;
+    }
+  }
+
+  .rxModalBody {
+    .rxDescription {
+      display: flex;
+      justify-content: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      @media (max-width: $small) {
+        flex-direction: column;
+      }
+      & > :nth-child(2) {
+        max-width: 220px;
+        width: 100%;
+        @media (max-width: $small) {
+          max-width: 100%;
+        }
+      }
+      .labelColor {
+        color: $tertiary-text;
+      }
+    }
+    .descriptionInput {
+      width: 100%;
+      max-width: 220px;
+      @media (max-width: $small) {
+        max-width: 100%;
+      }
+    }
+    .diagnosisCodeInput {
+      & > div {
+        & > div {
+          height: fit-content;
+          padding: 8px;
+        }
+      }
+    }
+    // .prescriptionWrapper:nth-child(2) {
+    //   width: 300px;
+    // }
+    .prescriptionWrapper {
+      // display: grid;
+      // grid-template-columns: 1fr 1fr 1fr 1fr;
+      // column-gap: 10px;
+      display: flex;
+      gap: 10px;
+
+      @media (max-width: $small) {
+        // grid-template-columns: 1fr;
+        // row-gap: 20px;
+        // column-gap: 0px;
+        gap: 20px;
+        & > div {
+          width: 100%;
+        }
+      }
+      @media (max-width: $medium) {
+        // grid-template-columns: 1fr;
+        // row-gap: 10px;
+        flex-direction: column;
+        // column-gap: 0px;
+      }
+      // &.uploadImage {
+      //   grid-template-columns: 1fr;
+      // }
+      .mobileHeading {
+        display: none;
+        @media (max-width: $small) {
+          margin-bottom: 5px;
+          display: flex;
+          align-items: center;
+          gap: 4px;
+
+          .headingTitle {
+            padding: 0;
+            margin: 0;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $secondary-text;
+          }
+        }
+      }
+
+      justify-content: space-between;
+      .prescriptionContainer {
+        // grid-column: 1 / span 3;
+        width: 100%;
+        overflow: auto;
+        border: 1px solid $tertiary-text;
+        border-radius: 5px;
+        .prescriptionTableHead {
+          @media (max-width: $small) {
+            display: none;
+          }
+        }
+        .prescriptionTableRow {
+          @media (max-width: $small) {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            & > td {
+              width: 100%;
+            }
+          }
+          @media print {
+            & > td {
+              padding: 5px !important;
+              width: 120px;
+            }
+          }
+        }
+        .tableWidth {
+          width: 127px;
+        }
+        .rowHeading {
+          @include fontFSWH($primary-font, 13px, 400, 24px);
+          color: $black;
+          @media (max-width: $small) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+        }
+        .tableHeading {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+
+          .headingTitle {
+            padding: 0;
+            margin: 0;
+            @include fontFSWH($primary-font, 13px, 400, 18px);
+            color: $secondary-text;
+          }
+        }
+      }
+      .previewContainer {
+        width: 300px;
+        @media (max-width: $medium) {
+          width: 100%;
+        }
+      }
+      .uploadContainer {
+        border: 1px dashed $tertiary-text;
+        border-radius: 5px;
+        width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 20px 50px;
+        text-align: center;
+
+        .descriptionOne {
+          @include fontFSWH($primary-font, 16px, 400, 24px);
+          color: $black;
+          margin: 0;
+          white-space: nowrap;
+        }
+
+        .descriptionTwo {
+          @include fontFSWH($primary-font, 12px, 400, 16px);
+          color: $tertiary-text;
+          margin: 0;
+        }
+        .btnColor {
+          @include primary_button;
+          min-width: 60%;
+          max-width: fit-content;
+          width: fit-content;
+        }
+        @media (max-width: $small) {
+          width: 100%;
+        }
+      }
+    }
+    .saveButton {
+      @include primary_button;
+      max-width: fit-content;
+      width: 100%;
+      height: 40px;
+      margin: 10px 0;
+    }
+    .buttonWrapper {
+      width: 100%;
+      display: flex;
+      .saveBtnContainer {
+        margin-left: auto;
+      }
+      .backButton {
+        @include tertiary_button;
+        max-width: fit-content;
+        width: 100%;
+        height: 40px;
+        margin: 10px 0;
+      }
+    }
+  }
+}
+.moreInfoPopoverContainer {
+  margin-top: 20px;
+  box-shadow: unset;
+
+  .moreInfoPopover {
+    position: relative;
+    max-width: 500px;
+    background-color: $grey;
+    border-radius: 4px;
+    padding: 24px 20px;
+    @media (max-width: $small) {
+      padding: 14px 10px;
+    }
+    cursor: pointer;
+    z-index: 2;
+    .infoHeader {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .topTriangle {
+      position: fixed;
+      z-index: 1;
+      margin-top: -32px;
+      margin-left: 200px;
+      width: 0;
+      height: 0;
+      border-bottom: 10px solid $grey;
+      border-right: 10px solid transparent;
+      border-left: 10px solid transparent;
+    }
+
+    img {
+      position: absolute;
+      right: 20px;
+    }
+
+    .popoverTitle {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .popoverDescription {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}
+
+.myAccountAutoComplete {
+  @include fontFSWH($primary-font, 16px, 400, 17px);
+
+  @media (max-width: $extra-large) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36px;
+  }
+  & fieldset {
+    border-color: transparent !important;
+    height: 45px;
+  }
+  border-radius: 10px;
+  border: 1px solid $tertiary-text;
+  background-color: $white;
+  font-family: $primary-font;
+  & > input::placeholder {
+    color: $tertiary-text;
+  }
+  color: $tertiary-text;
+
+  & > div {
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+  }
+}
+.inputError {
+  border-radius: 10px;
+  border: 1px solid $red;
+}
+.disabled {
+  background-color: $primary-border !important;
+}

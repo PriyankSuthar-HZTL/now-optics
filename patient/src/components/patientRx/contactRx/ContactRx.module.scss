@@ -1,0 +1,83 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.eyeGlassRxWrapper {
+  .pageHeadingItems {
+    align-items: center;
+    align-self: center;
+    display: flex;
+  }
+  .selectInput {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    border-radius: 10px !important;
+    border: 1px solid $secondary-text;
+    background-color: $white;
+    color: $tertiary-text;
+    height: 36px;
+    margin-right: 20px;
+    padding: 10px 0 !important;
+    width: max-content;
+    min-height: 42px;
+
+    &:hover {
+      background: $white;
+      transition: none;
+    }
+
+    & > div {
+      display: flex;
+      align-items: center;
+    }
+
+    & > fieldset {
+      border-color: transparent !important;
+    }
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      min-height: 36px;
+    }
+  }
+  .viewPrescriptionOptions {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+  .pageHeadingSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 32px);
+      font-style: normal;
+      color: $black;
+      margin-right: 20px;
+    }
+    .addNewButton {
+      @include primary_button;
+      min-height: 42px;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+        min-height: 36px;
+      }
+    }
+    .headingIcon {
+      margin-left: 20px;
+      cursor: pointer;
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+  }
+  .delImageStyle {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+  .actionWrapper {
+    display: flex;
+    justify-content: flex-start;
+  }
+}

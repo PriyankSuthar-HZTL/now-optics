@@ -1,0 +1,31 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.cancelShiftDialog {
+  .closeIconWrapper {
+    @include displayFlex;
+    justify-content: flex-end;
+    align-items: center;
+    @include paddingTBLR(16px, 16px, 16px, 16px);
+  }
+  .title {
+    @include paddingTBLR(24px, 24px, 32px, 32px);
+    @include fontFSWH($primary-font, 20px, 400, auto);
+    color: $primary-text;
+  }
+  .content {
+    @include paddingTBLR(0px, 24px, 32px, 32px);
+    .error {
+      @include fontFSWH($primary-font, 14px, 400, 16px);
+      color: $red;
+    }
+  }
+
+  .dialogActionWrapper {
+    justify-content: space-around;
+    @include paddingTBLR(8px, 32px, 16px, 32px);
+  }
+  .justifyEnd {
+    justify-content: flex-end;
+  }
+}

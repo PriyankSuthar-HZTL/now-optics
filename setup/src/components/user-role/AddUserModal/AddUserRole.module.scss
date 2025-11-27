@@ -1,0 +1,84 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.addUserRoleModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .formGroup {
+    .inputLabel {
+      @include fontFSWH($primary-font, 15px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      > div:first-child {
+        border-radius: 10px;
+      }
+
+      input {
+        border-radius: 10px;
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+          padding: 10px 15px;
+        }
+      }
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+    .disabled {
+      background-color: $primary-border;
+    }
+  }
+
+  .addBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+}
+
+.formRowContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.errorHelperText {
+  color: $red;
+  margin-left: 14px;
+}

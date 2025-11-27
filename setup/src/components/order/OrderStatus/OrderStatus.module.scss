@@ -1,0 +1,43 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.switchWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  .headerLeft {
+    display: flex;
+    align-items: center;
+  }
+  .headerRight {
+    .addButton {
+      @include primary_button;
+    }
+    .viewDeactivatedCheckBoxLabel {
+      .viewDeactivatedCheckBoxLabelText {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        color: $black;
+        @media (max-width: $extra-large) {
+          font-size: 13px;
+        }
+      }
+      @include marginTBLR(0, 0, 0, 40px);
+    }
+    .viewDeactivatedCheckBox {
+      color: $tertiary-text;
+    }
+  }
+}
+
+#actionBtnContainer {
+  padding: 0 0 0 5px;
+  width: 60px;
+}

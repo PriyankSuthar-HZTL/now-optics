@@ -1,0 +1,31 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.customSelectDisabled {
+  position: relative;
+  display: inline-block;
+}
+
+.customSelectDisabled input[type="text"] {
+  border: 1px solid $tertiary-text;
+  background-color: $primary-border;
+  color: $tertiary-text;
+  height: 45px;
+  font-family: $primary-font;
+  font-size: 13px;
+  text-align: center;
+  border-radius: 10px;
+  @media (max-width: $extra-large) {
+    height: 36px;
+  }
+  padding-right: 32px; /* Space for the dropdown icon */
+  max-width: 120px;
+}
+
+.customSelectDisabled .dropdownIcon {
+  position: absolute;
+  top: 50%;
+  right: 8px; /* Adjust positioning as needed */
+  transform: translateY(-50%);
+  pointer-events: none;
+}

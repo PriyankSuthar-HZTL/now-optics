@@ -1,0 +1,49 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+html body {
+  .inputContainer {
+    @include flex(flex-start, center, column);
+  }
+
+  .root {
+    border-radius: 10px !important;
+    background-color: $white;
+    height: 45px;
+    font-family: $primary-font;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      height: 36px;
+    }
+
+    & > input::placeholder {
+      color: $tertiary-text;
+    }
+
+    color: $black;
+
+    & > fieldset {
+      border-radius: 10px;
+    }
+
+    & > div {
+      padding-top: 2px !important;
+      padding-bottom: 2px !important;
+    }
+  }
+
+  .label {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    color: $black;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+
+  .disabledInput {
+    background-color: $primary-border;
+    border-radius: 10px;
+  }
+}

@@ -1,0 +1,22 @@
+@import "../../../../assets/styles/mixin";
+@import "../../../../assets/styles/fonts";
+@import "../../../../assets/styles/variables";
+
+.singleQuestionContainer {
+  width: 100%;
+  @include flex(flex-start, flex-start, column);
+  margin-top: 6px;
+}
+
+.questionTitle {
+  color: $tertiary-text;
+  margin-bottom: 5px;
+
+  & > span {
+    margin-left: 5px;
+  }
+}
+
+.questionOffset {
+  padding-left: 16px;
+}

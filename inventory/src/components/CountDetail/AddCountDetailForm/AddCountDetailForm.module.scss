@@ -1,0 +1,127 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+    .modalTitle {
+      @include fontFSWH($secondary-font, 28px, 400, normal);
+      color: $secondary-color;
+      font-style: normal;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, normal);
+      }
+    }
+  }
+  .modalBody {
+    .formGroup {
+      overflow-y: auto;
+      height: 100%;
+      max-height: 65vh;
+      margin: 10px 0;
+
+      .inputLabel {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        color: $primary-text;
+        @media (max-width: $extra-large) {
+          padding-top: 8px;
+          padding-bottom: 8px;
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .stopPopupIndicatorRotation {
+        transform: rotate(0deg) !important;
+      }
+
+      .chips {
+        border: 1px solid $tertiary-text;
+        border-radius: 5px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $secondary-text;
+        background-color: $white;
+        margin-right: 5px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .textInput {
+        width: 100%;
+        margin: auto;
+        input {
+          padding: 12px;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+      .selectInput {
+        width: 100%;
+        border-radius: 10px;
+        > div {
+          padding: 12px;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+      .multipleSelectInput {
+        width: 100%;
+        input {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+      .checkboxLabel {
+        .label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+          color: $secondary-text;
+          margin-top: 0;
+        }
+      }
+      .errorHelperText {
+        color: $red;
+        margin-left: 14px;
+      }
+    }
+    .submitButton {
+      @include primary_button;
+      margin-top: 10px;
+      width: 200px;
+    }
+  }
+}
+
+.selectOption {
+  @include fontFSWH($primary-font, 16px !important, 400, 20px);
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px !important, 400, 17px);
+  }
+}

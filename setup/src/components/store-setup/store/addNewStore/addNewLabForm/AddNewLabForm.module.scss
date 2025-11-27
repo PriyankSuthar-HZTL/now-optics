@@ -1,0 +1,170 @@
+@import "../../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../../assets/styles/_mixin.scss";
+
+.newStoreFormWrapper {
+  border-top: 1px solid $primary-border;
+
+  .formGroup {
+    overflow-y: auto;
+    height: 100%;
+    max-height: 300px;
+    margin-bottom: 20px;
+
+    @media (max-width: 768px) {
+      padding-left: 10px;
+      max-height: 200px;
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 10px;
+      padding-bottom: 5px;
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 8.5px 14px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $tertiary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      fieldset {
+        border-radius: 10px;
+      }
+
+      p {
+        margin-left: 0;
+      }
+    }
+
+    .selectInput {
+      width: 100%;
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+
+    .selectInput > div {
+      padding: 8.5px 14px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .formRowContainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 30px;
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+    }
+
+    .formFieldContainer {
+      padding-top: 10px;
+      width: 100%;
+
+      .checkBoxLabel {
+        width: 100%;
+        justify-content: flex-end;
+        margin-left: 0;
+
+        .checkBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+  }
+
+  .serviceLabs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+      margin-top: 0;
+      padding-top: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .checkBoxes {
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+
+  .errorHelperText {
+    color: $red;
+  }
+
+  .labSearch {
+    width: 50%;
+    border: 1px solid $tertiary-text;
+    border-radius: 10px;
+    margin-left: 10px;
+
+    .formFieldContainer {
+      padding: 8px 10px 12px 10px;
+
+      .title {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: $tertiary-text;
+
+        .crossIcon {
+          cursor: pointer;
+        }
+      }
+
+      .multipleSelectInput {
+        width: 90%;
+      }
+    }
+  }
+
+  .plusIcon,
+  .deleteIcon {
+    cursor: pointer;
+  }
+
+  .updateButton {
+    margin-top: 20px;
+    @include primary_button;
+  }
+}

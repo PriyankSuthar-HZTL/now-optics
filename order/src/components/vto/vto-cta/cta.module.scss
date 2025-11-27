@@ -1,0 +1,20 @@
+@use "../../../../../assets/styles/mixin" as mi;
+
+.cta {
+  @include mi.primary_button;
+}
+.cta_variant {
+  @include mi.secondary_button;
+}
+
+.cta,
+.cta_variant {
+  margin: 1.4rem 0 0 0;
+  cursor: pointer;
+  > span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0.5rem;
+  }
+}

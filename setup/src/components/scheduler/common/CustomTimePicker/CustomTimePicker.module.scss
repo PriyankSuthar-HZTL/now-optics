@@ -1,0 +1,66 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.customSchedulerInputFieldWrapper {
+  .customInputLabelWrapper {
+    .customInputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 10px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .formGroup {
+    .textInput {
+      margin: auto;
+      input,
+      textarea {
+        border-radius: 50px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 10px 15px;
+        }
+      }
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+  }
+
+  .customInputFieldWrapper {
+    @include marginTBLR(5px, 5px, auto, auto);
+    @media (max-width: $extra-large) {
+      @include marginTBLR(4px, 4px, auto, auto);
+    }
+    .timePickerStyle {
+      width: 100%;
+      input {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        @include paddingTBLR(12px, 12px, 18px, 18px);
+        color: $primary-text;
+        background: $white;
+        border-radius: 10px;
+        width: -webkit-fill-available;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 14px);
+          @include paddingTBLR(10px, 10px, 15px, 15px);
+          border-radius: 10px;
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+        @media (max-width: $extra-large) {
+          border-radius: 8px;
+        }
+      }
+    }
+  }
+}

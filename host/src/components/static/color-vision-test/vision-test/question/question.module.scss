@@ -1,0 +1,76 @@
+@use "../../../../../../../assets/styles/mixin" as mi;
+@use "../../../../../../../assets/styles/variables" as vars;
+
+.container {
+  max-width: 350px;
+  margin-inline: auto;
+
+  .picture {
+    max-width: 225px;
+    margin-inline: auto;
+  }
+
+  .form {
+    margin-top: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    &__input-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+
+      margin-inline: auto;
+
+      background-color: vars.$white;
+      border: 1px solid rgba(vars.$secondary-text, 0.3);
+      border-radius: 14px;
+      padding: 0.3rem;
+    }
+
+    &__input {
+      background-color: transparent;
+      border: none;
+      padding-block: 0.5rem;
+      padding-inline: 0.5rem;
+      font-size: 16px;
+
+      @include mi.media-query(768px) {
+        font-size: inherit;
+      }
+
+      &:focus {
+        outline: none;
+      }
+    }
+
+    :is(&__next, &__skip) {
+      padding-block: 0.7rem;
+
+      &:disabled {
+        opacity: 0.6;
+      }
+    }
+
+    &__next {
+      @include mi.primary_button;
+
+      display: block;
+      margin-left: auto;
+    }
+
+    &__skip {
+      @include mi.secondary_button;
+      margin: 0;
+      transition: filter 0.2s ease;
+
+      &:is(:hover, focus) {
+        filter: brightness(90%);
+      }
+    }
+  }
+}

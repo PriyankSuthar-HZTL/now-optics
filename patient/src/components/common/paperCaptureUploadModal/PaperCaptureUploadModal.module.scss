@@ -1,0 +1,216 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+
+  .modalContent {
+    max-height: 70vh;
+    overflow: auto;
+    padding-right: 10px;
+    @media (max-width: $large) {
+      max-height: 65vh;
+    }
+
+    .descriptionSection {
+      margin: 25px 0px;
+
+      @media (max-width: $extra-large) {
+        margin: 15px 0px;
+      }
+
+      .descriptionText {
+        @include fontFSWH($primary-font, 16px, 400, 24px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 13px, 400, 18px);
+        }
+      }
+    }
+
+    .mainSectionContainer {
+      .sectionHeading {
+        @include fontFSWH($secondary-font, 24px, 400, normal);
+        color: $primary-text;
+        margin-bottom: 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 18px, 400, 20px);
+        }
+      }
+
+      .uploadSection {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+      }
+
+      .scanSection {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border: 2px dashed $tertiary-text;
+        border-radius: 5px;
+        height: 100%;
+
+        .scanText {
+          @include fontFSWH($primary-font, 14px, 400, 24px);
+          color: $primary-text;
+          text-align: center;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 12px, 400, 16px);
+          }
+        }
+      }
+
+      .remarkSection {
+        display: flex;
+        flex-direction: column;
+
+        .remarkTextarea {
+          margin: 0px;
+
+          > div {
+            margin-top: 5px;
+            margin-bottom: 0px;
+            border-radius: 10px;
+          }
+
+          textarea {
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            letter-spacing: 0em;
+            text-align: left;
+            height: auto;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($secondary-font, 12px, 400, 16px);
+            }
+          }
+
+          fieldset {
+            border-radius: 10px;
+            border: 1px solid $tertiary-text;
+          }
+        }
+      }
+
+      .label {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .textField {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          & div {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+
+      .dropdownField {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+
+          & div {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+  }
+
+  .selectCategorySection {
+    margin-top: 5px;
+    height: 45px;
+    align-items: center;
+    border-radius: 10px;
+
+    @media (max-width: $extra-large) {
+      height: 40px;
+    }
+
+    > div {
+      margin: 0px;
+    }
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      letter-spacing: 0em;
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+  }
+
+  .errorText {
+    color: $red;
+    margin-top: 10px;
+    margin-left: 16px;
+  }
+
+  .disabled {
+    background: $primary-border;
+    > div {
+      cursor: not-allowed;
+    }
+  }
+
+  .btnSection {
+    @include primary_button;
+    text-align: center;
+    display: flex;
+    margin-left: auto;
+    margin-top: 10px;
+  }
+}
+
+.iconStyle {
+  position: absolute;
+  top: 25px;
+  right: 8px;
+}

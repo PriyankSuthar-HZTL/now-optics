@@ -1,0 +1,49 @@
+parameters:
+    - name: nodeVersion
+      default: '16.x'
+    - name: projectPath
+      default: 'host'
+    - name: stage
+      default: ''
+
+
+steps:
+
+   - template: steps-install-nodejs.yml              
+     parameters:
+        nodeVersion: '${{ parameters.nodeVersion }}'
+        projectPath: '${{ parameters.projectPath }}'
+
+   - task: Npm@1
+     displayName: 'Lint for ${{ parameters.projectPath }}'
+     condition: ${{ eq(parameters.stage, 'dev') }}
+     inputs:
+       command: custom
+       verbose: true
+       workingDir: '${{ parameters.projectPath }}'
+       customCommand: 'run lint'
+  
+   - task: Npm@1
+     condition: ${{ eq(parameters.stage, 'dev') }}
+     displayName: 'Run Tests for ${{ parameters.projectPath }}'
+     inputs:
+      command: custom
+      customCommand: 'test'
+      workingDir: "$(Build.SourcesDirectory)/${{ parameters.projectPath }}"
+     continueOnError: true
+
+   - task: PublishTestResults@2
+     displayName: 'Publish Test Results '
+     inputs:
+        testResultsFormat: JUnit   
+        testRunTitle: 'Unit test results'
+        testResultsFiles: '**/test/junit.xml'        
+     condition: and(succeededOrFailed(), ${{ eq(parameters.stage, 'dev') }})
+    
+    
+   - task: PublishCodeCoverageResults@1
+     enabled: false
+     condition: and(succeededOrFailed(), ${{ eq(parameters.stage, 'dev') }})
+     inputs:
+       codeCoverageTool: Cobertura
+       summaryFileLocation: "$(Build.SourcesDirectory)/${{ parameters.projectPath }}/coverage/cobertura-coverage.xml"

@@ -1,0 +1,25 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.retraceModal {
+  padding: 30px 15px;
+  .question {
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .buttonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    .yesButton {
+      @include primary_button;
+    }
+    .noButton {
+      @include tertiary_button;
+    }
+  }
+}

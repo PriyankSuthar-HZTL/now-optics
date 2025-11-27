@@ -1,0 +1,54 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+html body {
+  .confirmation {
+    & > p {
+      text-align: center;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+      margin-bottom: 16px;
+    }
+    .actionButtons {
+      @include flex(center, center, row);
+
+      & button {
+        cursor: pointer;
+      }
+
+      .confirm {
+        @include primary_button;
+        margin-right: 24px;
+      }
+
+      .deny {
+        @include tertiary_button;
+      }
+    }
+    margin-bottom: 16px;
+  }
+
+  .remoteEdge {
+    margin-bottom: 16px;
+    text-align: center;
+    color: $red;
+  }
+
+  .confirmAction {
+    @include primary_button;
+    cursor: pointer;
+    padding: 10px !important;
+  }
+
+  .confirmAction[disabled] {
+    cursor: not-allowed !important;
+    opacity: 0.5;
+  }
+
+  .remark {
+    border: 0.5px solid $black;
+  }
+}

@@ -1,0 +1,175 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+html body {
+  .searchContainer {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    @include flex(center, flex-start, row);
+
+    @media (max-width: $small) {
+      flex-direction: column;
+      align-items: flex-start;
+
+      & > div {
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+  .searchInputContainer {
+    @include flex(flex-end, center, row);
+
+    & label {
+      margin-bottom: 5px;
+    }
+
+    & button {
+      @include primary_button;
+      cursor: pointer;
+      margin-left: 15px;
+    }
+
+    & > div {
+      @include flex(flex-start, flex-start, column);
+    }
+
+    &:nth-child(2) {
+      margin-left: 15px;
+
+      @media (max-width: $small) {
+        margin-left: 0;
+      }
+    }
+  }
+
+  .filterContainer {
+    @include flex(flex-start, flex-start, column);
+
+    & > div {
+      @include flex(normal, center, row);
+
+      @media (max-width: $medium) {
+        @include flex(flex-start, flex-start, column);
+      }
+    }
+
+    margin-bottom: 20px;
+
+    & label {
+      margin-bottom: 5px;
+    }
+  }
+
+  .selectFilterInputs {
+    @include flex(normal, center, row);
+
+    & > div {
+      @include flex(flex-start, flex-start, column);
+      & > div {
+        min-width: 120px !important;
+      }
+    }
+
+    & > div:last-child {
+      margin-left: 15px;
+    }
+
+    @media (max-width: $medium) {
+      margin-left: 0;
+      margin-bottom: 15px;
+    }
+  }
+
+  .dateFilterInputs {
+    @include flex(flex-end, flex-start, row);
+    margin-left: 15px;
+
+    & > div:last-child {
+      margin-left: 15px;
+    }
+
+    @media (max-width: $medium) {
+      margin-left: 0;
+      margin-bottom: 15px;
+    }
+  }
+
+  .filterBtns {
+    margin-left: 15px;
+    margin-top: 22px;
+    @include flex(flex-start, center, row);
+
+    & > div {
+      @include flex(flex-start, flex-start, column);
+    }
+
+    & button {
+      @include primary_button;
+      cursor: pointer;
+    }
+
+    & > button:last-child {
+      @include tertiary_button;
+      margin-left: 15px;
+    }
+
+    @media (max-width: $medium) {
+      margin-left: 0;
+      margin-bottom: 15px;
+    }
+  }
+
+  .hiddenElement {
+    visibility: hidden;
+  }
+
+  .filterHeading {
+    @include fontFSWH($secondary-font, 20px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+
+    margin-bottom: 15px;
+  }
+
+  .scanIcon {
+    margin-right: 5px;
+  }
+
+  .detailButton {
+    cursor: pointer;
+    font-weight: bold;
+    color: $primary-color !important;
+
+    &:hover {
+      color: $primary-color !important;
+    }
+  }
+
+  .pofModalLink {
+    margin-left: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $black;
+    text-decoration: underline;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+
+  .hiddenElement {
+    visibility: hidden;
+  }
+
+  .visibleElement {
+    visibility: visible;
+  }
+}

@@ -1,0 +1,135 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/mixin.scss";
+
+.mainBox {
+  @include iris_container;
+
+  .schedulerSetupHeadingSection {
+    padding: 22px 0 22px 0;
+    .headingText {
+      @include fontFSWH($primary-font, 28px, 400, 38px);
+      font-style: normal;
+      color: $black;
+    }
+  }
+
+  .tabName {
+    padding: 20px 0px;
+    h1 {
+      @include fontFSWH($secondary-font, 28px, 400, 38px);
+      text-transform: none;
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, 32px);
+      }
+    }
+  }
+
+  .switchWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .storeHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+      .viewDeactivatedTypesCheckBoxLabel {
+        .viewDeactivatedTypesCheckBoxLabelText {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            font-size: 13px;
+          }
+        }
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+      .viewDeactivatedTypesCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  .tableWrapper {
+    background-color: $white;
+    padding: 10px;
+    border: 1px solid $secondary-text;
+    border-radius: 5px;
+  }
+
+  .tabHeader {
+    @include fontFSWH($secondary-font, 12px, 400, 18px);
+    color: $secondary-text;
+    text-transform: none;
+  }
+
+  .tabHeader:first-letter {
+    text-transform: uppercase !important;
+  }
+
+  .tabBar {
+    .tabScroller {
+      height: 45px;
+    }
+    .scrollButton {
+      padding-top: 10px;
+    }
+
+    .tabItems {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      min-width: auto;
+      padding: 0;
+      margin: 5px 20px;
+
+      &:nth-child(1) {
+        margin-left: 0;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text;
+    }
+  }
+
+  .tableHeaderIcon {
+    cursor: pointer;
+  }
+
+  .active {
+    background-color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      height: 1px;
+    }
+  }
+
+  .tabPanel {
+    position: relative;
+
+    .tabItem {
+      padding: 10px 0px;
+
+      @media (max-width: $extra-large) {
+        padding: 0px;
+      }
+    }
+  }
+}

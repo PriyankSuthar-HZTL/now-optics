@@ -1,0 +1,194 @@
+@use "../../../../../../../assets/styles/mixin" as mi;
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.imageWrapper {
+  width: 100%;
+  border-radius: 20px;
+  background-color: $primary-bg;
+  padding-bottom: 36px;
+  @media (max-width: $medium) {
+    min-height: unset;
+    margin-bottom: 24px;
+    border-radius: 0;
+  }
+  .favoriteIconWrapper {
+    display: flex;
+    justify-content: flex-end;
+    padding: 6px 22px 0;
+    margin-bottom: 8px;
+    .favorite {
+      position: absolute;
+      z-index: 9;
+      margin-right: -0.5rem;
+      font-size: 20px;
+      cursor: pointer;
+      margin-top: 8px;
+      &.activeFavorite svg path {
+        fill: $primary-color;
+      }
+      svg path {
+        fill: $secondary-text;
+      }
+    }
+  }
+  .imageContainer {
+    height: 360px;
+    width: 100%;
+    @media (max-width: $extra-large) {
+      height: 250px;
+    }
+    @media (max-width: $small) {
+      height: 150px;
+    }
+
+    .imageHoverWrapper {
+      position: relative;
+      .image {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transition: 0.5s;
+        transform: translateX(-50%);
+      }
+    }
+    .image {
+      height: 360px;
+      object-fit: contain;
+      border-radius: 20px;
+      background-color: $primary-bg;
+      @media (max-width: $extra-large) {
+        height: 250px;
+      }
+      @media (max-width: $small) {
+        border-radius: 0px;
+        height: 150px;
+      }
+    }
+  }
+  .toolSection {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+    justify-content: space-between;
+    row-gap: 0.3rem;
+    padding: 0 20px 20px;
+    .colorDivWrapper {
+      display: flex;
+      & > div {
+        width: 24px;
+        height: 24px;
+        & > div {
+          width: 14px !important;
+          height: 14px !important;
+        }
+      }
+    }
+    .tryOn {
+      background-color: transparent;
+      border: none;
+      color: $secondary-text;
+      outline-color: transparent;
+      cursor: pointer;
+      @include fontFSWH($primary-font, 12px, 600, 19px);
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      margin-right: 5px;
+    }
+  }
+
+  .imagesContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    overflow: auto;
+    column-gap: 30px;
+    overflow: auto;
+    position: relative;
+  }
+
+  .arrowIcon {
+    position: sticky;
+    right: 0;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    background: $white;
+    cursor: pointer;
+    @media (max-width: $medium) {
+      height: 80px;
+    }
+  }
+
+  .buttonsSection {
+    display: flex;
+    justify-content: center;
+
+    @media (max-width: $medium) {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+  }
+
+  .vtoButton {
+    @include secondary_button;
+    width: fit-content;
+
+    &--mobile {
+      display: block;
+      margin-top: -50px;
+      padding-inline: 1rem;
+    }
+
+    &--desktop {
+      display: block;
+      margin-top: 7% !important;
+    }
+
+    @media (max-width: $extra-large) {
+      height: 36px;
+    }
+
+    @media (max-width: $medium) {
+      width: 50%;
+      margin-bottom: 0;
+    }
+  }
+
+  .arrowIconBefore {
+    position: sticky;
+    left: -1px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    background: $white;
+    @media (max-width: $medium) {
+      height: 80px;
+    }
+  }
+
+  .imagesContainer::-webkit-scrollbar {
+    display: none;
+  }
+
+  .thumbnailImage {
+    height: auto;
+    width: 150px;
+    cursor: pointer;
+    @media (max-width: $medium) {
+      height: auto;
+      width: 100px;
+    }
+  }
+
+  .threeSixtyOpenImage {
+    width: 100px;
+    cursor: pointer;
+    @media (max-width: $medium) {
+      width: 50px;
+    }
+  }
+}

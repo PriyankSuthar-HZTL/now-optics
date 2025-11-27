@@ -1,0 +1,119 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.addInsuranceSlide {
+  box-sizing: border-box;
+  width: 50%;
+  min-width: 500px;
+  height: 100%;
+  background-color: $white;
+  position: relative;
+  border: none;
+  outline: none;
+  padding: 42px 40px;
+  animation: slideFromRight 0.5s ease-out forwards;
+  @media (max-width: $small) {
+    width: 100%;
+    min-width: unset;
+    height: 100%;
+    padding: 42px 24px;
+  }
+
+  span {
+    display: inline-block;
+  }
+
+  .crossIcon {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    cursor: pointer;
+    height: 12px;
+    width: 12px;
+  }
+
+  .heading {
+    @include fontFSWH($primary-font, 26px, 400, 43px);
+    color: $primary-text;
+    text-transform: uppercase;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 24px, 400, 28px);
+    }
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+    }
+  }
+
+  .description {
+    @include fontFSWH($primary-font, 15px, 400, 20px);
+    color: $secondary-text;
+
+    span {
+      text-decoration: underline;
+    }
+  }
+
+  .readMore {
+    @include fontFSWH($primary-font, 15px, 400, 20px);
+    color: $secondary-text;
+    margin: 15px 0 40px;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .inputContainer {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+
+    .inputlabel {
+      @include fontFSWH($primary-font, 14px, 400, 20px);
+      color: $secondary-text;
+    }
+
+    .input {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 10px 16px;
+      border: 1px solid rgba($secondary-text, 0.5);
+      border-radius: 5px;
+    }
+  }
+
+  .buttoncontainer {
+    display: flex;
+  }
+  .applyBtn {
+    @include primary_button;
+    column-gap: 10px;
+    img {
+      margin: 0;
+    }
+    margin-left: auto;
+    padding: 10px 16px;
+    @media (max-width: $small) {
+      width: 100%;
+      margin-left: 0;
+    }
+  }
+
+  .bottomDescriptionContainer {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    max-width: 80%;
+  }
+
+  @keyframes slideFromRight {
+    0% {
+      opacity: 0;
+      transform: translateX(100%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}

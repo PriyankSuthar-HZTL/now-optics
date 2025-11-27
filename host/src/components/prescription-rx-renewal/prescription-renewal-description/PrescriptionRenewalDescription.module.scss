@@ -1,0 +1,100 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+.descriptionContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 50px;
+  background-color: $white;
+  @media (max-width: $large) {
+    padding: 30px 0;
+  }
+  @media (max-width: $small) {
+    margin: 0px;
+    padding: 0px;
+  }
+  .container {
+    max-width: 1230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @media (max-width: $large) {
+      flex-direction: column;
+      margin: 0px 100px 40px 100px;
+    }
+    @media (max-width: $small) {
+      flex-direction: column;
+      margin: 0px;
+      padding: 30px;
+    }
+    .imageContainer {
+      width: 50%;
+      @media (max-width: $large) {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .bannerImage {
+        border: none;
+        height: auto;
+        cursor: pointer;
+        width: 100%;
+        @media (max-width: $large) {
+          width: 50%;
+        }
+      }
+    }
+
+    .textContainer {
+      width: 50%;
+      @media (max-width: $large) {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin-top: 0px;
+      }
+      .firstText {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 22px, 600, 30px);
+        @media (max-width: $small) {
+          text-align: center;
+        }
+      }
+      .midText {
+        padding-top: 20px;
+        padding-bottom: 15px;
+        color: $secondary-color;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+      .lastText {
+        color: $secondary-text;
+        margin: 10px 0;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+      }
+      .offerDetails{
+        text-decoration: underline;
+        cursor: pointer;
+        @include fontFSWH($primary-font, 12px, 400, 16px);
+        color: $secondary-text
+      }
+      .btnContainer {
+        display: flex;
+        margin-top: 50px;
+        width: 100%;
+        justify-content: center;
+        .visionBtn {
+          @include secondary_button;
+          width: 100%;
+        }
+        @media (max-width: $small) {
+          margin-top: 30px;
+        }
+      }
+    }
+  }
+  .popoverText{
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+    color: $secondary-text;
+  }
+}

@@ -1,0 +1,55 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.appointmentsHistoryContainer {
+  .pageHeadingSection {
+    display: flex;
+    justify-content: space-between;
+
+    .headingTextWrapper {
+      display: flex;
+      align-items: center;
+
+      h2 {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 18px, 400, 20px);
+        }
+      }
+
+      .headingIcon {
+        margin-left: 20px;
+      }
+    }
+
+    .crossbtn {
+      cursor: pointer;
+    }
+  }
+
+  .divider {
+    border: 1px solid $primary-border;
+    @include marginTBLR(12px, 12px, 0px, 0px);
+
+    @media (max-width: $extra-large) {
+      @include marginTBLR(10px, 0px, 0px, 0px);
+    }
+  }
+
+  .disabled {
+    cursor: not-allowed !important;
+  }
+  .noDataFoundWrapper {
+    text-align: center;
+    p {
+      @include fontFSWH($secondary-font, 14px, 400, 16px);
+      color: $primary-text;
+    }
+  }
+
+  .noWrap {
+    text-wrap: nowrap;
+  }
+}

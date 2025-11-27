@@ -1,0 +1,21 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.appointmentsPage {
+  .appointmentsWrapper {
+    @include iris_container;
+    @include paddingTBLR(0px, 60px, 20px, 20px);
+    .appointmentsheadingWrapper {
+      @include displayFlex;
+      flex-direction: row;
+      justify-content: flex-start;
+      .seeDetailsButton {
+        @include fontFSWH($secondary-font, 16px, 400, 19px);
+        @include marginTBLR(0px, 0px, 16px, 0px);
+        color: $tertiary-text;
+        text-decoration: underline;
+        text-transform: none;
+      }
+    }
+  }
+}

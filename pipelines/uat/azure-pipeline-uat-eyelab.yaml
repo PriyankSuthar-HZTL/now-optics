@@ -1,0 +1,32 @@
+name: Iris-UI-Host-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'host/*'
+    exclude:
+      - 'pipelines/*'
+      - 'test/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-uat-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'host'
+      stage: uat
+      dependentProjects:
+            - host
+            - patient
+            - home
+            - intake
+            - appointments
+            - order

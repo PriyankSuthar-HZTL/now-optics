@@ -1,0 +1,111 @@
+parameters:
+    - name: buildConfiguration
+      default: 'Release'
+    - name: projectPath
+      default: 'host'
+    - name: stage
+      default: ''
+    - name: nodeVersion
+      default: '16.x'
+
+steps:
+   - bash: |
+        printenv
+     displayName: 'List Environment Variables'
+     enabled: true
+       
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build:dev'
+     condition: ${{ eq(parameters.stage, 'dev') }}
+    
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'uat') }}
+   
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'qa') }}
+
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'stg') }}
+   
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'prod') }}
+  
+   - task: CopyFiles@2
+     condition: succeeded()
+     inputs:
+      sourceFolder: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}/.next/standalone'
+      contents: |
+           **/*
+           !server.js
+      targetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+     displayName: 'Copy standalone into the ${{ parameters.projectPath }} folder'   
+
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}/.next/static'
+      Contents: '**/*'
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/.next/static'
+     displayName: 'Copy static into the .next folder'
+
+   - task: DownloadSecureFile@1
+     name: webconfigfile
+     displayName: 'Downloading web.config'
+     inputs:
+       secureFile: 'web.config'
+       retryCount: 3
+
+   - task: DownloadSecureFile@1
+     name: serverfile
+     displayName: 'Downloading server.js'
+     inputs:
+       secureFile: 'server.js'
+       retryCount: 3
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(Agent.TempDirectory)'
+      Contents: |
+        server.js
+        web.config
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/'
+      
+   - script: sudo apt update && sudo apt install -y zip
+     displayName: 'Install zip'      
+      
+   - task: ArchiveFiles@2
+     displayName: 'Archive files to ${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+     inputs:
+        rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+        replaceExistingArchive: true
+
+   - task: PublishPipelineArtifact@1
+     inputs:
+      targetPath: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+      artifact: '${{ parameters.projectPath }}-${{ parameters.stage }}'
+      publishLocation: 'pipeline'

@@ -1,0 +1,100 @@
+parameters:
+  - name: azureSubscription
+    default: ''
+  - name: environmentName
+    default: ''
+  - name: agentName
+    default: ''
+  - name: frontendModuleName
+    default: ''
+  - name: resourceGroupName
+    default: '' 
+  - name: stage
+    default: dev
+  - name: sourceSlotName
+    default: preview
+  - name: destSlotName
+    default: production
+  - name: deploymentReviewJob
+    default: 'ValidateDeployment'
+  - name: applicationSettings
+    type: object
+    default: {}
+  
+jobs:
+
+  - deployment: DeployRelease
+    pool: 
+     name: '${{parameters.agentName}}'
+    condition: |
+      or(
+        succeeded('scanCheck'),
+        and(
+          eq(dependencies.scanCheck.result, 'Skipped'),
+          not(in('${{ parameters.stage }}', 'stg'))
+        )
+      )  
+    dependsOn: 
+     - ${{parameters.deploymentReviewJob}}
+     - scanCheck
+     
+    displayName: 'Deploy to ${{parameters.environmentName}}_${{parameters.stage}}_${{parameters.sourceSlotName}}'
+    environment: '${{parameters.environmentName}}'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+              - task: AzureAppServiceManage@0
+                displayName: 'Starting Slot'
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  Action: 'Start Azure App Service'
+                  WebAppName: '${{parameters.environmentName}}'
+                  SpecifySlotOrASE: true
+                  ResourceGroupName: '${{parameters.resourceGroupName}}'
+                  Slot: '${{parameters.sourceSlotName}}'
+    
+              - task: DownloadPipelineArtifact@1
+                inputs:
+                 downloadPath: '$(System.DefaultWorkingDirectory)'
+              
+              - task: AzureAppServiceSettings@1
+                condition: false
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  appName: '${{parameters.environmentName}}'
+                  resourceGroupName: '${{parameters.resourceGroupName}}'
+                  appSettings: |
+                    ${{parameters.applicationSettings}}
+                    
+              - task: AzureRmWebAppDeployment@4
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  WebAppName: '${{parameters.environmentName}}'
+                  appType: 'webApp'
+                  packageForLinux: '$(System.DefaultWorkingDirectory)/**/${{parameters.frontendModuleName}}-${{ parameters.stage }}/${{parameters.frontendModuleName}}-${{ parameters.stage }}.zip'
+                  DeploymentType: 'zipDeploy'
+                  deployToSlotOrASE: true
+                  slotName: '${{parameters.sourceSlotName}}'
+                  enableCustomDeployment: true
+                  ResourceGroupName: '${{parameters.resourceGroupName}}'
+
+              - task: AzureAppServiceManage@0
+                displayName: "Swaping slot with Production"
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  Action: 'Swap Slots'
+                  WebAppName: '${{parameters.environmentName}}'
+                  ResourceGroupName: '${{parameters.resourceGroupName}}'
+                  SourceSlot: '${{parameters.sourceSlotName}}'
+                  PreserveVnet: true
+
+              - task: AzureAppServiceManage@0
+                displayName: 'Stoping Slot'
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  Action: 'Stop Azure App Service'
+                  WebAppName: '${{parameters.environmentName}}'
+                  SpecifySlotOrASE: true
+                  ResourceGroupName: '${{parameters.resourceGroupName}}'
+                  Slot: '${{parameters.sourceSlotName}}'

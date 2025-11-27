@@ -1,0 +1,10 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.pdfImagePreviewWrapper {
+  .pdfborder {
+    border: 1px solid $tertiary-text;
+    border-radius: 5px;
+    padding: 5px;
+  }
+}

@@ -1,0 +1,10 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.line {
+  border: 1px solid $grey;
+}
+
+.marginBottom {
+  margin-bottom: 10px;
+}

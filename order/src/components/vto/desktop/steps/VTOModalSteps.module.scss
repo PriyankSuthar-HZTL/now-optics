@@ -1,0 +1,235 @@
+@use "../../../../../../assets/styles/mixin" as mi;
+@use "../../../../../../assets/styles/variables" as vars;
+
+@mixin content_spit {
+  height: 100%;
+  width: 75%;
+
+  @include mi.media-query(1400px) {
+    bottom: 15%;
+    width: 60%;
+  }
+
+  background-color: white;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 60% 40%;
+  align-items: center;
+}
+
+.vto_step_1 {
+  .container {
+    .content {
+      @media screen and (min-width: 1200px) {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 94%;
+        margin-left: 3%;
+      }
+
+      width: 100%;
+      height: 75%;
+
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+
+      padding-inline: 1.5rem;
+
+      &__title {
+        font: 400 clamp(24px, 3vw, 32px) / 1.2 vars.$secondary-font;
+      }
+
+      div > button {
+        display: flex;
+        margin-inline: auto;
+      }
+
+      &__disclaimer {
+        @media screen and (min-width: 1200px) {
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%);
+          bottom: 5%;
+          width: 100%;
+        }
+
+        text-align: center;
+        margin-top: 1.5rem;
+        max-width: 800px;
+      }
+    }
+  }
+}
+
+.vto_step_2 {
+  position: relative;
+  height: 100%;
+
+  .group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .vto {
+    position: relative;
+    height: 100%;
+
+    @media (min-width: 1200px) {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    & > div:first-child {
+      pointer-events: none;
+    }
+
+    .favorite_icon {
+      svg path {
+        fill: vars.$primary-color;
+      }
+    }
+  }
+
+  .fittingBox {
+    height: 100%;
+    width: 100%;
+
+    @media (max-width: 1199px) {
+      position: absolute;
+      display: flex;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .contentContainer {
+    height: 100%;
+
+    .content {
+      @media (min-width: 1200px) {
+        display: none !important;
+      }
+
+      height: 82%;
+      position: relative;
+      z-index: 1;
+      top: 3%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-inline: 1.5rem;
+      opacity: 0.5;
+      transition: all 0.3s ease;
+
+      .head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .body {
+        display: grid;
+        gap: 1.5rem;
+
+        &__colors {
+          @extend .group;
+        }
+
+        &__actions-group {
+          @extend .group;
+        }
+
+        &__frame-related-group {
+          display: grid;
+          grid-template-columns: auto auto;
+          place-items: center;
+          gap: 1rem;
+
+          background-color: rgba(lighten(vars.$black, 20), 0.8);
+          border-radius: 15px;
+          padding: 0.5rem;
+        }
+      }
+
+      &.displayed {
+        opacity: 1;
+      }
+    }
+
+    .product_desc {
+      display: none;
+    }
+
+    .iframe_wrapper {
+      height: 100%;
+    }
+
+    @media (min-width: 1200px) {
+      @include content_spit();
+
+      .iframe_wrapper {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        z-index: 1;
+        padding-inline: 1.5rem;
+        overflow: hidden;
+      }
+
+      .product_desc {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex !important;
+        flex-direction: column;
+
+        padding: 5%;
+
+        &_header {
+          h1 {
+            font-weight: 400;
+            font-family: vars.$secondary-font;
+            font-size: 30px;
+          }
+
+          .color_picker {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 1rem;
+          }
+
+          & > button {
+            margin-top: 2rem;
+          }
+
+          .actions {
+            margin-top: 1.3rem;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+          }
+        }
+      }
+    }
+  }
+}

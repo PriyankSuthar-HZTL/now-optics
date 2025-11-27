@@ -1,0 +1,917 @@
+@import "../../../../assets/styles/mixin";
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/fonts";
+
+.GuidedAgent {
+  right: 0;
+  bottom: 120px;
+  z-index: 1;
+  position: fixed;
+  z-index: 2000;
+
+  @media (min-height: 480px) {
+    bottom: 80px;
+  }
+
+  @media (max-height: 480px) {
+    bottom: 0px;
+  }
+
+  .GuidedAgentContainer {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    right: 0;
+    bottom: 100px;
+
+    @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+      bottom: 75px;
+    }
+
+    .GuidedAgentSubContainerLeft {
+      .chatContainer {
+        position: relative;
+        z-index: 2000;
+        width: 357px;
+        background: $white;
+        border-radius: 20px 20px 0px 40px;
+        padding: 32px 22px 32px 32px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+
+        @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+          padding: 22px 22px 12px 32px;
+        }
+
+        .chatDetailsContainer {
+          .modalHeader {
+            position: relative;
+
+            .miniMizeIconButton {
+              position: absolute;
+              top: -40px;
+              right: -5px;
+              .minimizeIcon {
+                cursor: pointer;
+                width: 24px;
+                height: 31px;
+              }
+            }
+          }
+
+          .chatDetails {
+
+            .chatMessageBox {
+
+              .chatMessages {
+                overflow-y: auto;
+                overflow-x: hidden;
+                scroll-behavior: smooth;
+                min-height: 250px;
+                max-height: 350px;
+                margin: 15px 0px;
+                padding-right: 10px;
+                @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+                  min-height: 150px;
+                  max-height: 50vh;
+                }
+
+                .avatar {
+                  width: 32px;
+                  height: 32px;
+                }
+
+                .messageContainer {
+
+                  .senderContainer {
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-start;
+                    margin: 4px;
+                    gap: 4px;
+                    flex-direction: row-reverse;
+                    .sender {
+                      background-color: white;
+                      border-radius: 20px;
+                      height: auto;
+                      border: 1px solid $primary-border;
+                      padding: 8px 14px;
+
+                      .message {
+                        @include fontFSWH($primary-font, 12px, 400, 19px);
+                        color: $primary-text;
+                        word-break: break-word;
+                      }
+
+                      .chatMessageLink {
+                        text-decoration: underline;
+                      }
+
+                      .date {
+                        margin-left: auto;
+                      }
+                    }
+                  }
+
+                  .receiverContainer {
+                    display: flex;
+                    align-items: flex-start;
+                    justify-content: flex-start;
+                    margin: 4px 0px;
+                    gap: 4px;
+                    .receiver {
+                      border: 1px solid $primary-border;
+                      background-color: $primary-bg;
+                      border-radius: 20px;
+                      max-width: 252px;
+                      height: auto;
+                      padding: 8px 14px;
+                      .message {
+                        @include fontFSWH($primary-font, 12px, 400, 19px);
+                        color: $primary-text;
+                        word-break: break-word;
+                      }
+
+                      .chatMessageLink {
+                        text-decoration: underline;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
+            .chatMessageAction {
+              position: relative;
+
+              .textInput {
+                width: 293px;
+                height: 40px;
+                border: 1px solid $primary-border;
+                border-radius: 60px;
+                padding: 8px 20px;
+                @include fontFSWH($primary-font, 12px, 400, 19px);
+                color: $primary-text;
+                padding-right: 36px;
+
+                &:focus {
+                  outline: none;
+                  box-shadow: none;
+                }
+
+              }
+
+              .sendButton {
+                position: absolute;
+                right: 20px;
+                top: 50%;
+                transform: translateY(-50%);
+                cursor: pointer;
+                height: 20px;
+                width: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .GuidedAgentSubContainerRight {
+      display: flex;
+      flex-direction: column;
+
+      .patientDetailFormContainer {
+        width: 357px;
+        padding: 32px;
+        border-radius: 20px 20px 0px 40px;
+        border: 1px solid $primary-border;
+        background-color: $white;
+        justify-content: center;
+        position: relative;
+        top: 100px;
+
+        @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+          max-height: 360px;
+          overflow-y: auto;
+          padding: 12px 32px;
+          top: 75px;
+        }
+
+        .patientDetailFormHeader {
+          width: 100%;
+          justify-content: center;
+          text-align: center;
+
+          .personImage {
+            margin-bottom: 16px;
+          }
+
+          .closeButton {
+            position: absolute;
+            left: 25px;
+            top: 15px;
+
+            .backText {
+              @include fontFSWH($primary-font, 12px, 600, 19px);
+              color: $primary-color;
+              margin-left: 10px;
+            }
+          }
+
+          .title {
+            @include fontFSWH($primary-font, 12px, 600, 19px);
+            color: $secondary-text;
+          }
+
+          .storeHoursContainer {
+            width: 265px;
+            background-color: $white;
+            padding: 15px;
+            border-radius: 10px;
+            position: relative;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;
+
+            .storeHourLoadingBox {
+              width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+              .storeHourLoadingText {
+                @include fontFSWH($primary-font, 18px, 400, 22px);
+                @media screen and (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 16px, 400, 18px);
+                }
+              }
+
+              .loadingDots {
+                display: inline-block;
+                width: 1em;
+                text-align: center;
+                overflow: hidden;
+
+                &::before,
+                &::after,
+                & {
+                  content: "\2026"; // Unicode for ellipsis (...)
+                  animation: dots 1.5s infinite;
+                }
+                @keyframes dots {
+                  0%,
+                  20% {
+                    transform: translateY(0);
+                  }
+                  50% {
+                    transform: translateY(-0.25em);
+                  }
+                  100% {
+                    transform: translateY(0);
+                  }
+                }
+              }
+            }
+
+            & .storeHoursVerticalBar {
+              position: absolute;
+              border: 1px solid $primary-border;
+              height: 185px;
+              width: 0;
+              top: 20px !important;
+              margin-left: 50px;
+            }
+            & .storeHoursVerticalBarFloated {
+              position: absolute;
+              border: 1px solid $primary-border;
+              height: 200px;
+              width: 0;
+              top: 21px !important;
+              margin-left: 50px;
+            }
+          }
+          .storeHoursHeading {
+            display: flex;
+            align-items: center;
+            @include fontFSWH($primary-font, 16px, 400, 19px);
+            letter-spacing: 0em;
+            text-align: left;
+            margin-bottom: 20px;
+            & span {
+              margin-left: 5px;
+            }
+          }
+
+          .storeHoursTimingItem {
+            letter-spacing: 0em;
+            text-align: left;
+            margin-top: 10px;
+            display: flex;
+            justify-content: flex-start;
+            & .day {
+              width: 60px;
+              .highlightedDay {
+                @include fontFSWH($primary-font, 12px, 500, 19px);
+                @media screen and (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 12px, 500, 14px);
+                }
+              }
+              .normalDay {
+                @include fontFSWH($primary-font, 12px, 400, 19px);
+                @media screen and (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 12px, 400, 14px);
+                }
+              }
+            }
+
+            & .status {
+              .normalStatus {
+                @include fontFSWH($primary-font, 12px, 400, 19px);
+                @media screen and (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 12px, 400, 16px);
+                }
+              }
+              .highlightedStatus {
+                @include fontFSWH($primary-font, 12px, 500, 19px);
+                @media screen and (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 12px, 500, 17px);
+                }
+              }
+            }
+          }
+        }
+
+        .patientDetailForm {
+          margin-top: 24px;
+
+          @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+            margin-top: 4px;
+          }
+
+          .loadingIndicator {
+            width: 80px !important;
+            height: 80px !important;
+            margin-left: 40%;
+          }
+
+          .formControl {
+            padding-bottom: 4px;
+
+            .textInput {
+              margin: auto;
+
+              input {
+                @include fontFSWH($primary-font, 12px, 400, 19px);
+                padding: 8px 20px;
+              }
+
+              p {
+                margin: 5px 0 0 0px;
+              }
+            }
+
+            .disabled {
+              background-color: $primary-border;
+            }
+          }
+
+          .error {
+            @include fontFSWH($primary-font, 14px, 400, 16px);
+            color: $red;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 11px, 400, 13px);
+            }
+          }
+
+          .startButton {
+            text-transform: uppercase;
+            @include secondary_button;
+            @include fontFSWH($primary-font, 12px, 600, 19px);
+            width: 100%;
+            margin: 24px 0px 0px 0px;
+            padding: 6px 24px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 12px, 600, 19px);
+              padding: 6px 24px;
+            }
+
+            @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+              margin-top: 4px;
+            }
+
+            .videoIcon {
+              color: $primary-color;
+              margin-left: 10px;
+              vertical-align: middle;
+            }
+          }
+        }
+
+        .loader {
+          border: 5px solid $white;
+          border-top: 5px solid $secondary-color;
+          border-radius: 50%;
+          width: 35px;
+          margin-left: auto;
+          margin-right: auto;
+          height: 35px;
+          animation: spin 2s linear infinite;
+        }
+
+        @keyframes spin {
+          0% {
+            transform: rotate(0deg);
+          }
+
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+      }
+
+      .loadingContainer {
+        // -webkit-filter: grayscale(1);
+        -webkit-filter: grayscale(100%);
+        -moz-filter: grayscale(100%);
+        -ms-filter: grayscale(100%);
+        -o-filter: grayscale(100%);
+        filter: grayscale(100%);
+      }
+
+      .videoContentWrapper {
+        width: 357px;
+        height: auto;
+        border-radius: 20px 20px 0px 40px;
+        padding: 60px 32px 32px 32px;
+        border: 1px solid $primary-border;
+        background-color: white;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+
+        @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+          width: fit-content;
+          padding: 40px 32px 32px 32px;
+        }
+      }
+
+      .videConferenceContainer {
+        display: flex;
+        flex-direction: column;
+
+        .rightMinimiseSideContainer {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          cursor: pointer;
+
+          .box {
+            min-height: 150px;
+            width: 40px;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+            background-color: $white;
+            margin-right: 0;
+            border-top-left-radius: 10px;
+            border-bottom-left-radius: 10px;
+            writing-mode: vertical-rl;
+            /* Rotates the text */
+            text-orientation: mixed;
+            /* Ensures text remains readable */
+            color: $secondary-text;
+            @include fontFSWH($primary-font, 15px, 400, 20px);
+            box-shadow: 0 2px 11px 4px $shadow-color;
+
+            @media (max-width: 1024px) {
+              min-height: 90px;
+              @include fontFSWH($primary-font, 12px, 400, 17px);
+              margin: 10px 0px;
+            }
+          }
+
+          .truncatePatientNameMobileLandscape {
+            white-space: normal;
+            overflow: visible;
+            text-overflow: clip;
+
+            @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+              white-space: nowrap;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              max-height: 30%;
+              display: block;
+            }
+          }
+        }
+
+        .hidden {
+          transform: translateX(100%);
+          opacity: 0;
+        }
+
+        .visible {
+          transform: translateX(0);
+          opacity: 1;
+          display: flex;
+          flex-direction: column;
+          gap: 4px;
+
+          @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+            flex-direction: row;
+          }
+        }
+
+        .videoScreenWrapper {
+          width: 293px;
+          height: 163px;
+          background-color: $white;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          border-radius: 8px;
+          background-color: $primary-bg;
+          position: relative;
+          border: 1px solid $primary-border;
+
+          @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+            height: auto;
+            width: 230px;
+          }
+
+          .videoAction {
+            position: absolute;
+            top: 10px;
+            right: 0;
+            display: flex;
+            flex-direction: column;
+
+            @media (max-width: 1024px) {
+              top: 0px;
+            }
+
+            .iconButton {
+              .icon {
+                color: $tertiary-text;
+              }
+            }
+          }
+
+          .miniMizeIconButton {
+            position: absolute;
+            top: -50px;
+            right: -20px;
+            padding: 0;
+            margin: 4px;
+            @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+              right: -260px;
+              top: -42px;
+            }
+
+            .minimizeIcon {
+              cursor: pointer;
+              width: 24px;
+              height: 31px;
+            }
+          }
+
+          .userDetails {
+            width: 100%;
+            height: 30px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            p {
+              @media (max-height: 800px) {
+                @include fontFSWH($primary-font, 14px, 400, 18px);
+              }
+
+              @media (max-width: 1024px) {
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+              }
+            }
+          }
+
+          .publisher {
+            width: 180px;
+            border-radius: 10px;
+            margin: 5px;
+            height: 110px;
+            display: flex;
+            justify-content: center;
+
+            @media (max-width: 1024px) {
+              height: 90px;
+            }
+          }
+
+          .subscriber {
+            width: 180px;
+            border-radius: 10px;
+            margin: 5px;
+            height: 110px;
+            display: flex;
+            justify-content: center;
+
+            @media (max-width: 1024px) {
+              height: 90px;
+            }
+          }
+
+          .profileImageDisplayView {
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+
+            .profileImage {
+              justify-content: center;
+              display: flex;
+              align-items: center;
+              width: 70px;
+              height: 70px;
+              border-radius: 50px;
+            }
+          }
+
+          .nameDisplayView {
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+
+            .nameBorder {
+              justify-content: center;
+              display: flex;
+              align-items: center;
+              width: 70px;
+              height: 70px;
+              background: $tertiary-text;
+              border-radius: 50px;
+
+              @media (max-width: 1024px) {
+                width: 60px;
+                height: 60px;
+              }
+
+              .name {
+                @include fontFSWH($primary-font, 30px, 500, 10px);
+                color: $secondary-text;
+              }
+            }
+          }
+
+          .patientWaitingContainer {
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+          }
+        }
+
+        .voToolAction {
+          padding: 10px;
+          width: 293px;
+          margin: 0px;
+          z-index: 2000;
+          border-radius: 8px;
+          background-color: $primary-bg;
+          border: 1px solid $primary-border;
+          position: relative;
+
+          .miniMizeIconButton {
+            position: absolute;
+            top: -50px;
+            right: -20px;
+            padding: 0;
+            margin: 4px;
+            .minimizeIcon {
+              cursor: pointer;
+              width: 24px;
+              height: 31px;
+            }
+          }
+
+          .patientData {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 100%;
+          }
+
+          @media (max-height: 800px) {
+            margin: 0 0 2px 0;
+          }
+
+          .items {
+            display: flex;
+            flex-direction: row;
+
+            .label {
+              @include fontFSWH($primary-font, 9px, 600, 10px);
+              margin-right: 4px;
+            }
+
+            .value {
+              @include fontFSWH($primary-font, 9px, 400, 10px);
+              cursor: pointer;
+
+              .overFlowContent {
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                width: 85px;
+              }
+
+              button {
+                @include fontFSWH($primary-font, 9px, 400, 10px);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .chatButtonContainer {
+    width: 100%;
+    display: flex;
+    padding: 10px;
+
+    .messageBadge {
+      cursor: pointer;
+      margin-left: auto;
+    }
+
+    .chatButton {
+      width: 60px;
+      height: 60px;
+    }
+
+    .chatSectionMinimize {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .WaitingRoomContainer {
+    box-shadow: 0 2px 11px 4px $shadow-color;
+    border-radius: 20px 20px 0px 40px;
+    width: 357px;
+    background: white;
+    border: 1px solid $primary-border;
+    padding: 32px;
+    position: relative;
+
+    @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+    }
+
+    .WaitingRoomHeader {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+
+      .personImage {
+        margin-bottom: 16px;
+      }
+
+      .closeButton {
+        position: absolute;
+        left: 25px;
+        top: 15px;
+
+        .backText {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+          color: $primary-color;
+          margin-left: 10px;
+        }
+      }
+
+      .title {
+        margin-top: 24px;
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+      }
+    }
+
+    .WaitingRoomContent {
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+      .subTitle {
+        margin: 16px 0px;
+        @include fontFSWH($primary-font, 12px, 600, 19px);
+      }
+
+      .WaitingRoomAction {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 5px;
+        margin: 0px;
+
+        .acceptButton {
+          @include primary_button;
+          width: 142px;
+
+          @media (max-width: $large) {
+            width: 130px;
+          }
+        }
+
+        .ignoreButton {
+          @include tertiary_button;
+          width: 142px;
+
+          @media (max-width: $large) {
+            width: 130px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.pdButton {
+  @include tertiary_button;
+  text-transform: none;
+  margin-left: auto;
+  font-size: 12px;
+  padding: 10px;
+}
+
+.shareScreenButton {
+  @include tertiary_button;
+  text-transform: none;
+  margin-left: auto;
+  font-size: 12px;
+  padding: 10px;
+}
+
+.screenShare {
+  position: fixed;
+  height: 100%;
+  top: 0%;
+  left:0%;
+  z-index: 1200;
+  padding: 0 20px;
+  background: white;
+  box-shadow: 0 2px 11px 4px $shadow-color;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-height: 100%;
+
+  @media (max-width: 1080px) {
+    bottom: 0;
+    background: #13111a42;
+  }
+
+  @media (max-width: 1024px) and (orientation: portrait) {
+    height: 70%;
+  }
+
+  &.screenMaximize {
+    width: calc(100% - 80px);
+
+    @media (max-width: 1024px) and (orientation: portrait) {
+      width: 100%;
+    }
+  }
+
+  &.screenMinimize {
+    width: calc(100% - 80px);
+
+    @media (max-width: 1024px) and (orientation: portrait) {
+      width: 100%;
+    }
+  }
+
+  .screenShareHeader {
+    width: 100%;
+    padding-top: 10px;
+    display: flex;
+
+    .iconButton {
+      margin-left: auto;
+
+      .icon {
+        color: $tertiary-text;
+      }
+    }
+  }
+}
+
+.screenSharingBackdrop {
+  z-index: 1100;
+}

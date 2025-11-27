@@ -1,0 +1,38 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.wrapper {
+  @include iris_container;
+  padding: 0;
+}
+
+.stepImg {
+  width: 54px;
+  height: 54px;
+}
+
+.stepHead {
+  text-align: left;
+  font: normal normal 500 22px/18px $primary-font;
+  letter-spacing: 0px;
+  color: $secondary-text;
+  text-transform: uppercase;
+}
+
+.stepSubHead {
+  text-align: left;
+  font: normal normal 500 16px/18px $primary-font;
+  letter-spacing: 0px;
+  color: $secondary-text;
+}
+
+.para {
+  text-align: left;
+  font: normal normal 300 16px/22px $primary-font;
+  letter-spacing: 0px;
+  color: $secondary-text;
+
+  @media screen and (max-width: 600px) {
+    font: normal normal 300 15px/22px $primary-font;
+  }
+}

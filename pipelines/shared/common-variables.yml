@@ -1,0 +1,15 @@
+variables:
+  - name: homeModuleDependency
+    value:
+     - host
+     - patient
+     - home
+     - intake
+     - appointments
+  - name: agentPoolNameDev
+    value: "no-iris-dev-pool"
+  - name: azureServiceConnectionDev
+    value: "no-iris-dev-sc"
+  - name: nodeVersion
+    value: "16.x"
+

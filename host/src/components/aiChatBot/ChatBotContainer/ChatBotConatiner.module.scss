@@ -1,0 +1,142 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.chatBotConatinerWrapper {
+  height: auto;
+  width: 357px;
+  max-height: 510px;
+  background-color: white;
+  border-radius: 20px 20px 0px 40px;
+  padding: 32px 22px 32px 32px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+
+  .marginTopRemoveClass {
+    margin-top: -16px;
+  }
+
+  .chatBotStartContainer {
+    display: flex;
+    flex-direction: column;
+
+    .chatbotHeader {
+      display: flex;
+      .greetingText {
+        width: 234px;
+        @include fontFSWH($primary-font, 12px, 600, 19px);
+        margin-bottom: 16px;
+        color: $secondary-text;
+      }
+    }
+    .chatbotBody {
+      height: auto;
+      overflow-y: auto;
+
+      .buttonsContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        .optionButton {
+          @include secondary_button;
+          height: 31px;
+          width: 193px;
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+          text-transform: uppercase;
+          cursor: pointer;
+          padding: 8px 20px;
+          margin: 0px;
+          align-items: center;
+          justify-content: center;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 12px, 600, 19px);
+            padding: 8px 20px;
+          }
+        }
+      }
+    }
+
+    .privacyContent {
+      width: 203px;
+      margin-top: 29px;
+      margin-bottom: 12px;
+      .consentText {
+        @include fontFSWH($primary-font, 9px, 500, 16px);
+        color: $secondary-text;
+      }
+      .privacyModalLink {
+        cursor: pointer;
+        @include fontFSWH($primary-font, 9px, 700, 16px);
+        color: $warning;
+      }
+    }
+
+    .minimizeIconWrapper {
+      position: relative;
+      .minimizeIcon {
+        position: absolute;
+        top: 0;
+        right: 0;
+        cursor: pointer;
+        width: 24px;
+        height: 31px;
+      }
+
+      .backContainer {
+        display: inline-flex;
+        align-items: center;
+        justify-content: flex-start;
+        height: 31px;
+        cursor: pointer;
+        .backText {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+          color: $primary-color;
+          margin-left: 10px;
+        }
+      }
+    }
+    .addMarginBottom {
+      // margin-bottom: 13px;
+    }
+  }
+
+  .inputBoxContainer {
+    position: relative;
+    .inputBox {
+      width: 293px;
+      height: 40px;
+      border: 1px solid $primary-border;
+      border-radius: 60px;
+      padding: 8px 20px;
+      @include fontFSWH($primary-font, 12px, 400, 19px);
+      color: $primary-text;
+      padding-right: 36px;
+
+      &:focus {
+        outline: none;
+        box-shadow: none;
+      }
+    }
+    .sendIcon {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      height: 20px;
+      width: 20px;
+      // z-index: 2;
+    }
+
+    .sendIconTopPosition {
+      top: 67%;
+    }
+    .addMarginToInputBox {
+      margin-top: 24px;
+    }
+  }
+}
+
+.chatBotBackgroundImage {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 135px 100px;
+}

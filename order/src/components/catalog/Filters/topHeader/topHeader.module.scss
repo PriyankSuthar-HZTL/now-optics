@@ -1,0 +1,274 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.headerContainer {
+  @include iris_container;
+  margin-top: 27px;
+  @media (max-width: $small) {
+    margin-top: 43px;
+  }
+
+  .titleContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media screen and (max-width: $medium) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    &.hasData {
+      @media screen and (min-width: $medium) {
+        align-items: normal;
+      }
+    }
+
+    .pageTitle {
+      @include fontFSWH($secondary-font, 28px, 400, 40px);
+      width: auto;
+      transition: width 0.3s ease-in;
+      margin-right: 30px;
+      white-space: nowrap;
+      &.filterOpen {
+        width: 330px;
+        margin-right: 0px;
+      }
+      @media (max-width: $medium) {
+        order: 1;
+        margin-right: 0;
+      }
+
+      @media screen and (max-width: $small) {
+        @include fontFSWH($secondary-font, 21px, 400, 27px);
+        padding-left: 0;
+      }
+    }
+    .headerActions {
+      @media (max-width: $medium) {
+        order: 2;
+      }
+    }
+
+    .actionBtn {
+      color: $primary-text;
+      @include fontFSWH($primary-font, 12px, 500, 19px);
+      border: 1px solid $tertiary-text;
+      border-radius: 16px;
+      padding: 4px 8px;
+      width: 80px;
+      height: 27px;
+      align-items: center;
+      text-transform: uppercase;
+      margin-left: 4px;
+      &:first-child {
+        margin-left: 0;
+      }
+      &.activeBtn {
+        background-color: $primary-border;
+      }
+    }
+
+    .addPOFButton {
+      @include primary-button;
+      @include fontFSWH($primary-font, 12px, 500, 19px);
+      margin-right: 4px;
+      padding: 4px 8px;
+      height: 27px;
+    }
+    .selectedFilterContainer {
+      display: flex;
+      max-width: 60%;
+      margin-right: auto;
+      @media screen and (max-width: $extra-large) {
+        max-width: 55%;
+      }
+      @media screen and (max-width: $large) {
+        max-width: 50%;
+      }
+      @media (max-width: $medium) {
+        order: 3;
+        max-width: 100%;
+      }
+      @media screen and (max-width: $small) {
+        flex-direction: column;
+      }
+      .selectedFilter {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        @media screen and (max-width: $small) {
+          flex-wrap: nowrap;
+          overflow: auto;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+          &::-webkit-scrollbar {
+            display: none;
+          }
+        }
+        .selectedFilterItem {
+          padding: 4px 8px;
+          border: 1px solid $tertiary-text;
+          border-radius: 16px;
+          margin: 4px 4px 4px 0;
+          @include fontFSWH($primary-font, 12px, 500, 16px);
+          display: flex;
+          justify-content: center;
+          color: $primary-text;
+          height: 27px;
+          align-items: center;
+          text-transform: uppercase;
+          @media screen and (max-width: $small) {
+            white-space: nowrap;
+          }
+          .clearFilter {
+            margin-left: 4px;
+            cursor: pointer;
+          }
+          .clearFilterIcon {
+            display: flex;
+          }
+        }
+      }
+      .clearAllFilterDesktop {
+        @include fontFSWH($primary-font, 12px, 600, 16px);
+        color: $primary-color;
+        cursor: pointer;
+        margin-left: 12px;
+        text-transform: uppercase;
+        padding: 4px 0px;
+        @media screen and (max-width: $small) {
+          display: none;
+        }
+      }
+
+      .clearAllFilterMobile {
+        display: none;
+        @include fontFSWH($primary-font, 12px, 600, 16px);
+        color: $primary-color;
+        cursor: pointer;
+        text-transform: uppercase;
+        padding: 4px 0px;
+        margin-top: 9px;
+        @media screen and (max-width: $small) {
+          display: block;
+        }
+      }
+    }
+    &.contactTitleContainer {
+      display: flex;
+      justify-content: normal;
+      gap: 8px;
+      align-items: flex-start;
+      @media screen and (max-width: $medium) {
+        gap: 24px;
+      }
+      .contactBrandFilter {
+        display: flex;
+        margin-bottom: 44px;
+        gap: 12px;
+        width: 100%;
+        flex-wrap: wrap;
+
+        @media screen and (max-width: $medium) {
+          margin-bottom: 0;
+          order: 2;
+        }
+        .contactBrandItem {
+          cursor: pointer;
+          width: 125px;
+          height: 48px;
+          border: 1px solid #e1e5e6;
+          border-radius: 8px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          @media screen and (max-width: $medium) {
+            width: 108px;
+          }
+          &.active {
+            background-color: #e7e7e7;
+            border: 1px solid #b2b2b2;
+          }
+          img {
+            height: auto;
+          }
+        }
+      }
+    }
+    .contactHeader {
+      display: flex;
+      flex-direction: column;
+      .pageInfoSection {
+        @media screen and (max-width: $medium) {
+          display: none;
+        }
+      }
+    }
+    .contactHeaderActions {
+      display: flex;
+      width: 100%;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 44px;
+      @media screen and (max-width: $medium) {
+        gap: 26px;
+        margin-bottom: 33px;
+      }
+      .pageInfoSectionMobile {
+        display: none;
+        @media screen and (max-width: $medium) {
+          display: flex;
+          order: 4;
+          width: 100%;
+        }
+        .pageInfo {
+          color: #000000de;
+          @include fontFSWH($primary-font, 14px, 400, 20px);
+        }
+      }
+      .headerActions {
+        margin-left: auto;
+        @media screen and (max-width: $medium) {
+          margin-left: 0;
+          order: 1;
+        }
+      }
+      .selectedFilterContainer {
+        max-width: 75%;
+        @media screen and (max-width: $large) {
+          max-width: 60%;
+        }
+        @media screen and (max-width: $medium) {
+          max-width: 100%;
+        }
+      }
+    }
+    .contactfilters {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+  .pageInfoSection {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+
+    @media screen and (max-width: $medium) {
+      margin-top: 20px;
+    }
+
+    @media screen and (max-width: $small) {
+      padding-left: 0;
+    }
+
+    .pageInfo {
+      color: #000000de;
+      @include fontFSWH($primary-font, 14px, 400, 18px);
+    }
+  }
+}

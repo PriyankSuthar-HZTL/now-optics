@@ -1,0 +1,76 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.promoCart {
+  .promotionInsuranceWrapper {
+    display: flex;
+
+    @media (max-width: $small) {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+    .addInsuranceButtonDisabled {
+      @include primary_button;
+      margin-right: 20px;
+      opacity: 0.6;
+      cursor: not-allowed;
+      @media (max-width: $small) {
+        margin-right: 0;
+        width: 100%;
+      }
+    }
+    .addInsuranceButton {
+      @include primary_button;
+      margin-right: 20px;
+
+      @media (max-width: $small) {
+        margin-right: 0;
+        width: 100%;
+      }
+    }
+  }
+  .inputBox {
+    height: 45px;
+    width: 100%;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid $primary-color;
+    @media (max-width: $medium) {
+      width: 100%;
+    }
+    .textInput {
+      width: 100%;
+
+      fieldset {
+        border: none;
+      }
+    }
+    .applyButton {
+      height: 100%;
+      width: 40%;
+      border-radius: 25px;
+      background-color: $primary-color;
+      color: $white;
+      @include fontFSWH($primary-font, 15px, 400, 25px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      @media (max-width: $large) {
+        width: 50%;
+      }
+      @media (max-width: $medium) {
+        width: 20%;
+      }
+      @media (max-width: $small) {
+        width: 40%;
+      }
+    }
+    .applyButtonDisabled {
+      cursor: not-allowed;
+      pointer-events: unset;
+    }
+  }
+}

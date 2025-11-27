@@ -1,0 +1,46 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.pageContainer {
+  margin: 24px 0px 30px;
+  .headingWrapper {
+    padding-top: 15px;
+  }
+
+  .tableWrapper {
+    margin-top: 0px;
+    .tableBodyData {
+      padding: 15px 12px;
+
+      .typeStyle {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        color: $black;
+        padding-bottom: 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 14px, 400, 16px);
+        }
+      }
+
+      .trackColor {
+        background-color: $secondary-text;
+      }
+      .thumbColor {
+        color: $white;
+      }
+
+      .switchText {
+        @include fontFSWH($primary-font, 16px, 400, 24px);
+        font-style: normal;
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 16px);
+        }
+      }
+    }
+    .iconStyle {
+      cursor: pointer;
+    }
+  }
+}

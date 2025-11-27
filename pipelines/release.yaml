@@ -1,0 +1,72 @@
+parameters:
+  - name: azureSubscription
+    default: ''
+  - name: frontend_environment_name
+    default: ''
+  - name: frontend_moduleName
+    default: 'host'
+  - name: resource_group_name
+    default: ''
+  - name: stage
+    default: dev
+  
+jobs:
+  - deployment: DeployRelease
+    displayName: Deploy to '${{parameters.frontend_environment_name}}'
+    environment: '${{parameters.frontend_environment_name}}'
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+              - task: DownloadPipelineArtifact@1
+                inputs:
+                 downloadPath: '$(System.DefaultWorkingDirectory)'  
+              - task: AzureAppServiceSettings@1
+
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  appName: '${{parameters.frontend_environment_name}}'
+                  resourceGroupName: '${{parameters.resource_group_name}}'
+                  appSettings: |
+                    [
+                      {
+                        "name": "APPINSIGHTS_INSTRUMENTATIONKEY",
+                        "value": "$(appinsights_instrumentationkey)",
+                        "slotSetting": false
+                      },
+                      {
+                        "name": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+                        "value": "$(applicationinsights_connection_string)",
+                        "slotSetting": false
+                      },
+                      {
+                        "name": "ApplicationInsightsAgent_EXTENSION_VERSION",
+                        "value": "$(applicationinsightsagent_extension_version)",
+                        "slotSetting": false
+                      },
+                      {
+                        "name": "WEBSITE_NODE_DEFAULT_VERSION",
+                        "value": "$(website_node_default_version)",
+                        "slotSetting": false
+                      },
+                      {
+                        "name": "XDT_MicrosoftApplicationInsights_Mode",
+                        "value": "default",
+                        "slotSetting": false
+                      },
+                      {
+                        "name": "XDT_MicrosoftApplicationInsights_NodeJS",
+                        "value": "1",
+                        "slotSetting": false
+                      }
+                    ]
+              - task: AzureWebApp@1
+                inputs:
+                  azureSubscription: '${{parameters.azureSubscription}}'
+                  appType: 'webApp'
+                  appName: '${{parameters.frontend_environment_name}}'
+                  package: '$(System.DefaultWorkingDirectory)/**/${{parameters.frontend_moduleName}}-${{ parameters.stage }}/${{parameters.frontend_moduleName}}-${{ parameters.stage }}.zip'
+                  deploymentMethod: 'zipDeploy'                  
+                  startUpCommand:  |
+                     npm install
+                     node server.js

@@ -1,0 +1,68 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.findPrescriptionModal {
+  box-sizing: border-box;
+  position: relative;
+  padding: 60px 70px;
+  background-color: $white;
+  border-radius: 5px;
+  max-width: 600px;
+  width: 100%;
+  border: none;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .crossIcon {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    cursor: pointer;
+  }
+
+  .title {
+    display: inline-block;
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    color: $black;
+    margin: 20px 0;
+  }
+
+  .inputContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .inputBox {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px 16px;
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    border: 1px solid rgba($secondary-text, 0.3);
+    border-radius: 10px;
+  }
+
+  .findButton {
+    @include primary_button;
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    box-sizing: border-box;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .backAndContinueContainer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    @include fontFSWH($primary-font, 15px, 300, 18px);
+    color: $black;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}

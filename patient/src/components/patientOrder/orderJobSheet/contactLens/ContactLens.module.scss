@@ -1,0 +1,162 @@
+// All common styles for job sheet component
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.rootContainer {
+  padding: 16px;
+  position: relative;
+  @media print {
+    overflow-y: visible;
+    width: 11in;
+    height: 8.4in;
+  }
+}
+.positionRelative {
+  width: 50%;
+}
+
+.headingOne {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 26px, 500, normal);
+}
+.headerWrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.orderBarcodeContainer {
+  svg {
+    height: 50px;
+  }
+}
+.barcodeText {
+  @include fontFSWH($primary-font, 14px, 400, normal);
+  color: $secondary-text;
+  text-align: center;
+  margin-left: 10px;
+}
+
+.listLabel {
+  color: $black;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+}
+
+.listLabelValue {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+  padding-left: 10px;
+}
+
+.flexContainer {
+  display: flex;
+  justify-content: space-between;
+  .orderDetails {
+    width: max-content;
+  }
+  .tableContainer {
+    margin-top: 14px;
+  }
+}
+
+.listLabelRow {
+  margin: 8px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.commonTable {
+  border-collapse: collapse;
+  td {
+    border: 1px solid black;
+    text-align: center;
+    @include fontFSWH($primary-font, 14px, 400, 14px);
+    padding: 10px;
+  }
+  th {
+    border: 1px solid black;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, 14px);
+    padding: 10px;
+  }
+  .noBorder {
+    border: none;
+  }
+}
+
+.clProductTable {
+  border-collapse: collapse;
+  td {
+    border: 1px solid black;
+    text-align: center;
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    padding: 15px 18px;
+  }
+  th {
+    border: 1px solid black;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, 18px);
+    padding: 5px;
+  }
+  .noBorder {
+    border: none;
+    padding: 0px;
+  }
+}
+
+.balanceDueContainer {
+  margin-top: 20px;
+  .dueBtn {
+    border: 3px solid $secondary-text;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    padding: 30px 45px;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    &:hover {
+      background-color: transparent !important;
+    }
+  }
+}
+
+.modalHeader {
+  .closeIcon {
+    cursor: pointer;
+  }
+  position: absolute;
+  right: 10px;
+  top: 34px;
+}
+
+.btnWrapper {
+  position: absolute;
+  right: 50px;
+  top: 20px;
+  .printButton {
+    @include primary_button;
+    max-width: fit-content;
+    width: fit-content;
+  }
+}
+@media print {
+  .btnWrapper {
+    display: none;
+  }
+  .closeIcon {
+    display: none;
+  }
+  .balanceDueContainer {
+    margin-top: 20px;
+    .dueBtn {
+      border: 3px solid $secondary-text;
+      text-align: center;
+      text-transform: none;
+      color: $secondary-text;
+      padding: 30px 45px;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      &:hover {
+        background-color: transparent !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+  .modalHeading {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    @media (max-width: 768px) {
+      padding-left: 10px;
+    }
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 18px, 400, 20px);
+    }
+  }
+  .crossBtn {
+    min-width: 20px;
+    @media print {
+      display: none;
+    }
+  }
+  .printBtn {
+    @include primary_button;
+    margin-right: 20px;
+    @media print {
+      display: none;
+    }
+  }
+}
+
+.benefitSheetDetailsModalBody {
+  overflow: auto;
+  max-height: 80vh;
+  @media (max-width: $large) {
+    max-height: 50vh;
+  }
+  @media print {
+    overflow: visible;
+    max-height: 100%;
+  }
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+  margin: none;
+  .section {
+    border: 2px solid $primary-border;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    .sectionHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      padding-left: 20px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 18px, 400, 20px);
+      }
+    }
+    .label {
+      padding: 20px;
+      width: 40%;
+      @include fontFSWH($primary-font, 16px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .value {
+      padding: 20px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $secondary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+  .noRecordFoundText {
+    padding: 15px;
+    margin-top: 15px;
+  }
+}
+
+.disclaimer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .label {
+    padding: 10px;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  @media print {
+    display: none;
+  }
+}

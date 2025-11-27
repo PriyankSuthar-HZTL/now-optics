@@ -1,0 +1,487 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.operationCommandWrapper {
+  @include iris_container;
+
+  .operationCommandActionBtn {
+    @include primary_button;
+  }
+
+  .netSalesContainerWrapper {
+    display: flex;
+    flex-direction: row;
+    .showNetsales {
+      @include primary_button;
+      cursor: pointer;
+    }
+    .buttonStyle {
+      padding-top: 16px;
+    }
+    .filterHeader {
+      color: $secondary-text;
+      overflow: hidden;
+      height: 18px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .operationCommandEmplyeeSelect {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .netSalesContainer {
+      margin-right: 10px;
+      .title {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      .netSales {
+        border: 1px solid $primary-text;
+        border-radius: 10px;
+        padding: 10px 20px 10px 20px;
+        width: 150px;
+        text-align: right;
+
+        @include fontFSWH($tertiary-text, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($tertiary-text, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .operationCommandJobsActionBtn {
+    @include tertiary_button;
+  }
+
+  .operationCommandClearBtn {
+    @include tertiary_button;
+  }
+
+  .errorMessageBox {
+    height: 10px;
+    span {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      color: $red;
+      margin-left: 10px;
+    }
+  }
+
+  .dateBox {
+    width: 33%;
+    .dateTitle {
+      color: $secondary-text;
+      margin-bottom: 5px;
+      margin-left: 5px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .dateInput {
+      border-radius: 10px;
+
+      input {
+        padding: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        text-align: left;
+        height: auto;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        text-align: left;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      @media (max-width: $small) {
+        width: 100%;
+      }
+    }
+    .errorBorder {
+      fieldset {
+        border-radius: 10px;
+        border: 1px solid $red;
+      }
+    }
+    .withoutErrorBorder {
+      border: 1px solid $tertiary-text;
+      fieldset {
+        border-radius: 10px;
+        border: 1px solid $grey;
+      }
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+    vertical-align: -webkit-baseline-middle;
+  }
+}
+
+.proximityBtnWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+
+  .acceptBtn {
+    @include primary_button;
+    padding: 8px 15px;
+    margin-right: 10px;
+  }
+
+  .rejectBtn {
+    @include secondary_button;
+    padding: 8px 15px;
+    margin: 0 !important;
+  }
+}
+
+.textArea {
+  width: 100%;
+  border: 1px solid $tertiary-text;
+  border-radius: 10px;
+  padding: 10px 20px;
+  outline: none;
+}
+
+.modalTextFiled {
+  width: 100%;
+  border-radius: 10px !important;
+}
+
+.skuModalHeaderWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid $tertiary-text;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+
+  .skuModalHeader {
+    @include fontFSWH($primary-font, 18px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16x, 400, 20px);
+    }
+  }
+}
+
+.transferBtn {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.skuModalWrapper {
+  width: auto;
+  height: 100%;
+
+  .checkboxWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .skuContentWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .skuModalTitle,
+  .skuModalTitle span {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .skuModalTitleWrapper {
+    width: 25%;
+
+    .skuModalTitle,
+    .skuModalTitle span {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 500, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 17px);
+      }
+    }
+  }
+
+  .skuModalDetailsWrapper {
+    width: 100%;
+
+    .skuModalDetails {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      max-width: 300px;
+      width: 100%;
+      margin: auto;
+
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding-top: 12px;
+        padding-bottom: 12px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+  }
+}
+
+.occActionBtn {
+  @include primary_button;
+  margin: 15px 15px 0px 0px;
+}
+
+.transferModalWrapper {
+  .transferModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+
+    .transferModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16x, 400, 20px);
+      }
+    }
+  }
+
+  .transferBtn {
+    @include primary_button;
+    margin: 10px;
+  }
+}
+
+.operationCommandContentWrapper {
+  padding-top: 20px;
+
+  .operationCommandSearchWrapper {
+    width: 100%;
+    display: flex;
+    padding-top: 10px;
+
+    .filterHeader {
+      color: $secondary-text;
+      margin-bottom: 5px;
+      margin-left: 5px;
+      overflow: hidden;
+      height: 18px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .placeholder {
+      color: $tertiary-text;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .operationCommandLeftSearchWrapper {
+      width: 70%;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .operationCommandFirstSearch {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+    }
+
+    .operationCommandInput {
+      margin-left: 13px;
+      display: flex;
+      flex: 1;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .operationCommandSearchBtn {
+      padding: 10px;
+    }
+
+    .operationCommandSecondSearchWrapper {
+      width: 55%;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .operationCommandSecondSearch {
+      width: 100%;
+      height: 50px;
+      padding-left: 20%;
+      margin-left: 32px;
+      border-color: $primary-border;
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .operationCommandThirdSearch {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .operationCommandQueue {
+      position: relative;
+      top: 0px;
+      right: 75%;
+      border-right: 1px solid $primary-border;
+      color: $secondary-text;
+      height: 50px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-right: 18px;
+    }
+
+    .operationCommandProcessBtnWrapper {
+      width: auto;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .operationCommandProcessBtn {
+      @include primary_button;
+    }
+  }
+
+  .operationCommandContentTableTitle {
+    @include fontFSWH($primary-font, 28px, 400, 38px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 24px, 400, 34px);
+    }
+  }
+
+  .tableHeaderIcon {
+    cursor: pointer;
+  }
+
+  .patientNameField {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: $primary-color;
+
+    .patientName {
+      &:hover {
+        color: $primary-color;
+      }
+    }
+  }
+  .flagIconWrapper {
+    width: 30%;
+    padding: 5px;
+    .flagIcon {
+      width: 25px;
+      height: 25px;
+      padding: 5px;
+      &:hover {
+        background-color: $grey;
+        border-radius: 50%;
+      }
+    }
+  }
+  .anchorColumn {
+    color: $primary-color !important;
+
+    &:hover {
+      color: $primary-color !important;
+    }
+  }
+}
+
+.tableIconWrapper {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}

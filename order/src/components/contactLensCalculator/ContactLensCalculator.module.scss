@@ -1,0 +1,109 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.ContactLensCalcWrapper {
+  @include iris_container;
+
+  .calculatorWrapper {
+    min-height: 40vh;
+    height: 100%;
+    padding: 20px 40px;
+    .selectText {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .heading {
+        @include fontFSWH($primary-font, 17px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 20px);
+        }
+      }
+    }
+
+    .enrollText {
+      .exclusiveText {
+        @include fontFSWH($primary-font, 17px, 400, 20px);
+        color: $primary-color;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 20px);
+        }
+      }
+    }
+
+    .calculatorContainer {
+      margin: 40px 0px;
+      .supplyTableWithRebateSection {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 50px;
+      }
+      .tableWrapper {
+        th {
+          text-align: center;
+        }
+        td {
+          text-align: center;
+        }
+        .tableHeadText {
+          @include fontFSWH($primary-font, 14px, 500, 17px);
+          font-style: normal;
+          color: $white;
+          padding: 5px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 11px, 500, 14px);
+            padding: 5px 0px;
+          }
+        }
+
+        .autocomplete {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          & fieldset {
+            border: none;
+          }
+          input {
+            padding: 0px;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+          background-color: $white;
+          font-family: $primary-font;
+          & > input::placeholder {
+            color: $tertiary-text;
+          }
+          color: $tertiary-text;
+        }
+      }
+      .textStyle {
+        @include fontFSWH($primary-font, 14px, 500, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+
+      .afterRebateSection {
+        border: 2px solid $primary-color;
+        padding: 10px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        justify-content: space-between;
+        .afterRebateText {
+          text-align: left;
+          color: $primary-color;
+          @include fontFSWH($primary-font, 14px, 500, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 500, 17px);
+          }
+        }
+      }
+    }
+  }
+}

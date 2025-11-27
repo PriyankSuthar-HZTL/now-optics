@@ -1,0 +1,104 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/mixin.scss";
+
+.appointmentTypeModalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 19px);
+      }
+    }
+  }
+
+  .formGroup {
+    padding: 5px;
+    max-height: 75vh;
+    overflow: auto;
+    .backGroundColorGroup {
+      display: flex;
+      justify-content: space-between;
+      flex-direction: row;
+      align-items: baseline;
+    }
+    .colorPickerBtn {
+      border: 1px solid $tertiary-text;
+      margin: 10px 5px 5px 0;
+      cursor: pointer;
+      border-radius: 8px;
+      height: 32px;
+      width: 32px;
+    }
+    .checkBoxLabel {
+      justify-content: flex-start;
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $primary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      input {
+        border-radius: 50px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 10px 15px;
+        }
+      }
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+    .disabled {
+      background-color: $primary-border;
+    }
+
+    .error {
+      @include fontFSWH($primary-font, 14px, 400, 16px);
+      color: $red;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 13px);
+      }
+    }
+  }
+
+  .addBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+}

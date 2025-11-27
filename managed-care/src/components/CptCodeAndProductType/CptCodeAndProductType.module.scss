@@ -1,0 +1,57 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.cptCodeAndProductTypeWrapper {
+  margin-top: 20px;
+  margin-bottom: 100px;
+  padding: 0px 130px;
+  @media (max-width: 1700px) {
+    padding: 0 4px;
+  }
+  @media (max-width: 768px) {
+    padding: 0;
+  }
+  .cptCodeAndProductTypeContainer {
+    @include iris_container;
+    margin-top: 30px;
+    .tableContainer {
+      background: $white;
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+      @media (max-width: $extra-large) {
+        padding: 20px;
+      }
+      padding: 30px;
+      .cptCodeAndProductTypeHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 13px;
+        .headerLeft {
+          display: flex;
+        }
+        .headerRight {
+          .addButton {
+            @include primary_button;
+          }
+        }
+      }
+    }
+  }
+  .cptCodeAndProductTypeTableTextIconWrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+    .cptCodeAndProductTypeTableHeadIcons {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+  .cptCodeAndProductTypeActionButtonContainer {
+    display: flex;
+    justify-content: flex-start;
+  }
+}

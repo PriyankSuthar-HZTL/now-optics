@@ -1,0 +1,76 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.insuranceCardContainer {
+  box-sizing: border-box;
+  margin-top: 15px;
+  padding: 25px;
+
+  .headingSection {
+    display: flex;
+    flex-direction: column;
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 33px);
+      font-style: normal;
+      color: $black;
+      margin-bottom: 10px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+      }
+    }
+  }
+
+  .tablewrapper {
+    .tableRow {
+      .tableHeadContent {
+        padding: 0px 12px 12px 0;
+      }
+
+      .tableRowContent {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $tertiary-text;
+        border-bottom: none;
+        padding: 12px 12px 5px 0px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .tableHeadText {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $primary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+  }
+
+  .viewAllSection {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 5px;
+
+    .viewAllText {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      font-style: normal;
+      text-decoration-line: underline;
+      color: $secondary-text;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .noRecordFoundText {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    letter-spacing: 0.5px !important;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}

@@ -1,0 +1,18 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.mainWrapper {
+    @include iris_container;
+    background: $white;
+    padding: 10px 25px 25px 25px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    border: 1px solid $grey;
+    border-radius: 10px;
+  
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+  }
+  

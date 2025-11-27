@@ -1,0 +1,54 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.heroBannerContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  @media (max-width: $small) {
+    justify-content: end;
+    align-items: center;
+
+  }
+  .bannerContent {
+    position: absolute;
+    @media (min-width: $small) {
+      left: 100px
+    }
+    @media (max-width: $small) {
+      bottom: 10%;
+    }
+    @media (max-width: $small) {
+      bottom: 0;
+    }
+    .easyText {
+      @include fontFSWH($secondary-font, 38px, 600, 17px);
+      @media (max-width: $medium) {
+        @include fontFSWH($secondary-font, 30px, 600, 17px);
+              text-align: center;
+
+      }
+    }
+    .onlineText {
+      @include fontFSWH($primary-font, 24px, 400, 17px);
+      margin-bottom: 20px;
+      @media (max-width: $medium) {
+        @include fontFSWH($primary-font, 20px, 400, 17px);
+              text-align: center;
+
+      }
+    }
+    .getStartedButton {
+      @include secondary_button;
+      background: none;
+      min-width: 320px;
+      margin-left: 0px;
+      margin-top: 30px;
+      cursor: pointer;
+      @media (max-width: $small) {
+        width: 100%
+      }
+    }
+  }
+}

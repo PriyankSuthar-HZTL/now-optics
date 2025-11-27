@@ -1,0 +1,76 @@
+@use "../../../../../assets/styles/variables" as vars;
+
+.color_component {
+  width: calc(var(--size) + 10px);
+  height: calc(var(--size) + 10px);
+
+  position: relative;
+  display: grid;
+  place-items: center;
+
+  background-color: transparent;
+  outline: none;
+  border: 2px solid vars.$primary-border;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+
+  :is(&:hover, &:focus-visible, &.active) {
+    border-color: vars.$secondary-color;
+  }
+
+  &_bubble {
+    position: relative;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+  }
+
+  &_name {
+    position: absolute;
+    left: 0;
+    bottom: calc(var(--size) * -2);
+
+    width: max-content;
+    font-size: 15px;
+    text-transform: uppercase;
+  }
+}
+
+.loader-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  display: grid;
+  place-items: center;
+  background-color: vars.$white;
+
+  .loader {
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    width: 120px;
+    height: 120px;
+    transform: rotate(0deg);
+    border: 16px solid vars.$white;
+    border-top-color: vars.$secondary-color;
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+  }
+}
+
+.vtoCameraImageContainer {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: auto;
+  height: 100vh;
+  left: 50%;
+  transform: translate(-50%);
+}

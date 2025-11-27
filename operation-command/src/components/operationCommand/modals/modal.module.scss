@@ -1,0 +1,872 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.damageLensModalMainBox {
+  .damageModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+  }
+
+  .damageModalHeader {
+    @include fontFSWH($primary-font, 18px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .damageModalContainer {
+    width: 100%;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .damageContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .textArea {
+      width: 100%;
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      padding: 10px 20px;
+      outline: none;
+    }
+
+    .damageModalTitle {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .damageModalTitleWrapper {
+      width: 25%;
+
+      .damageModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+
+    .damageModalDetailsWrapper {
+      width: 100%;
+
+      .damageModalDetails,
+      .damageModalDetails span {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .textInput {
+        max-width: 300px;
+        width: 100%;
+        margin: auto;
+
+        input {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding-top: 12px;
+          padding-bottom: 12px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 0px 0px 0px;
+  }
+}
+
+.skuModalMainBox {
+  .skuModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .skuModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .skuModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .scannedTxt {
+      @include fontFSWH($primary-font, 11px, 400, 20px);
+      margin-left: 10px;
+    }
+
+    .skuContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .skuModalTitle,
+    .skuModalTitle span {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .skuModalTitleWrapper {
+      width: 25%;
+
+      .skuModalTitle,
+      .skuModalTitle span {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+
+    .skuModalDetailsWrapper {
+      width: 100%;
+
+      .skuModalDetails,
+      .skuModalDetails span {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .textInput {
+        max-width: 300px;
+        width: 100%;
+        margin: auto;
+
+        input {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding-top: 12px;
+          padding-bottom: 12px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        label {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+
+      .skuActionBTN {
+        @include primary_button;
+        margin: 15px 15px 0px 0px;
+      }
+
+      .skuSecondaryActionBTN {
+        @include tertiary_button;
+        margin: 15px 15px 0px 0px;
+      }
+    }
+
+    .modalTableSection {
+      margin-top: 10px;
+      position: relative;
+
+      .excelButtonContainer {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        bottom: 10px;
+        left: 250px;
+
+        @media (max-width: $extra-large) {
+          bottom: 0;
+          left: 180px;
+        }
+      }
+
+      .exportExcelButton {
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+      }
+
+      .textInput {
+        max-width: 300px;
+        width: 100%;
+        margin: auto;
+
+        input {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding-top: 12px;
+          padding-bottom: 12px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        fieldset {
+          border-radius: 10px;
+          height: 40px;
+          margin-top: 3px;
+        }
+      }
+
+      .barcodeScanButton {
+        @include primary_button;
+        margin-left: 20px;
+        margin-top: 3px;
+        justify-content: space-between;
+      }
+    }
+  }
+
+  .transferBtnWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+
+    .transferBtn {
+      @include primary_button;
+      margin: 15px 15px 0px 0px;
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+
+  .resetBtn {
+    @include tertiary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.editMountModalMainBox {
+  .editMountModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .editMountModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .editMountModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .editMountModalWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .editMountModalTitleWrapper {
+      width: 25%;
+
+      .editMountModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+  .cursorNotAllowed {
+    pointer-events: unset;
+    cursor: not-allowed;
+  }
+}
+
+.remarkModalMainBox {
+  .remarkModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .remarkModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .remarkMountModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .remarkMountModalWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .remarkModalTitleWrapper {
+      width: 25%;
+
+      .remarkModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .textArea {
+    width: 100%;
+    border: 1px solid $tertiary-text;
+    border-radius: 10px;
+    padding: 10px 20px;
+    outline: none;
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.adjustMountModalMainBox {
+  .adjustModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 0px;
+
+    .adjustModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .adjustModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .adjustContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+
+      .textArea {
+        width: 100%;
+        border: 1px solid $tertiary-text;
+        border-radius: 10px;
+        padding: 10px 20px;
+        outline: none;
+      }
+    }
+
+    .modalTextFiled {
+      width: 100%;
+      border-radius: 10px !important;
+
+      div {
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13x, 400, 17px);
+        }
+      }
+    }
+
+    .adjustModalTitleWrapper {
+      width: 100%;
+
+      .adjustModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.jobModalMainBox {
+  .jobModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .jobModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .jobModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .jobModalContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+
+      .textArea {
+        width: 100%;
+        border: 1px solid $tertiary-text;
+        border-radius: 10px;
+        padding: 10px 20px;
+        outline: none;
+      }
+    }
+
+    .modalTextFiled {
+      width: 100%;
+      border-radius: 10px !important;
+    }
+
+    .jobModalTitle {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 500, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 17px);
+      }
+    }
+
+    .jobModalTitleWrapper {
+      width: 25%;
+
+      .jobModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.traceModalMainBox {
+  .traceModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .traceModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .traceModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .traceModalContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 8px;
+
+      .textArea {
+        width: 100%;
+        border: 1px solid $tertiary-text;
+        border-radius: 10px;
+        padding: 10px 20px;
+        outline: none;
+      }
+    }
+
+    .modalTextFiled {
+      width: 100%;
+      border-radius: 10px !important;
+    }
+
+    .traceModalTitle {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 16px, 500, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 500, 17px);
+      }
+    }
+
+    .traceModalTitleWrapper {
+      width: 25%;
+
+      .traceModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.statusModalMainBox {
+  .statusModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .statusModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .statusModalWrapper {
+    width: auto;
+    height: 100%;
+
+    .checkboxWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .statusContentWrapper {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+
+      .textArea {
+        width: 100%;
+        border: 1px solid $tertiary-text;
+        border-radius: 10px;
+        padding: 10px 20px;
+        outline: none;
+      }
+    }
+
+    .modalTextFiled {
+      width: 100%;
+      border-radius: 10px !important;
+    }
+
+    .statusModalTitleWrapper {
+      width: 25%;
+
+      .statusModalTitle {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 500, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 500, 17px);
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+
+  .historyBtn {
+    @include tertiary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.imageCaptureMainBox {
+  .imageCaptureHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .imageCaptureModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .imageCaptureModalContentWrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    min-height: 200px;
+    height: 200px;
+    display: flex;
+    .webCamPictureContainer {
+      width: 50%;
+      .canvasElement {
+        object-fit: contain !important;
+      }
+    }
+    .webCamContainer {
+      width: 50%;
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+
+  .historyBtn {
+    @include tertiary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}
+
+.changeShippingModalMainBox {
+  .changeShippingModalHeaderWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $tertiary-text;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    .changeShippingModalHeader {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .changeShippingModalContainer {
+    .formRadioTabContainer {
+      padding: 5px;
+    }
+
+    .shippingFormContainer {
+      .formTitle {
+        padding: 5px;
+        @include fontFSWH($primary-font, 15px, 500, 20px);
+      }
+      .shippingForm {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 20px;
+        .formGroup {
+          padding: 10px;
+          max-height: 80vh;
+          overflow: auto;
+          .inputLabel {
+            @include fontFSWH($primary-font, 15px, 400, 20px);
+            color: $black;
+            margin-top: 10px;
+            margin-bottom: 5px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+          }
+
+          .textInput {
+            margin-top: 5px;
+
+            input,
+            textarea {
+              border-radius: 50px;
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 16px);
+              }
+            }
+            p {
+              margin: 5px 0 0 0px;
+            }
+          }
+
+          .selectInput {
+            border: 1px solid $grey;
+            border-radius: 10px;
+            box-sizing: border-box;
+            height: 45px;
+            @media (max-width: $extra-large) {
+              height: 36px;
+              font-size: 12px;
+            }
+          }
+
+          .disabled {
+            background-color: $primary-border;
+          }
+          .error {
+            @include fontFSWH($primary-font, 14px, 400, 16px);
+            color: $red;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 11px, 400, 13px);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .occActionBtn {
+    @include primary_button;
+    margin: 15px 15px 0px 0px;
+  }
+}

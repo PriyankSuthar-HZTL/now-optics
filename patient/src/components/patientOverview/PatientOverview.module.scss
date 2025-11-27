@@ -1,0 +1,25 @@
+@import "../../../../assets/styles/variables";
+
+.patientOverviewContainer {
+  display: flex;
+  @media (max-width: $extra-large) {
+    max-width: 1340px;
+    width: 100%;
+    margin: 0px auto;
+    padding: 0px 20px;
+  }
+  .sectionWrapper {
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 400px);
+    @media (max-width: $extra-large) {
+      width: calc(100% - 350px);
+    }
+    @media (max-width: $large) {
+      width: calc(100% - 300px);
+    }
+    .cardsSection {
+      display: flex;
+    }
+  }
+}

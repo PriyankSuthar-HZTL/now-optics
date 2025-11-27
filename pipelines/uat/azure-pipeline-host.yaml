@@ -1,0 +1,54 @@
+name: Iris-UI-Host-$(Date:yyyyMMdd)$(Rev:.r)
+trigger: none
+# YAML file in the release branch
+schedules:
+- cron: "0 * * * *"
+  displayName: Daily build at midnight (Monday-Friday)
+  branches:
+    include:
+    - main
+  always: true
+
+pr: none
+
+stages:
+- stage: BuildStageUATHost
+  displayName: Build Stage UAT Host
+  variables:
+   - group: 'iris-ui-uat-common-vg'
+  pool:
+   name: '$(agent_pool_name)'
+  
+  jobs: 
+    - template: ../shared/build.yml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'host'
+        stage: uat
+        dependentProjects:
+          - host
+          - patient
+          - home
+          - intake
+          - appointments
+
+    
+- stage: DeployStageUATHost
+  displayName: Deploy Stage UAT Host
+  dependsOn: BuildStageUATHost
+  variables:
+   - group: 'iris-ui-uat-common-vg'
+
+  pool:
+   name: '$(agent_pool_name)'
+  condition: succeeded()
+  jobs:
+   - template: ../shared/release.yml
+     parameters:
+        stage: uat
+        azureSubscription: 'no-iris-uat-sc'
+        frontend_environment_name: 'no-iris-uat-sc-host-01'
+        frontend_moduleName: 'host'
+        resource_group_name: '$(resource_group_name)'
+

@@ -1,0 +1,22 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.emptyScreenWrapper {
+  .message {
+    margin: 10px 0px;
+    @include fontFSWH($primary-font, 16px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+
+  .actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 16px;
+    .actionBtn {
+      @include primary_button;
+    }
+  }
+}

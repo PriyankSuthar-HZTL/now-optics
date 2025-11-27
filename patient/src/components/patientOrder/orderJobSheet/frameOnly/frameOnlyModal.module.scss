@@ -1,0 +1,230 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.rootContainer {
+  overflow-y: auto;
+  padding: 10px;
+  min-height: 82vh;
+  position: relative;
+  @media print {
+    overflow-y: visible;
+    width: 11in;
+    height: 8.4in;
+  }
+}
+
+.headingOne {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 28px, 500, normal);
+}
+
+.headingTwo {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 20px, 400, normal);
+}
+
+.mr20 {
+  margin-right: 20px;
+}
+
+.mt20 {
+  margin-top: 20px;
+}
+
+.orderNumberBarcodeContainer {
+  display: inline-flex;
+  align-items: center;
+  svg {
+    height: 50px;
+  }
+}
+
+.listLabel {
+  color: $black;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+}
+
+.listLabelValue {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+  padding-left: 10px;
+}
+
+.listlabelContainer {
+  margin-top: 15px;
+}
+
+.listLabelRow {
+  margin: 8px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modalHeader {
+  .closeIcon {
+    padding: 10px;
+    cursor: pointer;
+  }
+}
+.btnWrapper {
+  .printButton {
+    @include primary_button;
+    max-width: fit-content;
+    width: fit-content;
+  }
+}
+
+.commonTable {
+  border-collapse: collapse;
+  td {
+    border: 1px solid $black;
+    text-align: center;
+    @include fontFSWH($primary-font, 14px, 400, normal);
+    padding: 10px;
+  }
+  th {
+    border: 1px solid $black;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, normal);
+    padding: 10px;
+  }
+  .noBorder {
+    border: none;
+  }
+}
+
+.barcodeInTable {
+  width: 140px;
+  svg {
+    width: 100%;
+    height: 80px;
+  }
+}
+
+.barcodeContainer {
+  display: flex;
+  flex-direction: column;
+  .alignEnd {
+    align-self: flex-end;
+    transform: scale(0.65);
+    width: 240px;
+  }
+
+  .barcodeText {
+    @include fontFSWH($primary-font, 14px, 400, normal);
+    color: $secondary-text;
+    text-align: center;
+  }
+
+  .centerGrid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.balanceDueContainer {
+  .textStyle {
+    padding: 10px;
+    margin-top: 20px;
+    border: 3px solid $secondary-text;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+
+.noteContainer {
+  .textStyle {
+    padding: 10px;
+    margin-top: 20px;
+    border: 3px solid $secondary-text;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+
+.storeCodeStyle {
+  transform: rotate(270deg);
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+
+.placeStyle {
+  transform: rotate(270deg);
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, normal);
+  }
+}
+
+.patientNameContainer {
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, normal);
+  }
+}
+
+.shipToPatientContainer {
+  margin-top: 20px;
+  .textStyle {
+    border: 3px solid $secondary-text;
+    text-align: center;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+    padding: 10px;
+  }
+}
+
+.rightGrid {
+  height: 100%;
+}
+
+@media print {
+  .btnWrapper {
+    display: none;
+  }
+  .closeIcon {
+    display: none;
+  }
+  .storeCodeStyle {
+    transform: rotate(270deg);
+    span {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 28px, 500, normal);
+    }
+  }
+
+  .placeStyle {
+    transform: rotate(270deg);
+    span {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 14px, 500, normal);
+    }
+  }
+  .barcodeContainer {
+    height: 380px;
+    .alignEnd {
+      align-self: flex-end;
+      transform: scale(0.65);
+      &:nth-child(1) {
+        transform: scale(0.6);
+      }
+      &:nth-child(2) {
+        transform: scale(0.6);
+      }
+      &:nth-child(3) {
+        transform: scale(0.6);
+      }
+      &:nth-child(4) {
+        transform: scale(0.6);
+      }
+    }
+  }
+}

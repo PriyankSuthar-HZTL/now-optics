@@ -1,0 +1,283 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.userCardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  width: 400px;
+  @media (max-width: $extra-large) {
+    width: 350px;
+  }
+  @media (max-width: $large) {
+    width: 300px;
+  }
+
+  .alertWrappper {
+    position: absolute;
+    z-index: 100;
+    .circleWrapper {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #d43e0e;
+      position: relative;
+      top: 120px;
+      left: 85px;
+      cursor: pointer;
+      .flagWrapper {
+        position: relative;
+        top: 5px;
+        left: 9px;
+      }
+    }
+  }
+  .circle {
+    border-radius: 50%;
+    text-align: center;
+    @include fontFSWH($secondary-font, 84px, 400, 114px);
+    font-style: normal;
+    color: $black;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: $primary-bg;
+    height: 180px;
+    width: 180px;
+    outline: 1px solid #acabab;
+    outline-offset: 8px;
+    z-index: 99;
+    .avatarDiv {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .cardContent {
+    box-sizing: border-box;
+    padding: 16px;
+    background: $white;
+    border: 1px solid $primary-border;
+    border-radius: 10px;
+    height: fit-content;
+    width: 100%;
+    margin-top: -80px;
+    @media (max-width: $large) {
+      padding: 0px;
+    }
+
+    .nameWrapper {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top: 85px;
+
+      .nameHeading {
+        @include fontFSWH($secondary-font, 24px, 400, 33px);
+        font-style: normal;
+        text-align: center;
+        color: $black;
+        text-transform: capitalize;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 20px, 400, 24px);
+        }
+      }
+
+      .dateHeading {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        font-style: normal;
+        text-align: center;
+        color: $secondary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .boxWrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 8px;
+
+      .primaryAccountBox {
+        background: $white;
+        border: 1px solid $primary-border;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 32px;
+        width: 145px;
+      }
+
+      .patientTypeBox {
+        width: 180px;
+        background: $white;
+        border: 1px solid $primary-border;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 10px;
+        height: 32px;
+
+        .eyeGlassImage {
+          margin: 2px 0px 0px 9px;
+        }
+      }
+
+      .primaryAccountContent {
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+        font-style: normal;
+        text-align: center;
+        color: $secondary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 11px, 400, 13px);
+        }
+      }
+    }
+
+    .contentWrapper {
+      display: flex;
+      flex-direction: column;
+
+      .imageWrapper {
+        flex: 1 1 10%;
+      }
+
+      .labelWrapper {
+        flex: 1 1 30%;
+        margin-left: 10px;
+      }
+
+      .textWrapper {
+        flex: 1 1 50%;
+        margin-left: 10px;
+      }
+
+      .addressWrapper {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .firstNameWrapper {
+        display: flex;
+        margin-top: 30px;
+
+        .firstNameLabel {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          font-style: normal;
+          color: $secondary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .firstNameText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          font-style: normal;
+          color: $secondary-text;
+          text-transform: capitalize;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .emailText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          font-style: normal;
+          color: $secondary-text;
+          word-break: break-all;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+  }
+
+  .myAccountContentContainer {
+    box-sizing: border-box;
+    padding: 30px;
+    width: 100%;
+    height: fit-content;
+    margin-top: 20px;
+    @media (max-width: $large) {
+      padding: 16px;
+    }
+
+    .createdContainer {
+      display: flex;
+      justify-content: space-between;
+      margin: 15px 0px;
+    }
+    .activateLinkStyle {
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+
+      .activateLinkTextStyle {
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+        font-style: normal;
+        text-decoration-line: underline;
+        color: $secondary-text;
+        cursor: pointer;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+  }
+
+  .relationshipContent {
+    box-sizing: border-box;
+    padding: 16px;
+    background: $white;
+    border: 1px solid $primary-border;
+    border-radius: 10px;
+    width: 100%;
+    height: 150px;
+    margin-top: 20px;
+  }
+
+  .headingContent {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    font-style: normal;
+    color: $black;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .textStyle {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    font-style: normal;
+    color: $secondary-text;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .lockIconImage {
+    cursor: pointer;
+  }
+  .stantonAccessContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: -10px;
+    .stantonAccessText {
+      @include fontFSWH($primary-font, 16px, 400, 30px);
+      font-style: normal;
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 30px);
+      }
+    }
+    .stantonAccessImage {
+      margin: 0 10px;
+    }
+  }
+}

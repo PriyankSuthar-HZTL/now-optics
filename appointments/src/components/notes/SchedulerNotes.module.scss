@@ -1,0 +1,51 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.schedulerNotesWrapper {
+  padding: 20px;
+  background: $white;
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+
+  @media (max-width: $extra-large) {
+    padding: 15px;
+  }
+
+  .notesDivider {
+    @include marginTBLR(10px, 14px, 0px, 0px);
+    opacity: 0.5;
+    border: 1px solid $primary-border;
+  }
+
+  .schedluerNotesHeading {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .schedulerLargeNotes {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @include marginTBLR(0px, 15px, 0px, 0px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      margin-bottom: 10px;
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .schedulerSmallNotes {
+    white-space: pre-wrap;
+    @include fontFSWH($primary-font, 15px, 400, 19px);
+    color: $secondary-text;
+    @include marginTBLR(0px, 15px, 0px, 0px);
+
+    @media (max-width: $extra-large) {
+      margin-bottom: 10px;
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+  }
+}

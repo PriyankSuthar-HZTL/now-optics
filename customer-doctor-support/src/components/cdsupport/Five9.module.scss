@@ -1,0 +1,232 @@
+@import "../../../.././assets/styles/_variables.scss";
+@import "../../../.././assets/styles/_mixin.scss";
+
+.mainBox {
+
+    // Todo: need to hide only for five9 page
+    // padding: 35px 0;
+    // background-repeat: no-repeat;
+    // background-position: center;
+    // background-size: cover;
+    .btnCopy {
+        @include primary_button;
+
+        @media (max-width: $medium) {
+            display: none !important;
+        }
+    }
+
+    .bookAppointment {
+        @include primary_button;
+
+        @media (max-width: $medium) {
+            display: none !important;
+        }
+
+        line-height: 22px !important;
+        background-color: $secondary-color !important;
+        margin-left: 4px;
+    }
+
+    .btnText {
+        color: $white !important;
+    }
+
+    .extraMargin {
+        margin: 0;
+    }
+
+    @media (max-width: $medium) {
+        .extraMargin {
+            margin-left: 20%;
+            margin-right: 5%;
+        }
+    }
+
+    // Todo: need to hide only for five9 page
+    // @media (max-width: $medium) {
+    //     padding-bottom: calc(460 / 767 * 100% - (1px + 5%));
+    //     padding-top: 5%;
+    //     background-position: 100% 0;
+    // }
+    // & .mainContainer {
+    //     @include iris_container;
+    //     @include displayFlex;
+    //     @include flexWrap;
+
+    //     @media (max-width: $medium) {
+    //         justify-content: center;
+    //         margin: 0;
+    //     }
+    // }
+}
+
+.menu {
+    padding: 0 15px;
+    margin-right: 24px;
+    margin-left: 10px;
+
+}
+
+.scriptContainer {
+    margin-right: 24px;
+}
+
+.main {
+    height: 100vh;
+    overflow: auto;
+}
+
+
+
+
+
+.contentCopy {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.contentForm {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    .errorHelperText {
+        color: $red;
+        width: 125px;
+    }
+
+}
+
+.menuContainer {
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.menuItem {
+    margin: 0.5rem 0;
+    color: $white;
+    text-align: center;
+    @include fontFSWH($primary-font, 1rem, 400, 19px);
+
+    @media (max-width: $medium) {
+        margin: 0;
+        @include fontFSWH($primary-font, 0.7rem, 400, 19px);
+        letter-spacing: 0px;
+    }
+}
+
+.time {
+    margin: 0.5rem 0;
+    color: $white;
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 600, 19px);
+}
+
+.menutab {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    text-align: center;
+
+    &:hover {
+        cursor: pointer;
+        background-color: $primary-color;
+        width: 100%;
+    }
+}
+
+.active {
+    border-bottom: 4px solid $white;
+    width: 100%;
+}
+
+.boxContainer {
+    box-shadow: 0px 3px 3px -2px rgba(0, 0, 0, 0.2), 0px 3px 4px 0px rgba(0, 0, 0, 0.14), 0px 1px 8px 0px rgba(0, 0, 0, 0.12);
+}
+
+
+
+
+.logoImg {
+    display: flex;
+    justify-content: flex-end;
+
+    @media (max-width: $medium) {
+
+        display: none;
+
+    }
+}
+
+
+.icon48 {
+    color: $white;
+    font-size: 48px !important;
+}
+
+.autoComp {
+    width: 325px;
+    margin-right: 4px !important;
+    background: $white;
+}
+
+.autoCompText {
+    div {
+        input {
+            font-size: 13px;
+            padding-top: 6px !important;
+            padding-bottom: 6px !important;
+        }
+    }
+}
+
+.multiselectListItem {
+    font-size: 13px !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+}
+
+.autoCompZip {
+    width: 120px;
+    margin-right: 4px !important;
+    background: $white;
+
+    div {
+        input {
+            font-size: 13px;
+            padding: 12px;
+        }
+    }
+}
+
+
+
+
+.copyURL {
+    color: $white;
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.copiedIcon {
+    color: $green;
+    font-size: 20px;
+    margin-left: 0.5em;
+}
+
+
+
+
+
+.containerPadding {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+}
+
+.paddingTop3 {
+    padding-top: 3px;
+}

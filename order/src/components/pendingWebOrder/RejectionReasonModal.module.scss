@@ -1,0 +1,95 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.rejectionReasonModalWrapper {
+  .crossIcon {
+    display: flex;
+    justify-content: flex-end;
+    cursor: pointer;
+  }
+  .rejectionReasonBody {
+    border: 1px solid $primary-border;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 10px 0px;
+    .selectArea {
+      margin: 10px 0px;
+      display: flex;
+      span {
+        width: 50%;
+      }
+      .selectStyle {
+        border-radius: 10px;
+        border: 1px solid $tertiary-text;
+        background-color: $white;
+        height: 45px;
+        font-family: $primary-font;
+        font-size: 13px;
+
+        @media (max-width: $extra-large) {
+          height: 36px;
+        }
+
+        & > input::placeholder {
+          color: $primary-text;
+        }
+
+        color: $primary-text;
+
+        & > fieldset {
+          border-color: transparent !important;
+        }
+      }
+      .error {
+        border: 1px solid $red;
+      }
+    }
+    .textAreaDiv {
+      margin: 10px 0px;
+      display: flex;
+      span {
+        width: 50%;
+      }
+      .textAreaStyle {
+        margin: auto;
+        @include iris_input_style;
+        input {
+          border-radius: 10px;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding: 15px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+            padding: 10px 15px;
+          }
+        }
+        div {
+          border-radius: 10px !important;
+
+          textarea {
+            border-radius: 10px !important;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            padding: 2px 15px 15px 15px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+              padding: 13px 2px;
+            }
+          }
+        }
+        p {
+          margin: 5px 0 0 0px;
+        }
+      }
+    }
+
+    .buttonWrapper {
+      display: flex;
+      justify-content: flex-end;
+      margin: 10px 0px;
+      .button {
+        @include primary_button;
+      }
+    }
+  }
+}

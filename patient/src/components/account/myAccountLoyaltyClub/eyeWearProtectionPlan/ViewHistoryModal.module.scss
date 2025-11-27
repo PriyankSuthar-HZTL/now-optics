@@ -1,0 +1,82 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+.modalContainer {
+  @include iris_modal_container;
+  max-width: 1200px;
+  width: 95%;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+
+  @media (max-width: $small) {
+    max-width: 95%;
+  }
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      font-style: normal;
+      color: $black;
+      margin: 0px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+      }
+    }
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        width: 12px;
+        height: 12px;
+      }
+    }
+  }
+
+  .lineStyle {
+    border: 1px solid $tertiary-text;
+  }
+
+  .tablewrapper {
+    .tableRow {
+      .tableHeadContent {
+        padding: 18px 25px 7px 0px;
+      }
+
+      .tableRowContent {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+        font-style: normal;
+        color: $tertiary-text;
+        border-bottom: none;
+        padding: 15px 25px 16px 0px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .tableHeadText {
+        @include fontFSWH($primary-font, 16px, 400, 17px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+    .contactsClubTable {
+      max-height: 60vh;
+      @media (max-width: $large) {
+        max-height: 40vh;
+      }
+    }
+  }
+
+  .button {
+    @include primary_button;
+    margin-top: 10px;
+  }
+}

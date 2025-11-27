@@ -1,0 +1,81 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/mixin.scss";
+
+.storeContainer {
+  .storeHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 13px;
+    align-items: center;
+
+    .headerLeft {
+      display: flex;
+      align-items: center;
+      .roleFilter {
+        width: 350px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        .searchBtnContainer {
+          padding: 5px;
+          .searchButton {
+            @include tertiary_button;
+          }
+        }
+      }
+    }
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+
+      .viewDeactivatedStoreCheckBoxLabel {
+        .viewDeactivatedStoreCheckBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+
+      .viewDeactivatedStoreCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  .statusText {
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+
+  th {
+    &:last-child {
+      border-right: none;
+    }
+
+    @include fontFSWH($primary-font, 14px, 400, 16.81px);
+    @include paddingTBLR(16px, 16px, 10px, 5px);
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+    margin-right: 5px;
+  }
+}

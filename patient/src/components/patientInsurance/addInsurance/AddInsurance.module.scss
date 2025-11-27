@@ -1,0 +1,36 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.addInsuranceContainer {
+  .headingWrapper {
+    display: flex;
+    align-items: center;
+    .headingText {
+      color: $primary-text;
+      margin-left: 20px;
+    }
+  }
+  .contentWrapper {
+    margin: 0px;
+    .itemContent {
+      padding: 0px;
+      padding-right: 20px;
+      .itemSectionStyle {
+        padding: 24px;
+        margin-bottom: 20px;
+        .formHeading {
+          @include fontFSWH($secondary-font, 20px, 400, normal);
+          color: $primary-text;
+          margin-bottom: 10px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 16px, 400, 20px);
+          }
+        }
+      }
+    }
+  }
+  .backIconStyle {
+    cursor: pointer;
+  }
+}

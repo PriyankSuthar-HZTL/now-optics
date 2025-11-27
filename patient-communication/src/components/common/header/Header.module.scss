@@ -1,0 +1,18 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.root {
+  padding-bottom: 10px;
+
+  span {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+}
+
+.border {
+  border-bottom: 1px solid $secondary-text;
+}

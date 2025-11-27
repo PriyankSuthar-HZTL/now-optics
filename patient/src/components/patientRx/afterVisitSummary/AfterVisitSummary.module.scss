@@ -1,0 +1,24 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.afterVisitRxWrapper {
+  .pageHeadingSection {
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 32px);
+      font-style: normal;
+      color: $black;
+      margin-right: 20px;
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+  }
+  .delImageStyle {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+  .actionWrapper {
+    display: flex;
+    gap: 10px;
+  }
+}

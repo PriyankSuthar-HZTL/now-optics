@@ -1,0 +1,28 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles//mixin";
+
+.myAccountWrapper {
+  padding-bottom: 50px;
+
+  .myAccountInnerWrapper {
+    @include iris_container;
+    display: flex;
+    gap: 30px;
+    @media (max-width: $medium) {
+      flex-direction: column;
+    }
+  }
+
+  .mappedMenuComponent {
+    max-width: calc(1640px - 330px);
+    width: 100%;
+    margin-top: 125px;
+
+    @media (max-width: $extra-large) {
+      margin-top: 110px;
+    }
+    @media (max-width: $medium) {
+      margin-top: 0px;
+    }
+  }
+}

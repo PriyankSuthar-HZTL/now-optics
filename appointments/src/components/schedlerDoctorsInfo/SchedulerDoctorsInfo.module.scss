@@ -1,0 +1,48 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.schedulerDoctorsInfoWrapper {
+  padding: 20px;
+  background: $white;
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+
+  @media (max-width: $extra-large) {
+    padding: 15px;
+  }
+
+  .heading {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .doctorInfoContainer {
+    @include marginTBLR(20px, auto, auto, auto);
+
+    .doctorInfo {
+      @include displayFlex;
+      flex-flow: row;
+      align-items: center;
+
+      .label {
+        @include marginTBLR(auto, auto, 12px, 12px);
+      }
+    }
+
+    p {
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .doctorsInfoDevider {
+    @include marginTBLR(11.5px, 12.5px, 0px, 0px);
+    opacity: 0.5;
+    border: 1px solid $primary-border;
+  }
+}

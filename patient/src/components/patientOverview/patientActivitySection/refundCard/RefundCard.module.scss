@@ -1,0 +1,60 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.refundCardContainer {
+  padding: 25px;
+  margin-top: 15px;
+  box-sizing: border-box;
+
+  .headingSection {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 33px);
+      font-style: normal;
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+      }
+    }
+
+    .viewOrdersText {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      font-style: normal;
+      text-decoration-line: underline;
+      color: $secondary-text;
+      cursor: pointer;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .refundSection {
+    margin: 24px 0 18px 0;
+  }
+
+  .refundText {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    font-style: normal;
+    color: $black;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  .refundContent {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    font-style: normal;
+    color: $secondary-text;
+    margin-right: 20px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .contentWrapper {
+    margin-top: 5px;
+  }
+}

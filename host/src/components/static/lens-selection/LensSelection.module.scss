@@ -1,0 +1,79 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.melLensSelectionContainer {
+  .banner-title {
+    text-transform: uppercase;
+  }
+}
+
+.lensSelectionContainer {
+  .banner-title {
+    width: clamp(6ch, 40vw, 30ch);
+  }
+
+  .gridContainer {
+    @include iris_container;
+
+    p {
+      margin: 2.5rem 0;
+    }
+
+    .contentContainer {
+      padding: 3rem 0;
+
+      .content {
+        max-width: 1032px;
+        margin: auto;
+
+        h2 {
+          @include fontFSWH($secondary-font, 1.6rem, 600, 1.3);
+          margin-top: 1.5rem;
+        }
+
+        h3 {
+          @include fontFSWH($secondary-font, 1.25rem, 600, 1.3);
+          margin-top: 1.5rem;
+        }
+
+        h4 {
+          @include fontFSWH($secondary-font, 1rem, 600, 1.3);
+          margin-top: 1.5rem;
+        }
+
+        p {
+          margin: 1.5rem 0;
+        }
+
+        ul {
+          margin-left: 1.5rem;
+        }
+      }
+    }
+  }
+
+  .step4 {
+    margin-bottom: 1.5rem;
+  }
+
+  .mt0 {
+    margin-top: 0 !important;
+  }
+
+  .linkText {
+    color: var(--tertiary-color);
+  }
+
+  .step3 {
+    margin-bottom: 0 !important;
+  }
+
+  .appointmentBtn {
+    @include primary_button;
+  }
+
+  .buttonContainer {
+    margin: 2rem 0;
+    text-align: center;
+  }
+}

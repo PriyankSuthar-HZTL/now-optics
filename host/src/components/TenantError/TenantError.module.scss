@@ -1,0 +1,30 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.errorContainer {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+
+  .errorText {
+    color: rgba($black, 0.2);
+    width: 60%;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 400;
+    font-family: $primary-font;
+    line-height: 100%;
+
+    @media screen and (max-width: $medium) {
+      font-size: 32px;
+    }
+
+    @media screen and (max-width: $small) {
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+}

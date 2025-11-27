@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="31" failures="0" errors="0" time="3.809">
+  <testsuite name="inventory Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.662" tests="1">
+    <testcase classname="inventory Service should make a GET request to the product type dropdown endpoint" name="inventory Service should make a GET request to the product type dropdown endpoint" time="0.028">
+    </testcase>
+  </testsuite>
+  <testsuite name="Rule Type Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.667" tests="3">
+    <testcase classname="Rule Type Service should make a GET request to the rule Type grid endpoint" name="Rule Type Service should make a GET request to the rule Type grid endpoint" time="0.023">
+    </testcase>
+    <testcase classname="Rule Type Service should make a GET request to the rule type dropdown endpoint" name="Rule Type Service should make a GET request to the rule type dropdown endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Rule Type Service should make a delete request" name="Rule Type Service should make a delete request" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Store setup Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.701" tests="1">
+    <testcase classname="Store setup Service should make a GET request to the tax entity dropdown endpoint" name="Store setup Service should make a GET request to the tax entity dropdown endpoint" time="0.021">
+    </testcase>
+  </testsuite>
+  <testsuite name="Cpt code Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.715" tests="6">
+    <testcase classname="Cpt code Service should make a GET request to the cpt code grid endpoint" name="Cpt code Service should make a GET request to the cpt code grid endpoint" time="0.022">
+    </testcase>
+    <testcase classname="Cpt code Service should make a get request to the cpt code by id endpoint" name="Cpt code Service should make a get request to the cpt code by id endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Cpt code Service should make a GET request to the cpt code dropdown endpoint" name="Cpt code Service should make a GET request to the cpt code dropdown endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Cpt code Service should make a post request to the cpt code save" name="Cpt code Service should make a post request to the cpt code save" time="0.001">
+    </testcase>
+    <testcase classname="Cpt code Service should make a put request to the cpt code update" name="Cpt code Service should make a put request to the cpt code update" time="0.001">
+    </testcase>
+    <testcase classname="Cpt code Service should make a delete request" name="Cpt code Service should make a delete request" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Rule Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.73" tests="5">
+    <testcase classname="Rule Service should make a GET request to the rule grid endpoint" name="Rule Service should make a GET request to the rule grid endpoint" time="0.025">
+    </testcase>
+    <testcase classname="Rule Service should make a post request to the rule add" name="Rule Service should make a post request to the rule add" time="0.001">
+    </testcase>
+    <testcase classname="Rule Service should make a get request to the rule by id endpoint" name="Rule Service should make a get request to the rule by id endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Rule Service should make a put request to the rule add" name="Rule Service should make a put request to the rule add" time="0.001">
+    </testcase>
+    <testcase classname="Rule Service should make a delete request" name="Rule Service should make a delete request" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Master setup Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.718" tests="2">
+    <testcase classname="Master setup Service should make a GET request to the master look up endpoint" name="Master setup Service should make a GET request to the master look up endpoint" time="0.027">
+    </testcase>
+    <testcase classname="Master setup Service should make a GET request to the country code endpoint" name="Master setup Service should make a GET request to the country code endpoint" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Insurance Carrier Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:56" time="1.799" tests="6">
+    <testcase classname="Insurance Carrier Service should make a GET request to the insurance carrier grid endpoint" name="Insurance Carrier Service should make a GET request to the insurance carrier grid endpoint" time="0.022">
+    </testcase>
+    <testcase classname="Insurance Carrier Service should make a GET request to the insurance carrier dropdown endpoint" name="Insurance Carrier Service should make a GET request to the insurance carrier dropdown endpoint" time="0.002">
+    </testcase>
+    <testcase classname="Insurance Carrier Service should make a get request to the insurance carrier by id endpoint" name="Insurance Carrier Service should make a get request to the insurance carrier by id endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Insurance Carrier Service should make a post request to the insurance carrier save" name="Insurance Carrier Service should make a post request to the insurance carrier save" time="0.002">
+    </testcase>
+    <testcase classname="Insurance Carrier Service should make a put request to the insurance carrier update" name="Insurance Carrier Service should make a put request to the insurance carrier update" time="0.001">
+    </testcase>
+    <testcase classname="Insurance Carrier Service should make a delete request" name="Insurance Carrier Service should make a delete request" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="Benefit sheet  Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:57" time="0.428" tests="2">
+    <testcase classname="Benefit sheet  Service should make a GET request to the benefit sheet grid endpoint" name="Benefit sheet  Service should make a GET request to the benefit sheet grid endpoint" time="0.005">
+    </testcase>
+    <testcase classname="Benefit sheet  Service should make a get request to the benefit sheet by id endpoint" name="Benefit sheet  Service should make a get request to the benefit sheet by id endpoint" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="Insurance Plans Service" errors="0" failures="0" skipped="0" timestamp="2023-08-22T18:30:57" time="0.484" tests="5">
+    <testcase classname="Insurance Plans Service should make a GET request to the insurance plan grid endpoint" name="Insurance Plans Service should make a GET request to the insurance plan grid endpoint" time="0.006">
+    </testcase>
+    <testcase classname="Insurance Plans Service should make a get request to the insurance plan by id endpoint" name="Insurance Plans Service should make a get request to the insurance plan by id endpoint" time="0.001">
+    </testcase>
+    <testcase classname="Insurance Plans Service should make a post request to the insurance plan save" name="Insurance Plans Service should make a post request to the insurance plan save" time="0.001">
+    </testcase>
+    <testcase classname="Insurance Plans Service should make a put request to the insurance plan update" name="Insurance Plans Service should make a put request to the insurance plan update" time="0.001">
+    </testcase>
+    <testcase classname="Insurance Plans Service should make a delete request" name="Insurance Plans Service should make a delete request" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>

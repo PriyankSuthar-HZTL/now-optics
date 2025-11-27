@@ -1,0 +1,228 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.packingSlipDetailContainer {
+  padding: 20px;
+  @include iris_modal_container;
+  background-color: $white;
+  border-radius: 10px;
+
+  @media print {
+    overflow-y: visible;
+  }
+}
+
+.modalContent {
+  width: 100%;
+  max-height: 75vh;
+  overflow: auto;
+}
+
+.modalHeader {
+  width: 100%;
+  @include flex(center, space-between, row);
+  margin-bottom: 10px;
+
+  & > h4 {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+}
+
+.scanContainer {
+  @include flex(stretch, flex-start, column);
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.scanTop {
+  @include flex(center, space-between, row);
+  margin-bottom: 10px;
+
+  & > button {
+    @include primary_button;
+    cursor: pointer;
+  }
+
+  & > div {
+    @include flex(center, center, row);
+
+    & > div {
+      @include flex(flex-start, flex-start, column);
+
+      & label {
+        margin-bottom: 5px;
+      }
+    }
+
+    & button {
+      @include primary_button;
+      cursor: pointer;
+      margin-left: 15px;
+    }
+  }
+}
+
+.scanBottom {
+  @include flex(center, flex-start, row);
+
+  & > div {
+    @include flex(center, center, row);
+    margin-right: 20px;
+
+    & span:first-child {
+      color: $black;
+      font-weight: 500;
+    }
+
+    & span:last-child {
+      margin-left: 10px;
+      color: $tertiary-text;
+    }
+  }
+}
+
+.shippingContainer {
+  padding: 20px;
+  margin-bottom: 20px;
+
+  & > h4 {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    margin-bottom: 10px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+
+  & > div {
+    margin-bottom: 20px;
+
+    @include flex(flex-start, flex-start, row);
+
+    & > * {
+      margin-right: 15px;
+    }
+
+    & > button {
+      @include primary_button;
+      cursor: pointer;
+      align-self: center;
+    }
+
+    & > div {
+      @include flex(flex-start, flex-start, column);
+
+      & label {
+        margin-bottom: 5px;
+      }
+    }
+  }
+
+  & > p {
+    margin-top: 15px;
+    @include fontFSWH($secondary-font, 14px, 400, 18px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+  }
+}
+
+.saveAllButtonContainer {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 16px;
+  margin-top: 16px;
+}
+
+.saveAllButton {
+  @include primary_button;
+  cursor: pointer;
+}
+
+.receiveContainer {
+  padding: 20px;
+  margin-bottom: 20px;
+
+  & > h4 {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    margin-bottom: 10px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+
+  border: 1px solid $primary-border;
+  border-radius: 10px;
+}
+
+.receiveContent {
+  @include flex(flex-start, flex-start, row);
+
+  & > div:first-child {
+    margin-right: 15px;
+    @include flex(center, flex-start, row);
+
+    & > p {
+      margin-right: 10px;
+    }
+  }
+
+  button {
+    @include primary_button;
+    cursor: pointer;
+    align-self: center !important;
+  }
+
+  .addRemarkBtn {
+    margin-right: 15px;
+  }
+
+  .receiveBtn {
+    @include tertiary_button;
+  }
+}
+
+.scanIcon {
+  margin-right: 5px;
+}
+
+.saveButton {
+  @include primary_button;
+  cursor: pointer;
+  padding: 10px 22px !important;
+}
+
+.disabledBtn {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+}
+
+.remarkInput {
+  & > div {
+    @include flex(flex-start, flex-start, column);
+  }
+}
+
+.shipButton,
+.scanButton {
+  margin-top: 16px;
+}
+
+.remark {
+  border: 0.5px solid $black;
+}
+
+@media print {
+  @page {
+    size: landscape;
+  }
+}

@@ -1,0 +1,62 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.storeDistrictContainer {
+  .storeDistrictHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+
+      .viewDeactivatedRecordsCheckBoxLabel {
+        .viewDeactivatedRecordsCheckBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 19px);
+          }
+        }
+
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+
+      .viewDeactivatedRecordsCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  th {
+    &:last-child {
+      border-right: none;
+    }
+
+    @include fontFSWH($primary-font, 14px, 400, 16.81px);
+    @include paddingTBLR(16px, 16px, 10px, 5px);
+  }
+
+  .actionCell {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+  }
+}

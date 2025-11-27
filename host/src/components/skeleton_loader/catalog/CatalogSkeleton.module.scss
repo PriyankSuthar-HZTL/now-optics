@@ -1,0 +1,76 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.catalogSkeleton {
+  padding-bottom: 50px;
+
+  .container {
+    @include iris_container;
+    margin: 0 auto;
+
+    .Breadcrumb {
+      padding-top: 20px;
+    }
+
+    .snackbar_filter {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .title {
+      margin-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      @media screen and (max-width: 900px) {
+        gap: 24px;
+        flex-direction: column;
+      }
+    }
+
+    .itemCount {
+      margin: 10px 0px 20px 0px;
+    }
+  }
+
+  .loadMore {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.list {
+  width: 100%;
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 32px;
+  row-gap: 51px;
+
+  @media screen and (max-width: 1400px) {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  }
+}
+
+.sg {
+  height: 330px;
+
+  @media screen and (max-width: $extra-large) {
+    height: 290px;
+  }
+}
+.variant {
+  aspect-ratio: 503 / 345;
+  height: auto !important;
+}
+
+.cl {
+  height: 150px;
+
+  @media screen and (max-width: $small) {
+    height: 120px;
+  }
+}

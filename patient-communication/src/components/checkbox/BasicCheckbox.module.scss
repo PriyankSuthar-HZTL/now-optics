@@ -1,0 +1,17 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.checkboxContainer {
+  span {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $primary-font;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .checkboxStyle {
+    color: $tertiary-text;
+  }
+}

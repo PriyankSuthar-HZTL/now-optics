@@ -1,0 +1,143 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.myAccountPrescriptionWrapper {
+  min-height: 700px;
+  margin: 0;
+  padding: 0;
+
+  .prescriptionInnerWrapper {
+    margin: 20px;
+
+    @media (max-width: 768px) {
+      margin: 15px;
+    }
+  }
+
+  .actions {
+    display: flex;
+    gap: 30px;
+  }
+
+  .prescriptionTableHeader {
+    .table {
+      border-left: 1px solid $primary-border;
+    }
+  }
+
+  .view {
+    cursor: pointer;
+  }
+
+  .addPrescriptionButton {
+    @include primary_button;
+    width: 100%;
+    max-width: fit-content;
+    margin-top: 20px;
+
+    @media (max-width: $small) {
+      max-width: fit-content;
+    }
+  }
+
+  .addPrescriptionButtonContact {
+    @include primary_button;
+    width: 100%;
+    max-width: fit-content;
+    margin-top: 20px;
+
+    @media (max-width: $small) {
+      max-width: fit-content;
+    }
+  }
+
+  .disclaimer {
+    padding-top: 10px;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media screen and (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}
+
+.deletePhotoModalWrapper {
+  .crossIcon {
+    display: flex;
+    justify-content: flex-end;
+    cursor: pointer;
+    margin-bottom: 28px;
+  }
+
+  .message {
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 13px, 400, 19px);
+    }
+  }
+
+  .title {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .actionButtonWrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+
+    .noBtn {
+      @include tertiary_button;
+      max-width: 120px;
+      width: 100%;
+      height: 100%;
+      max-height: 41px;
+    }
+
+    .yesBtn {
+      @include primary_button;
+      max-width: 120px;
+      width: 100%;
+      height: 100%;
+      max-height: 41px;
+    }
+  }
+}
+
+.btnWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+
+  .printButton {
+    @include primary_button;
+    max-width: fit-content;
+    width: fit-content;
+  }
+}
+
+@media print {
+  .myAccountDetailWrapper {
+    page-break-inside: avoid;
+  }
+}
+
+.myAccountDetailWrapper {
+  .heading {
+    margin-top: 10px;
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+}
+
+.isExpiredGreyOut {
+  background-color: $primary-border !important;
+}

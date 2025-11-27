@@ -1,0 +1,146 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.rootContainer {
+  overflow-y: auto;
+  padding: 10px;
+  min-height: 82vh;
+  position: relative;
+  @media print {
+    overflow-y: visible;
+    width: 11in;
+    height: 8.4in;
+  }
+}
+
+.headerWrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.barcodeText {
+  @include fontFSWH($primary-font, 14px, 400, normal);
+  color: $secondary-text;
+  text-align: center;
+}
+
+.headingOne {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 28px, 500, normal);
+}
+
+.listLabel {
+  color: $black;
+  @include fontFSWH($primary-font, 12px, 400, normal);
+}
+
+.listLabelValue {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 12px, 400, normal);
+  padding-left: 10px;
+}
+
+.listLabelRow {
+  margin: 14px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modalHeader {
+  .closeIcon {
+    cursor: pointer;
+  }
+  position: absolute;
+  right: 15px;
+  top: 16px;
+}
+
+.btnWrapper {
+  position: absolute;
+  right: 45px;
+  top: 5px;
+  .printButton {
+    @include primary_button;
+    max-width: fit-content;
+    width: fit-content;
+  }
+}
+
+.commonTable {
+  border-collapse: collapse;
+  padding-left: 10px;
+  td {
+    border: 1px solid $black;
+    text-align: center;
+    @include fontFSWH($primary-font, 14px, 400, normal);
+    padding: 5px;
+  }
+  th {
+    border: 1px solid $black;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, normal);
+    padding: 5px;
+  }
+  .noBorder {
+    border: none;
+  }
+}
+
+.balanceDueContainer {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 50px;
+  .dueBtn {
+    border: 3px solid $secondary-text;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    padding: 30px 45px;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    &:hover {
+      background-color: transparent !important;
+    }
+  }
+}
+
+.storeCodeStyle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+.orderNumberBarcodeContainer {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  svg {
+    height: 50px;
+  }
+}
+
+@media print {
+  .commonTable {
+    transform: scale(0.8);
+  }
+  .btnWrapper {
+    display: none;
+  }
+  .closeIcon {
+    display: none;
+  }
+  .storeCodeStyle {
+    span {
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 28px, 500, normal);
+    }
+  }
+
+  .barcodeContainer {
+    height: 380px;
+    transform: scale(0.65);
+  }
+}

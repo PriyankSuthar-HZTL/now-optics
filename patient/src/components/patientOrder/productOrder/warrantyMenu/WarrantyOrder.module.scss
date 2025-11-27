@@ -1,0 +1,248 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/mixin.scss";
+
+.storeTabContainer {
+  @include iris_container;
+
+  .storeContainer {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(244, 244, 244);
+    border-radius: 10px;
+    padding: 10px 25px 25px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+
+    .formGroup {
+      margin-top: 10px;
+      width: 100%;
+      height: 100%;
+
+      .inputLabel {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        padding-top: 10px;
+        color: $black;
+        padding-bottom: 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+        }
+      }
+
+      .textInput {
+        margin: auto;
+        width: 100%;
+
+        input {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 16px);
+            padding: 10px 15px;
+          }
+        }
+
+        label {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+        }
+
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+
+      .selectInput {
+        width: 100%;
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        padding-top: 2px;
+        color: $black;
+        padding-bottom: 2px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+        }
+
+        .menuItem {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+          color: $black;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 16px);
+          }
+        }
+
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+
+      .isCorrectionheckBoxGrid {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .checkBoxLabel {
+        width: fit-content;
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+        }
+
+        .checkBoxLabelText {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 16px);
+          }
+        }
+      }
+      .formRowContainer {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding-bottom: 10px;
+        @media (max-width: 768px) {
+          flex-wrap: wrap;
+        }
+        .radioButtonLabel {
+          span {
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+          }
+        }
+
+        .formFieldContainer {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+      }
+    }
+
+    .addBtn {
+      @include primary_button;
+    }
+    .disabled {
+      background: $primary-border;
+    }
+
+    .addPofBtn {
+      margin-left: 20px;
+      margin-right: 15px;
+      @include primary_button;
+    }
+
+    .secondaryBtn {
+      @include tertiary_button;
+      margin-bottom: 0px !important;
+      margin-left: 0px !important;
+    }
+
+    .headerLeft {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      display: flex;
+      align-items: center;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    @media (max-width: $extra-large) {
+      margin-top: 20px;
+      padding: 5px 20px 20px;
+    }
+
+    .subBox1 {
+      border: 1px solid rgb(244, 244, 244);
+      border-radius: 10px;
+      padding: 10px 25px 25px;
+      margin-top: 25px;
+      margin-bottom: 50px;
+
+      @media (max-width: $extra-large) {
+        margin-top: 20px;
+        padding: 5px 20px 20px;
+      }
+
+      .subBox2 {
+        border: 1px solid rgb(244, 244, 244);
+        border-radius: 10px;
+        padding: 10px 25px 25px;
+        margin-top: 25px;
+        margin-bottom: 50px;
+
+        @media (max-width: $extra-large) {
+          margin-top: 20px;
+          padding: 5px 20px 20px;
+        }
+      }
+    }
+  }
+
+  .tabContainer {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .tabScroller {
+    height: 45px;
+  }
+
+  .tabBar {
+    padding-top: 5px;
+
+    @media (max-width: $extra-large) {
+      padding-top: 0px;
+    }
+
+    .tabItems {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      min-width: auto;
+      padding: 0;
+      margin: 5px 7.5px;
+
+      &:nth-child(1) {
+        margin-left: 0px;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 18px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text;
+    }
+  }
+
+  .active {
+    background-color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      height: 1px;
+    }
+  }
+
+  .tabPanel {
+    position: relative;
+
+    .tabItem {
+      padding: 0px;
+    }
+  }
+}
+.centerAlignment {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,118 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  @include iris_modal_container;
+  max-width: 600px;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+
+  @media (max-width: $extra-large) {
+    max-width: 500px;
+  }
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 16px;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, 18px);
+      font-style: normal;
+      color: $black;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 16px);
+      }
+    }
+
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+  }
+
+  .modalContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-bottom: 8px;
+
+    .dateTimeInput {
+      background: $primary-bg;
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      box-sizing: border-box;
+      margin-top: 8px;
+      width: 100%;
+
+      & div {
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          height: 36px;
+        }
+      }
+    }
+
+    .dateTimeIconWrapper {
+      display: flex;
+      justify-content: space-between;
+      width: 60px;
+
+      @media (max-width: $extra-large) {
+        margin-top: 10px;
+      }
+    }
+
+    .fieldWrapper {
+      width: 100%;
+      margin-top: 18px;
+    }
+
+    .disabled {
+      background-color: $primary-border;
+    }
+
+    .label {
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+
+    .submitButton {
+      @include primary_button;
+      margin-top: 20px;
+    }
+
+    .textField,
+    .dropdownField {
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      box-sizing: border-box;
+      margin-top: 8px;
+
+      @media (max-width: $extra-large) {
+        & div {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .dropdownField {
+      @media (max-width: $extra-large) {
+        height: 36px;
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}

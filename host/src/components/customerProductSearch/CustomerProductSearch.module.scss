@@ -1,0 +1,31 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/mixin";
+
+.languageButton {
+    @include primary_link;
+    @include fontFSWH($primary-font, 14px, 400, 18px);
+    color: $primary-color !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-left: 10px !important;
+
+    @media (max-width: $extra-large) {
+        margin-bottom: 0 !important;
+        @include fontFSWH($primary-font, 12px, 400, 16px);
+    }
+
+    @media (max-width: 768px) {
+        display: none;
+    }
+}
+
+.resultSection {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    left: 0;
+    height: 83vh;
+    overflow: auto;
+}

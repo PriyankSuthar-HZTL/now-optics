@@ -1,0 +1,36 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+    .modalTitle {
+      @include fontFSWH($secondary-font, 28px, 400, normal);
+      color: $secondary-color;
+      font-style: normal;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, normal);
+      }
+    }
+  }
+
+  .tableWrapper {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+
+  .updateButtonContainer {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+
+    .updateButton {
+      @include primary_button;
+    }
+  }
+}

@@ -1,0 +1,103 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.allUserRolesTableWrapper {
+  .headingWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+      .viewDeactivatedStoreCheckBoxLabel {
+        .viewDeactivatedStoreCheckBoxLabelText {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            font-size: 13px;
+          }
+        }
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+      .viewDeactivatedStoreCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  .statusText {
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+
+  .tableleftWrapper {
+    padding-left: 30px;
+  }
+
+  .iconsContainer {
+    display: flex;
+
+    .imageWrapper {
+      cursor: pointer;
+      margin-left: 20px;
+    }
+  }
+
+  .formFieldContainer {
+    padding: 10px;
+    width: 100%;
+
+    .checkBoxLabel {
+      width: 100%;
+
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        color: $black;
+      }
+    }
+
+    .checkBox {
+      color: $tertiary-text;
+    }
+  }
+
+  .menu {
+    z-index: 1;
+    position: absolute;
+    padding: 2px;
+    background-color: $white;
+    text-align: left;
+    width: 150px;
+    list-style-type: none;
+    margin-top: 10px;
+    border: 1px solid $tertiary-text;
+    font-size: 14px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+  }
+
+  .menu li {
+    cursor: pointer;
+    padding: 6px;
+  }
+
+  .menu li:hover {
+    background-color: $tertiary-text;
+  }
+
+  .menu li a {
+    text-decoration: none;
+    color: $tertiary-text;
+  }
+  .menuPaper {
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,107 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.storeSpecialPromotionModalContainer {
+  min-height: 300px;
+  margin: 20px;
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+  .tableContainer {
+    max-height: 60vh;
+    height: 100%;
+    overflow: auto;
+    padding: 10px;
+    .tableHeadContent {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      font-style: normal;
+      border-bottom: none;
+      color: $black;
+      padding: 10px 10px 10px 0px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .codeValue {
+      width: 50%;
+      word-break: break-all;
+      padding-right: 10px;
+    }
+    .descriptionValue {
+      width: 50%;
+      padding-left: 10px;
+    }
+    .tableRowContent {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      font-style: normal;
+      border-bottom: none;
+      color: $secondary-text;
+      padding: 5px 0px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 15px);
+      }
+    }
+    .tableButtonContent {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      width: 100%;
+    }
+  }
+
+  .applyPromoBtn {
+    @include primary_button;
+    width: 70%;
+    margin-right: 20px;
+    .promotionIconWrapper {
+      display: flex;
+      margin-right: 10px;
+    }
+  }
+  .applyPromoBtnDisabled {
+    cursor: not-allowed;
+    pointer-events: unset;
+  }
+  .cursorIcon {
+    cursor: pointer;
+  }
+  .noRecordFoundText {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    padding-top: 10px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}
+.promoTootltip {
+  max-width: 400px;
+  max-height: 250px;
+  overflow: auto;
+  text-align: justify;
+  padding: 10px;
+  @include fontFSWH($primary-font, 11px, 400, 18px);
+}

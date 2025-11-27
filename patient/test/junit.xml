@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="3" errors="0" time="15.671">
+  <testsuite name="AddLoyaltyClubModal" errors="0" failures="3" skipped="0" timestamp="2023-10-04T21:55:23" time="12.061" tests="3">
+    <testcase classname="AddLoyaltyClubModal renders without crashing" name="AddLoyaltyClubModal renders without crashing" time="0.21">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;add-loyalty-list-heading&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div /&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at getByTestId (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:95:19)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\src\components\patientOverview\activeLoyaltyClubMembership\__tests__\AddLoyaltyClubModal.test.tsx:34:12)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:252:3)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:126:9)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:121:9)
+    at async run (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:71:3)
+    at async runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at async jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at async runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:367:16)
+    at async runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:444:34)</failure>
+    </testcase>
+    <testcase classname="AddLoyaltyClubModal fetches loyalty clubs data and displays it" name="AddLoyaltyClubModal fetches loyalty clubs data and displays it" time="1.021">
+      <failure>Error: Unable to find an element with the text: FC. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div /&gt;
+&lt;/body&gt;
+    at waitForWrapper (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\wait-for.js:162:27)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\src\components\patientOverview\activeLoyaltyClubMembership\__tests__\AddLoyaltyClubModal.test.tsx:58:18)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:252:3)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:126:9)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:121:9)
+    at async run (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:71:3)
+    at async runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at async jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at async runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:367:16)
+    at async runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:444:34)</failure>
+    </testcase>
+    <testcase classname="AddLoyaltyClubModal handles adding to cart correctly" name="AddLoyaltyClubModal handles adding to cart correctly" time="0.002">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: FC. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div /&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at getByText (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\@testing-library\dom\dist\query-helpers.js:95:19)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\src\components\patientOverview\activeLoyaltyClubMembership\__tests__\AddLoyaltyClubModal.test.tsx:69:21)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:316:40)
+    at runNextTicks (node:internal/process/task_queues:60:5)
+    at listOnTimeout (node:internal/timers:533:9)
+    at processTimers (node:internal/timers:507:7)
+    at async _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:252:3)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:126:9)
+    at async _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:121:9)
+    at async run (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\run.js:71:3)
+    at async runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at async jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at async runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:367:16)
+    at async runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\patient\node_modules\jest-runner\build\runTest.js:444:34)</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

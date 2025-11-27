@@ -1,0 +1,93 @@
+name: Iris-UI-Order-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'order/*'
+    exclude:
+      - 'pipelines/*'
+
+
+pr: none
+
+
+stages:
+- stage: BuildStageDevelopmentOrder
+  displayName: Build Stage Development Order
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'order'
+        stage: dev
+        dependentProjects:
+          - host
+          - patient
+          - intake
+          - order
+
+
+    
+- stage: DeployStageDevelopmentOrder
+  displayName: Deploy Stage Development Order
+  dependsOn: BuildStageDevelopmentOrder
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: dev
+        azureSubscription: 'no-iris-dev-sc'
+        frontend_environment_name: 'no-iris-dev-sc-order-01'
+        frontend_moduleName: 'order'
+        resource_group_name: '$(resource_group_name)'
+
+- stage: BuildStageUATorder
+  displayName: Build Stage Order 
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'order'
+        stage: uat
+        dependentProjects:
+          - host
+          - patient
+          - intake
+          - order
+
+    
+- stage: DeployStageUATorder
+  displayName: Deploy Stage UAT order
+  dependsOn: BuildStageUATorder
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: uat
+        azureSubscription: 'no-iris-uat-sc'
+        frontend_environment_name: 'no-iris-uat-sc-order-01'
+        frontend_moduleName: 'order'
+        resource_group_name: '$(resource_group_name)'

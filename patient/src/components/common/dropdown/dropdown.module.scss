@@ -1,0 +1,66 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+@media print {
+  .dropdownButtonDisabled {
+    background-color: none;
+  }
+}
+
+.multiColumnSelect {
+  & > div {
+    width: 100%;
+    max-width: 300px;
+    @media (max-width: $small) {
+      max-width: 100%;
+    }
+
+    & > button {
+      display: flex;
+      justify-content: space-between;
+      color: $secondary-text;
+    }
+  }
+  @media (max-width: $extra-large) {
+    height: 36px;
+  }
+  .dropdownButtonDisabled {
+    background-color: $primary-border !important;
+  }
+
+  .dropdownButton {
+    border-radius: 10px;
+    border: 1px solid $tertiary-text;
+    background-color: $white;
+    height: 45px;
+    @include fontFSWH($primary-font, 13px, 400, 20px);
+    width: 100%;
+    text-transform: capitalize;
+    @media (max-width: $extra-large) {
+      height: 36px;
+    }
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+  .popper {
+    & > div {
+      min-width: fit-content;
+    }
+  }
+}
+.headValue {
+  display: flex !important;
+  justify-content: center !important;
+  background-color: $primary-bg !important;
+}
+.dropdownButtonError {
+  border: 1px solid $red !important;
+}
+.dropdownButtonSelected {
+  display: flex;
+  justify-content: space-between;
+}
+.dropdownUnselected {
+  display: flex;
+  justify-content: flex-end !important;
+}

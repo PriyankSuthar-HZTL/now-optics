@@ -1,0 +1,140 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.card {
+  padding: 24px;
+  padding-top: 0px;
+  background: $white;
+  border: 1px solid rgba($grey, 0.3);
+  box-shadow: 0px 1px 4px rgba($black, 0.1), 0px 1px 4px rgba($black, 0.05);
+  border-radius: 8px;
+
+  .openingSoonLabel {
+    @include fontFSWH($primary-font, 14px, 700, 19px);
+    margin-top: 0;
+    padding: 8px 16px;
+    background: $tertiary-color;
+    border-radius: 0px 0px 4px 4px;
+    text-transform: uppercase;
+    color: $white;
+  }
+
+  .storeName {
+    @include fontFSWH($primary-font, 18px, 600, 19px);
+    color: $black;
+    max-width: calc(100% - 85px);
+  }
+  .lightFont {
+    @include fontFSWH($primary-font, 14px, 400, 19px);
+    color: $black;
+  }
+
+  .arrow {
+    font-size: 14px;
+
+    &.active {
+      transform: rotateZ(90deg);
+    }
+  }
+
+  .svgFill {
+    fill: rgba($footer-gray, 0.2);
+  }
+
+  .storeHours {
+    @include fontFSWH($primary-font, 12px, 400, 19px);
+    letter-spacing: 0.5px !important;
+    text-transform: uppercase;
+    color: $black;
+
+    strong {
+      width: 35px;
+    }
+  }
+
+  .normalButton {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 0.25rem;
+    @include fontFSWH($primary-font, 12px, 600, 19px);
+    letter-spacing: 0.5px !important;
+    color: $primary-color;
+    text-transform: uppercase;
+    padding: 0 0.2rem;
+
+    @media screen and (max-width: 420px) {
+      @include fontFSWH($primary-font, 11px, 600, 19px);
+      gap: 0;
+    }
+
+    &:hover {
+      background: none;
+    }
+
+    svg {
+      font-size: 18px;
+      margin-right: 0.25rem;
+    }
+  }
+
+  .primaryBtnContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+
+    @media screen and (max-width: $small) {
+      flex-direction: column;
+    }
+
+    .primaryButton {
+      @include primary_button;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      width: calc(50% - 0.5rem);
+      cursor: pointer;
+      padding-left: 0;
+      padding-right: 0;
+
+      @media screen and (max-width: $small) {
+        width: 100%;
+      }
+
+      svg {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .tags {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    @include fontFSWH($primary-font, 12px, 500, 19px);
+    letter-spacing: 0.5px !important;
+    color: $black;
+
+    .text {
+      white-space: nowrap;
+    }
+
+    .dot {
+      margin: 0 0.25rem;
+      font-weight: bold;
+    }
+
+    /* Hide the 3rd text + its following dot below 520px */
+    @media (max-width: 520px) {
+      .text:nth-child(5),
+      .dot:nth-child(4) {
+        display: none;
+      }
+    }
+  }
+}

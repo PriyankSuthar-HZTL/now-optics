@@ -1,0 +1,72 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.autoCompleteContainer {
+  width: 100%;
+
+  p {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    margin-left: 2px;
+    margin-bottom: 5px;
+  }
+
+  .chips {
+    border: 1px solid $tertiary-text;
+    border-radius: 5px;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    color: $grey;
+    background-color: $white;
+    margin: 2px;
+    color: $black;
+  }
+
+  .textInput {
+    @include iris_input_style;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    color: $black;
+    input {
+      height: 1.5rem !important;
+    }
+    & > div {
+      padding-right: 40px !important;
+    }
+  }
+
+  li {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    color: $black;
+  }
+
+  .error {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    color: $red;
+  }
+}
+
+.paddingForRoot {
+  & > div > div {
+    padding: 6px !important;
+  }
+}
+
+.multiselectListItem {
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

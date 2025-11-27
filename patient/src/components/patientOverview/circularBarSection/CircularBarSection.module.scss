@@ -1,0 +1,192 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.sectionContainer {
+  display: flex;
+  margin: 30px 0px 0px 40px;
+
+  @media (max-width: $extra-large) {
+    margin: 30px 0px 0px 25px;
+  }
+
+  .textWrapper {
+    display: flex;
+    flex-direction: column;
+
+    .firstTitleContainer {
+      display: flex;
+      flex-direction: column;
+      width: max-content;
+    }
+
+    .secondTitleContainer {
+      display: flex;
+      flex-direction: column;
+      margin: 24px 0px;
+      @media (max-width: $extra-large) {
+        margin: 15px 0px;
+      }
+    }
+
+    .numberContent {
+      @include fontFSWH($primary-font, 27px, 400, 32px);
+      font-style: normal;
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 23px, 400, 30px);
+      }
+    }
+
+    .textContent {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      font-style: normal;
+      text-wrap: nowrap;
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .circularSectionWrapper {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    .firstCircleWrapper {
+      .circlecolor {
+        color: $tertiary-text;
+        border-radius: 100%;
+        box-shadow: 0px 0px 0px 5px $primary-border inset;
+        @media (max-width: $extra-large) {
+          width: 150px !important ;
+          height: 150px !important;
+        }
+        @media (max-width: $large) {
+          width: 125px !important ;
+          height: 125px !important;
+        }
+      }
+
+      .profileCompletion {
+        color: $green;
+      }
+    }
+
+    .circle {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background-color: inherit;
+      border: 5px solid $tertiary-text;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+
+      @media (max-width: $extra-large) {
+        width: 150px;
+        height: 150px;
+      }
+
+      @media (max-width: $large) {
+        width: 125px !important ;
+        height: 125px !important;
+      }
+
+      .circleNumberContent {
+        @include fontFSWH($primary-font, 36px, 400, 44px);
+        font-style: normal;
+        color: $black;
+        margin-bottom: 10px;
+        overflow-wrap: break-word;
+        max-width: 120px;
+        text-align: center;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 26px, 400, 34px);
+        }
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 20px, 400, 24px);
+        }
+      }
+
+      .circleTextContent {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        font-style: normal;
+        text-align: center;
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+        @media (max-width: $large) {
+          max-width: 100px;
+        }
+      }
+
+      .circlePromoCodeValue {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        font-style: normal;
+        text-align: center;
+        color: $black;
+        width: 100px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+        @media (max-width: $large) {
+          max-width: 100px;
+        }
+      }
+
+      .circleLastContent {
+        @include fontFSWH($primary-font, 24px, 400, 32px);
+        font-style: normal;
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 20px, 400, 26px);
+        }
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      .circlePromoContent {
+        @include fontFSWH($primary-font, 24px, 400, 32px);
+        font-style: normal;
+        color: $black;
+        margin-bottom: 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 20px, 400, 26px);
+        }
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      .examCreditIconWrapper {
+        cursor: pointer;
+        margin-left: 60px;
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .linkText {
+    cursor: pointer;
+    text-decoration: underline;
+  }
+}
+
+.promoTootltip {
+  max-width: 400px;
+  max-height: 250px;
+  overflow: auto;
+  text-align: justify;
+  padding: 10px;
+  @include fontFSWH($primary-font, 11px, 400, 18px);
+}

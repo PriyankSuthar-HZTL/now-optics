@@ -1,0 +1,93 @@
+name: Iris-UI-SETUP-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'setup/*'
+    exclude:
+      - 'pipelines/*'
+
+pr: none
+
+variables:
+- group: 'IRIS-Frontend-UAT-VG'
+
+stages:
+- stage: BuildStageDevelopmentSetup
+  displayName: Build Stage Development Setup
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'setup'
+        stage: dev
+        dependentProjects:
+          - host
+          - patient
+          - setup
+          - patient-communication
+
+    
+- stage: DeployStageDevelopmentSetup
+  displayName: Deploy Stage Development Setup
+  dependsOn: BuildStageDevelopmentSetup
+  variables:
+   - group: 'IRIS-Frontend-DEV-VG'
+  pool:
+   name: 'no-iris-dev-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: dev
+        azureSubscription: 'no-iris-dev-sc'
+        frontend_environment_name: 'no-iris-dev-sc-setup-01'
+        frontend_moduleName: 'setup'
+        resource_group_name: '$(resource_group_name)'
+
+- stage: BuildStageUATSetup
+  displayName: Build Stage UAT Setup
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+
+  jobs: 
+    - template: build.yaml
+      parameters:
+        nodeVersion: '$(nodeVersion)'
+        buildConfiguration: '$(buildConfiguration)'
+        projectPath: 'setup'
+        stage: uat
+        dependentProjects:
+          - host
+          - patient
+          - setup
+          - patient-communication
+
+    
+- stage: DeployStageUATSetup
+  displayName: Deploy Stage UAT Setup
+  dependsOn: BuildStageUATSetup
+  variables:
+   - group: 'IRIS-Frontend-UAT-VG'
+  pool:
+   name: 'no-iris-uat-pool'
+  condition: succeeded()
+  jobs:
+   - template: release.yaml
+     parameters:
+        stage: uat
+        azureSubscription: 'no-iris-uat-sc'
+        frontend_environment_name: 'no-iris-uat-sc-setup-01'
+        frontend_moduleName: 'setup'
+        resource_group_name: '$(resource_group_name)'

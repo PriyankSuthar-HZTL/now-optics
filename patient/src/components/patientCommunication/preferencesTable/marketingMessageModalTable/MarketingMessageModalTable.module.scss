@@ -1,0 +1,59 @@
+@import "../../../../../../assets/styles/mixin";
+@import "../../../../../../assets//styles/variables";
+
+.modalWrapper {
+  max-width: 1600px;
+  background: $white;
+  border-radius: 5px;
+
+  .modalHeader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    .closeIconWrapper {
+      cursor: pointer;
+    }
+
+    .headingText {
+      @include fontFSWH($secondary-font, 16px, 400, 19px);
+      color: $secondary-color;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 15px, 400, 18px);
+      }
+    }
+
+    .descriptionText {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      color: $secondary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 15px);
+      }
+    }
+  }
+
+  .customTablePaginationWrapper {
+    padding-bottom: 0px;
+  }
+
+  .tableWrapper {
+    .customTablePaginationWrapper {
+      padding-bottom: 0px;
+    }
+
+    .tableBodyData {
+      .switchText {
+        @include fontFSWH($primary-font, 16px, 400, 24px);
+        font-style: normal;
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 18px);
+        }
+      }
+    }
+  }
+}

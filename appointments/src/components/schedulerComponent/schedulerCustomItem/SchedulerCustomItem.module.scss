@@ -1,0 +1,144 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.available {
+  background: transparent;
+  color: $black;
+  border-style: solid;
+  height: 100%;
+  border-color: inherit;
+  border-width: 0px 1px 0px 0px;
+  border-radius: 0px;
+}
+
+.slotSelectionAvailable {
+  background: transparent;
+  color: $black;
+  border-style: solid;
+  height: 100%;
+  border-color: inherit;
+  border-width: 0px 1px 0px 0px;
+  border-radius: 0px;
+}
+.slotSelectionAvailable:hover {
+  border: 1px solid $secondary-text;
+}
+
+.notAvailable {
+  background: $primary-border;
+  color: $black;
+  height: 100%;
+  border-style: solid;
+  border-color: inherit;
+  border-width: 0px 1px 1px 0px;
+  border-radius: 0px;
+  cursor: not-allowed !important;
+}
+
+.occupied {
+  background: transparent;
+  color: $black;
+  border-style: solid;
+  border-color: inherit;
+  height: 100%;
+  border-width: 0px 1px 0px 1px;
+  border-radius: 0px;
+}
+
+.pastTime {
+  background: $primary-border;
+  color: $black;
+  border-style: solid;
+  border-color: inherit;
+  height: 100%;
+  border-width: 1px 1px 0px 0px;
+  border-radius: 0px;
+}
+
+.defaultEmptySlot {
+  background: $white;
+  color: $black;
+  height: 100%;
+  border-color: inherit;
+  border-width: 0px 1px 0px 0px;
+}
+
+.schedulerItemContent {
+  height: 98%;
+  .schedulerItemContentWrpper {
+    @include displayFlex;
+    align-items: center;
+    height: 100%;
+    .appointmentInfoChip {
+      @include fontFSWH($primary-font, 14px, 400, 17px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 14px);
+      }
+      background: none;
+      border-radius: none;
+      cursor: inherit;
+      overflow-x: auto;
+    }
+    .toolTipTitlewrapper {
+      .toolTiptitle {
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+        color: $primary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 11px, 400, 14px);
+        }
+      }
+    }
+
+    .schdulerItemExamTypeIconWrapper {
+      margin-right: 6px;
+    }
+    .schdulerItemTitleInfoWrapper {
+      @include displayFlex;
+      justify-content: flex-start;
+      flex-direction: row;
+      .titleWrapper {
+        .title {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+          color: $primary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 11px, 400, 14px);
+          }
+        }
+        .typeOfAppointment {
+          @include fontFSWH($secondary-font, 11px, 400, 13px);
+          color: $primary-text;
+        }
+      }
+    }
+    .specialNeedsWrapper {
+      position: relative;
+      top: -5px;
+      margin-right: 15px;
+    }
+
+    .schdulerItemAvailablityIconWrapper {
+      position: absolute;
+      top: 45%;
+      right: 1%;
+      transform: translate(-50%, -50%);
+      @include displayFlex;
+      align-items: center;
+
+      @media (max-width: $extra-large) {
+        & img {
+          width: 9px;
+          height: 9px;
+        }
+      }
+    }
+    .schdulerItemStatusIconWrapper {
+      position: absolute;
+      top: 45%;
+      right: 0%;
+      transform: translate(-50%, -50%);
+      @include displayFlex;
+      align-items: center;
+    }
+  }
+}

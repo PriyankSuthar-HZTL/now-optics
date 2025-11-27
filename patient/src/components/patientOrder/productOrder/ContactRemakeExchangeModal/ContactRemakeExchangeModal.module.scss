@@ -1,0 +1,82 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  @include iris_modal_container;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+
+    .headingtext {
+      @include fontFSWH($primary-font, 20px, 400, 18px);
+      font-style: normal;
+      color: $black;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+  }
+
+  .exchangeHeader {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .modalContent {
+    display: flex;
+    column-gap: 16px;
+    align-items: flex-start;
+  }
+
+  .modalExchangeContent {
+    display: flex;
+    column-gap: 16px;
+    align-items: baseline;
+    margin-top: 16px;
+  }
+
+  .continueButtonContainer {
+    margin-top: 42px;
+  }
+
+  .exchangeBox {
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    min-width: 200px;
+  }
+
+  .customSelect {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    box-sizing: border-box;
+    border: 1px solid $secondary-text;
+    border-radius: 10px;
+    padding: 0 16px;
+    height: 45px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      height: 36px;
+    }
+  }
+
+  .continueButton {
+    @include primary_button;
+  }
+}

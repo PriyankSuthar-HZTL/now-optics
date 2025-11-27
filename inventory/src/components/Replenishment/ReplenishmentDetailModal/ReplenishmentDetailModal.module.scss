@@ -1,0 +1,155 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  max-height: 80vh;
+  overflow-y: auto;
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $tertiary-text;
+    .modalTitle {
+      @include fontFSWH($secondary-font, 28px, 400, normal);
+      color: $secondary-color;
+      font-style: normal;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, normal);
+      }
+    }
+  }
+  .modalBody {
+    margin-top: 15px;
+
+    .subTitle {
+      margin-bottom: 15px;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .itemWrapper {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      display: flex;
+      color: $secondary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      .itemValue {
+        color: $tertiary-text;
+      }
+    }
+  }
+  .noDataFoundText {
+    padding: 7.5px;
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+    margin-top: 0px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+
+  .editIdInput {
+    width: 170px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .editIcons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .printTable {
+    display: none;
+  }
+
+  @media print {
+    .printTable {
+      display: block;
+    }
+  }
+}
+
+.textInput {
+  max-width: 300px;
+  width: 100%;
+  margin: auto;
+  input {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    padding-top: 9px;
+    padding-bottom: 9px;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  label {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  fieldset {
+    border-radius: 10px;
+  }
+}
+
+.buttonsBox {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 20px;
+  border-bottom: 1px solid $tertiary-text;
+  margin-right: 10px;
+
+  .primaryButton {
+    @include tertiary_button;
+    margin-right: 20px;
+    width: 200px;
+    @media (max-width: $extra-large) {
+      width: 150px;
+    }
+
+    &:hover {
+      border: none;
+    }
+  }
+
+  .secondaryButton {
+    @include primary_button;
+    min-width: fit-content;
+    width: 200px;
+    @media (max-width: $extra-large) {
+      width: 150px;
+    }
+
+    &:hover {
+      border: none;
+    }
+  }
+}
+
+.autoCompleteBox {
+  background-color: white;
+  @include fontFSWH($primary-font, 16px, 400, normal);
+  font-style: normal;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, normal);
+
+    @media (max-width: $medium) {
+      width: 100%;
+    }
+  }
+
+  .option {
+    padding: 5px;
+  }
+}

@@ -1,0 +1,12 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.buttonWrapper {
+  .primaryButton {
+    @include primary_button;
+  }
+
+  .secondaryButton {
+    @include tertiary_button;
+  }
+}

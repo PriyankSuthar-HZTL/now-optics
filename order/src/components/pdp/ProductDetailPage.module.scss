@@ -1,0 +1,26 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.productDetailPage {
+  min-height: 80vh;
+  box-sizing: border-box;
+  background-color: $white;
+
+  .productDetailContainer {
+    @include iris_container;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    @media (max-width: $medium) {
+      padding: 24px 0 25px 0;
+    }
+  }
+
+  .recommendedContainer {
+    @include iris_container;
+    padding-top: 0px;
+    padding-bottom: 90px;
+    @media (max-width: $medium) {
+      padding: 0 0 60px 0;
+    }
+  }
+}

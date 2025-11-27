@@ -1,0 +1,1040 @@
+{
+  "id": "host",
+  "name": "host",
+  "metaData": {
+    "name": "host",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "0.1.0",
+      "buildName": "host"
+    },
+    "remoteEntry": {
+      "name": "static/chunks/remoteEntry.js",
+      "path": "",
+      "type": "window"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "host",
+    "pluginVersion": "0.19.1",
+    "prefetchInterface": false,
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "id": "host:axios",
+      "name": "axios",
+      "version": "1.13.2",
+      "singleton": true,
+      "requiredVersion": "^1.12.2",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_axios_index_js.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/dynamic",
+      "name": "next/dynamic",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_dynamic_js-_73d40.js",
+            "static/chunks/node_modules_next_dynamic_js-_73d41.js",
+            "static/chunks/node_modules_next_dynamic_js-_73d42.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/head",
+      "name": "next/head",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_head_js-_88490.js",
+            "static/chunks/node_modules_next_head_js-_88491.js",
+            "static/chunks/node_modules_next_head_js-_88492.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/image",
+      "name": "next/image",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_image_js-_05350.js",
+            "static/chunks/node_modules_next_image_js-_05351.js",
+            "static/chunks/node_modules_next_image_js-_05352.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/link",
+      "name": "next/link",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_link_js-_75b30.js",
+            "static/chunks/node_modules_next_link_js-_75b31.js",
+            "static/chunks/node_modules_next_link_js-_75b32.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/router",
+      "name": "next/router",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_router_js-_1bb60.js",
+            "static/chunks/node_modules_next_router_js-_1bb61.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:next/script",
+      "name": "next/script",
+      "version": "14.2.32",
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_next_script_js-_e4ba0.js",
+            "static/chunks/node_modules_next_script_js-_e4ba1.js",
+            "static/chunks/node_modules_next_script_js-_e4ba2.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:react-dom/client",
+      "name": "react-dom/client",
+      "version": "18.3.1",
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react-dom_client_js-_af810.js",
+            "static/chunks/node_modules_react-dom_client_js-_af811.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:react-dom",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react-dom_index_js.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:react/jsx-dev-runtime",
+      "name": "react/jsx-dev-runtime",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_jsx-dev-runtime_js-_57770.js",
+            "static/chunks/node_modules_react_jsx-dev-runtime_js-_57771.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:react/jsx-runtime",
+      "name": "react/jsx-runtime",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_jsx-runtime_js-_34d00.js",
+            "static/chunks/node_modules_react_jsx-runtime_js-_34d01.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:react",
+      "name": "react",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_react_index_js.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:styled-jsx/style",
+      "name": "styled-jsx/style",
+      "version": "5.1.1",
+      "singleton": true,
+      "requiredVersion": "^5.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_styled-jsx_style_js-_58910.js",
+            "static/chunks/node_modules_styled-jsx_style_js-_58911.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "host:styled-jsx",
+      "name": "styled-jsx",
+      "version": "5.1.1",
+      "singleton": true,
+      "requiredVersion": "^5.1.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "static/chunks/node_modules_styled-jsx_index_js-_0bdb0.js",
+            "static/chunks/node_modules_styled-jsx_index_js-_0bdb1.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "federationContainerName": "patient",
+      "moduleName": "PaperCaptureUploadModal",
+      "alias": "patient",
+      "entry": "http://localhost:3002/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "guidedSales",
+      "moduleName": "guidedSalesContainer",
+      "alias": "guidedSales",
+      "entry": "http://localhost:3012/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "order",
+      "moduleName": "Prescription",
+      "alias": "order",
+      "entry": "http://localhost:3003/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "order",
+      "moduleName": "PrescriptionLoadingView",
+      "alias": "order",
+      "entry": "http://localhost:3003/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "order",
+      "moduleName": "PrescriptionFoundView",
+      "alias": "order",
+      "entry": "http://localhost:3003/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "order",
+      "moduleName": "PrescriptionNotFoundView",
+      "alias": "order",
+      "entry": "http://localhost:3003/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "patient",
+      "moduleName": "AddNewPrescriptionModal",
+      "alias": "patient",
+      "entry": "http://localhost:3002/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "appointments",
+      "moduleName": "RingCentralPopUp",
+      "alias": "appointments",
+      "entry": "http://localhost:3004/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "appointments",
+      "moduleName": "RingCentralCallNotification",
+      "alias": "appointments",
+      "entry": "http://localhost:3004/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "order",
+      "moduleName": "Search",
+      "alias": "order",
+      "entry": "http://localhost:3003/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "patient",
+      "moduleName": "ContactRxPrescriptionModal",
+      "alias": "patient",
+      "entry": "http://localhost:3002/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "home",
+      "moduleName": "UNKNOWN",
+      "alias": "home",
+      "entry": "http://localhost:3001/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "intake",
+      "moduleName": "UNKNOWN",
+      "alias": "intake",
+      "entry": "http://localhost:3005/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "managedCare",
+      "moduleName": "UNKNOWN",
+      "alias": "managedCare",
+      "entry": "http://localhost:3006/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "operationCommand",
+      "moduleName": "UNKNOWN",
+      "alias": "operationCommand",
+      "entry": "http://localhost:3008/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "setup",
+      "moduleName": "UNKNOWN",
+      "alias": "setup",
+      "entry": "http://localhost:3009/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "support",
+      "moduleName": "UNKNOWN",
+      "alias": "support",
+      "entry": "http://localhost:3010/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "patientCommunication",
+      "moduleName": "UNKNOWN",
+      "alias": "patientCommunication",
+      "entry": "http://localhost:3007/_next/static/chunks/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "inventory",
+      "moduleName": "UNKNOWN",
+      "alias": "inventory",
+      "entry": "http://localhost:3011/_next/static/chunks/remoteEntry.js"
+    }
+  ],
+  "exposes": [
+    {
+      "id": "host:ConsentPrivacyPolicy",
+      "name": "ConsentPrivacyPolicy",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ConsentPrivacyPolicy.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ConsentPrivacyPolicy"
+    },
+    {
+      "id": "host:PrimaryModal",
+      "name": "PrimaryModal",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_PrimaryModal.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./PrimaryModal"
+    },
+    {
+      "id": "host:IconSVG",
+      "name": "IconSVG",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_IconSVG.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./IconSVG"
+    },
+    {
+      "id": "host:ImageSlider",
+      "name": "ImageSlider",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ImageSlider.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ImageSlider"
+    },
+    {
+      "id": "host:ImageWithButton",
+      "name": "ImageWithButton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ImageWithButton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ImageWithButton"
+    },
+    {
+      "id": "host:SingleImageSlider",
+      "name": "SingleImageSlider",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_SingleImageSlider.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./SingleImageSlider"
+    },
+    {
+      "id": "host:MobileSingleImageSlider",
+      "name": "MobileSingleImageSlider",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_MobileSingleImageSlider.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./MobileSingleImageSlider"
+    },
+    {
+      "id": "host:Custommap",
+      "name": "Custommap",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_Custommap.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./Custommap"
+    },
+    {
+      "id": "host:CustomTablePagination",
+      "name": "CustomTablePagination",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_CustomTablePagination.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./CustomTablePagination"
+    },
+    {
+      "id": "host:Breadcrumb",
+      "name": "Breadcrumb",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_Breadcrumb.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./Breadcrumb"
+    },
+    {
+      "id": "host:TableFilter",
+      "name": "TableFilter",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_TableFilter.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./TableFilter"
+    },
+    {
+      "id": "host:BackdropLoader",
+      "name": "BackdropLoader",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_BackdropLoader.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./BackdropLoader"
+    },
+    {
+      "id": "host:SideBar",
+      "name": "SideBar",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_SideBar.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./SideBar"
+    },
+    {
+      "id": "host:ConfirmationModal",
+      "name": "ConfirmationModal",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ConfirmationModal.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ConfirmationModal"
+    },
+    {
+      "id": "host:UploadFile",
+      "name": "UploadFile",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_UploadFile.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./UploadFile"
+    },
+    {
+      "id": "host:SelectPatientInput",
+      "name": "SelectPatientInput",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_SelectPatientInput.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./SelectPatientInput"
+    },
+    {
+      "id": "host:LoadingScreen",
+      "name": "LoadingScreen",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_LoadingScreen.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./LoadingScreen"
+    },
+    {
+      "id": "host:ProductDetailsSkeleton",
+      "name": "ProductDetailsSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ProductDetailsSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ProductDetailsSkeleton"
+    },
+    {
+      "id": "host:CatalogSkeleton",
+      "name": "CatalogSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_CatalogSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./CatalogSkeleton"
+    },
+    {
+      "id": "host:PatientSkeleton",
+      "name": "PatientSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_PatientSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./PatientSkeleton"
+    },
+    {
+      "id": "host:CheckoutConfirmationSkeleton",
+      "name": "CheckoutConfirmationSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_CheckoutConfirmationSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./CheckoutConfirmationSkeleton"
+    },
+    {
+      "id": "host:ProductColor",
+      "name": "ProductColor",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ProductColor.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ProductColor"
+    },
+    {
+      "id": "host:CommonTableSkeleton",
+      "name": "CommonTableSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_CommonTableSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./CommonTableSkeleton"
+    },
+    {
+      "id": "host:LoginForm",
+      "name": "LoginForm",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_LoginForm.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./LoginForm"
+    },
+    {
+      "id": "host:AddPOFModal",
+      "name": "AddPOFModal",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_AddPOFModal.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./AddPOFModal"
+    },
+    {
+      "id": "host:SearchPatientBar",
+      "name": "SearchPatientBar",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_SearchPatientBar.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./SearchPatientBar"
+    },
+    {
+      "id": "host:ShowBrandStore",
+      "name": "ShowBrandStore",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ShowBrandStore.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ShowBrandStore"
+    },
+    {
+      "id": "host:StoreSkeleton",
+      "name": "StoreSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_StoreSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./StoreSkeleton"
+    },
+    {
+      "id": "host:StoreTiming",
+      "name": "StoreTiming",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_StoreTiming.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./StoreTiming"
+    },
+    {
+      "id": "host:VisionIntake",
+      "name": "VisionIntake",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_VisionIntake.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./VisionIntake"
+    },
+    {
+      "id": "host:StoreDetailsSkeleton",
+      "name": "StoreDetailsSkeleton",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_StoreDetailsSkeleton.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./StoreDetailsSkeleton"
+    },
+    {
+      "id": "host:PageNotFound",
+      "name": "PageNotFound",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_PageNotFound.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./PageNotFound"
+    },
+    {
+      "id": "host:UserMarketingConsent",
+      "name": "UserMarketingConsent",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_UserMarketingConsent.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./UserMarketingConsent"
+    },
+    {
+      "id": "host:BillingAddressModal",
+      "name": "BillingAddressModal",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_BillingAddressModal.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./BillingAddressModal"
+    },
+    {
+      "id": "host:StoreDetails",
+      "name": "StoreDetails",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_StoreDetails.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./StoreDetails"
+    },
+    {
+      "id": "host:ConsentMessage",
+      "name": "ConsentMessage",
+      "assets": {
+        "js": {
+          "sync": [
+            "static/chunks/__federation_expose_ConsentMessage.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ConsentMessage"
+    }
+  ]
+}

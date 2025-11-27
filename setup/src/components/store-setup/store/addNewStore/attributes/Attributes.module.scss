@@ -1,0 +1,81 @@
+@import "../../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../../assets/styles/mixin.scss";
+
+.addNewStoreAttributesWrapperContainer {
+  .addNewStoreAttributesWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 20px;
+    .gridItem {
+      .gridItemLabel {
+        @include fontFSWH($primary-font, 13px, 400, 18px);
+        color: $primary-text;
+        margin-bottom: 10px;
+      }
+      .selectInput {
+        width: 100%;
+        fieldset {
+          border-radius: 10px;
+        }
+      }
+      .selectInputErrror {
+        fieldset {
+          border: 1px solid $red !important;
+        }
+      }
+      .selectInput > div {
+        padding: 8.5px 14px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      .textInput {
+        border-radius: 10px;
+        border: 1px solid $tertiary-text;
+        background-color: $white;
+        height: 45px;
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        @media (max-width: $extra-large) {
+          height: 36px;
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+
+        font-family: $primary-font;
+        & > input::placeholder {
+          color: $tertiary-text;
+        }
+        color: $black;
+        & > input {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          @media (max-width: $extra-large) {
+            height: 36px;
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        & > fieldset {
+          border-color: transparent !important;
+        }
+      }
+      .inputError {
+        border: 1px solid $red !important;
+      }
+      .datePicker {
+        width: 100%;
+      }
+      .errorMessage {
+        color: $red;
+        @include fontFSWH($primary-font, 12px, 400, 14px);
+        margin-left: 14px;
+      }
+    }
+  }
+  .buttonContainer {
+    display: flex;
+    justify-content: flex-end;
+    .updateButton {
+      margin-top: 10px;
+      @include primary_button;
+    }
+  }
+}

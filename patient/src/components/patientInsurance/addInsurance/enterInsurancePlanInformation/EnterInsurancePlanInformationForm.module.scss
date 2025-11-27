@@ -1,0 +1,194 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.enterInsPlanInfoFormContainer {
+  margin-bottom: 20px;
+
+  .formFields {
+    padding-top: 20px;
+    .gridSection {
+      padding-top: 10px;
+    }
+    .genderSelect {
+      padding-top: 16px;
+    }
+
+    .selectSection {
+      display: flex;
+      flex-direction: column;
+
+      > label {
+        padding-top: 4px;
+        @include fontFSWH($primary-font, 14px, 400, 24px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 18px);
+        }
+      }
+
+      > div {
+        margin-top: 9px;
+        height: 45px;
+        border-radius: 10px;
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+
+        font-style: normal;
+        align-items: center;
+        padding-top: 4px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+          height: 40px;
+        }
+      }
+    }
+
+    .dobPickerSection {
+      display: flex;
+      flex-direction: column;
+      margin: 0px;
+      padding-top: 7px;
+
+      > label {
+        @include fontFSWH($primary-font, 14px, 400, 24px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 18px);
+        }
+      }
+    }
+
+    .searchSection {
+      padding-top: 20px;
+
+      input {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+        letter-spacing: 0em;
+        text-align: left;
+        padding: 4px 10px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 16px);
+        }
+      }
+
+      fieldset {
+        border: 1px solid $tertiary-text;
+        border-radius: 10px;
+      }
+    }
+
+    .selectErrorText {
+      color: $red;
+      margin-top: 10px;
+      margin-left: 16px;
+    }
+  }
+
+  .textFieldSection {
+    > label {
+      padding-top: 4px;
+      @include fontFSWH($primary-font, 14px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 18px);
+      }
+    }
+  }
+
+  .textInput {
+    margin: 0px;
+
+    > div {
+      margin-top: 9px;
+      margin-bottom: 0px;
+      border-radius: 10px;
+      height: 45px;
+
+      @media (max-width: $extra-large) {
+        height: 40px;
+      }
+    }
+
+    input {
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+      letter-spacing: 0em;
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+
+    .closeIconWrapper {
+      display: flex;
+      align-items: center;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+  }
+
+  .addInsuranceBtn {
+    @include primary_button;
+    margin: 40px 0px 0px 0px;
+  }
+  .addInsuranceBtnHide {
+    display: none;
+  }
+  .disabledInput {
+    background-color: $primary-border;
+  }
+}
+
+.searchOption {
+  padding: 15px 20px;
+  cursor: pointer;
+
+  &:hover {
+    background: $grey;
+  }
+
+  .optionText {
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    color: $secondary-text;
+    text-transform: capitalize;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+
+    .nameSection {
+      display: flex;
+      flex-direction: column;
+
+      .namePart {
+        color: $secondary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        margin-bottom: 5px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+        }
+      }
+
+      .emailPart {
+        color: $tertiary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        text-transform: none;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+        }
+      }
+    }
+  }
+}

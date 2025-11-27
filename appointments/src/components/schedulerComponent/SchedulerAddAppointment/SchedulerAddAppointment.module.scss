@@ -1,0 +1,124 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.addAppointmentModal {
+  @include iris_modal_container;
+  max-width: 1000px;
+  width: 95%;
+
+  @media (max-width: $extra-large) {
+    max-width: 800px;
+  }
+
+  .walkInFormWrapper {
+    .storeInfoWrapper {
+      @include displayFlex;
+      @include marginTBLR(10px, 10px, 5px, 0px);
+      flex-direction: row;
+      justify-content: flex-start;
+
+      .storeIdWrapper {
+        @include marginTBLR(0px, 0px, 15px, 0px);
+      }
+
+      .changeStoreWrapper {
+        margin-left: 16px;
+
+        .changeStoreButton {
+          @include fontFSWH($secondary-font, 20px, 400, 28px);
+          color: $tertiary-text;
+          text-transform: none;
+        }
+      }
+
+      div > p {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+        color: $tertiary-text;
+        padding: 6px 8px;
+      }
+
+      @media (max-width: $extra-large) {
+        @include marginTBLR(5px, 0px, 3px, 0px);
+
+        .storeIdWrapper {
+          margin-left: 11px;
+        }
+
+        .changeStoreWrapper {
+          margin-left: 13px;
+
+          .changeStoreButton {
+            @include fontFSWH($secondary-font, 16px, 400, 20px);
+          }
+        }
+
+        div > p {
+          @include fontFSWH($secondary-font, 16px, 400, 20px);
+          padding: 5px 6.5px;
+        }
+      }
+    }
+
+    .walkInAppointmentTabsWrapper {
+      .walkInAppointmentTabs {
+        div > span {
+          background: $secondary-text;
+        }
+
+        min-height: 35px;
+        margin-left: 10px;
+
+        @media (max-width: $extra-large) {
+          min-height: 28px;
+        }
+
+        .walkInAppointmentTab {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @include marginTBLR(0px, 0px, 0px, 14px);
+          @include paddingTBLR(0px, 0px, 0px, 0px);
+          text-align: center;
+          color: $tertiary-text;
+          text-transform: none;
+          min-height: 35px;
+
+          @media (max-width: $extra-large) {
+            min-height: 28px;
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .walkInAppointmentSelectedTab {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          @include marginTBLR(0px, 0px, 0px, 14px);
+          @include paddingTBLR(0px, 0px, 0px, 0px);
+          color: $secondary-text;
+          text-transform: none;
+          min-height: 35px;
+
+          @media (max-width: $extra-large) {
+            min-height: 28px;
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+
+    .searchPatientTabPanelWrapper {
+      padding: 20px 0px;
+      max-height: 75vh;
+      overflow-y: auto;
+
+      @media (max-width: $extra-large) {
+        padding: 15px 0px;
+      }
+    }
+
+    .appointmentDetailsTabPanelWrapper {
+      max-height: 75vh;
+      overflow-y: auto;
+      @media (max-width: $large) {
+        max-height: 50vh;
+      }
+    }
+  }
+}

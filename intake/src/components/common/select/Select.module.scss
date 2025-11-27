@@ -1,0 +1,52 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/fonts";
+
+body {
+  .select {
+    border-radius: 10px;
+    border: 1px solid $tertiary-text;
+    background-color: $white;
+    padding: 10px 15px;
+
+    font-family: $primary-font;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    & > input::placeholder {
+      color: $primary-border;
+    }
+
+    color: $secondary-text;
+
+    & > fieldset {
+      border-color: transparent !important;
+    }
+
+    & > div {
+      padding: 0px 0px;
+    }
+
+    & > div:focus {
+      background-color: transparent;
+    }
+  }
+
+  .option {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    margin: 3px 0;
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+
+  .disabledInput {
+    background-color: $primary-border;
+    border-radius: 10px;
+  }
+}

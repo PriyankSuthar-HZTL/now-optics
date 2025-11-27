@@ -1,0 +1,138 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.pupillaryDistanceContainer {
+  @include iris_container;
+
+  .contacts {
+    padding-bottom: 3rem;
+  }
+
+  .videoContainer {
+    margin: 2rem 0;
+  }
+
+  h1 {
+    text-align: center;
+    margin: 2rem 0;
+    color: $secondary-text;
+    @include fontFSWH($secondary-font, 3rem, 600, 1.3);
+    word-wrap: break-word;
+
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+    }
+  }
+
+  h2 {
+    margin: 2rem 0;
+    color: $secondary-text;
+    @include fontFSWH($secondary-font, 36px, 600, 47px);
+    word-wrap: break-word;
+
+    @media (max-width: 768px) {
+      font-size: 1.2rem;
+    }
+  }
+
+  h3 {
+    margin: 2rem 0;
+    color: $secondary-text;
+    @include fontFSWH($secondary-font, 1.5rem, 600, 1.3);
+    word-wrap: break-word;
+  }
+
+  p {
+    margin-bottom: 15px;
+    @include fontFSWH($primary-font, normal, normal, normal);
+
+    a {
+      text-decoration: none;
+      color: $primary-text;
+    }
+  }
+
+  .framesMainBox {
+    @include iris_container;
+    background-color: $white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    & .framesContainer {
+      @include displayFlex;
+      justify-content: center;
+      @include flexWrap;
+      margin-top: 3.5rem;
+
+      & .frameImageSlider {
+        display: flex;
+        justify-content: center;
+      }
+    }
+  }
+
+  .framesTextbox {
+    letter-spacing: 0em;
+    text-align: center;
+
+    & .frameHeading {
+      @include fontFSWH($secondary-font, 28px, 700, 34px);
+      color: $secondary-text;
+      margin-bottom: 2rem;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 36px, 700, 28px);
+      }
+
+      @media (max-width: 768px) {
+        @include fontFSWH($secondary-font, 16px, 700, normal);
+      }
+    }
+
+    & .frameSubHeading {
+      @include fontFSWH($primary-font, 14px, 300, 17px);
+      color: $secondary-text;
+
+      @media (max-width: 768px) {
+        @include fontFSWH($primary-font, 12px, 400, normal);
+      }
+    }
+
+    .btnFrame {
+      @include primary_button;
+      margin-bottom: 0;
+    }
+  }
+
+  .textCenter {
+    text-align: center !important;
+  }
+
+  .desktopFaq {
+    margin-bottom: 4rem;
+
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+
+  .mobileFaq {
+    margin-bottom: 4rem;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+
+  .gridItem1 {
+    @media (min-width: 768px) {
+      padding-right: 1rem;
+    }
+  }
+
+  .gridItem2 {
+    @media (min-width: 768px) {
+      padding-left: 1rem;
+    }
+  }
+}

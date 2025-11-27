@@ -1,0 +1,63 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.skeletonContainer {
+  padding: 14px;
+  display: flex;
+  align-items: flex-start;
+  column-gap: 10px;
+  border: 1px solid rgba($secondary-text, 0.3);
+  border-radius: 5px;
+  margin-bottom: 16px;
+
+  .skeletonWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 18px;
+    width: 100%;
+  }
+
+  .skeletonPointsWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 4px;
+    width: 100%;
+  }
+
+  .skeletonPoints {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    column-gap: 18px;
+    width: 100%;
+  }
+
+  .skeletonTitle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .skeletonPrice {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    column-gap: 8px;
+    width: 100%;
+  }
+
+  .skeletonPoint {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    row-gap: 8px;
+    width: 100%;
+  }
+
+  .circularSkelton {
+    flex-shrink: 0;
+  }
+}

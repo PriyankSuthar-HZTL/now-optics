@@ -1,0 +1,109 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.appintmentsDetailsWrapper {
+  @include iris_modal_container;
+  padding: 24px;
+  max-width: 650px;
+  background: $white;
+  border-radius: 5px;
+
+  @media (max-width: $extra-large) {
+    padding: 20px;
+    max-width: 520px;
+  }
+
+  .appintmentsDetailsHeadWrapper {
+    @include displayFlex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    .heading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .appintmentsDetailsHeadDevider {
+    @include marginTBLR(12px, 24px, 0px, 0px);
+    border: 1px solid $primary-border;
+    @media (max-width: $extra-large) {
+      @include marginTBLR(10px, 20px, 0px, 0px);
+    }
+  }
+
+  .appintmentsDetailsContentWrapper {
+    .appointmentFiguresWrapper {
+      display: inline-flex;
+      flex-wrap: wrap;
+
+      .figureData {
+        @include fontFSWH($secondary-font, 24px, 400, 33px);
+        color: $tertiary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 20px, 400, 28px);
+        }
+      }
+    }
+    .appointmentFiguresWrapper > div {
+      margin-right: 82px;
+      @media (max-width: $extra-large) {
+        margin-right: 60px;
+      }
+    }
+    .appointmentsFigureByStatusWrapper {
+      @include marginTBLR(45px, 0px, auto, auto);
+      min-height: 250px;
+      @media (max-width: $extra-large) {
+        @include marginTBLR(35px, 0px, auto, auto);
+        min-height: 200px;
+      }
+      .appointmentsByStatus {
+        min-height: 125px;
+        @include displayFlex;
+        flex-direction: row;
+        @media (max-width: $extra-large) {
+          min-height: 100px;
+        }
+      }
+      .appointmentsByStatus > div {
+        @include displayFlex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        img {
+          width: 20px;
+          height: 20px;
+          @media (max-width: $extra-large) {
+            width: 16px;
+            height: 16px;
+          }
+        }
+
+        .status {
+          @include fontFSWH($primary-font, 20px, 400, 24px);
+          @include marginTBLR(2px, 0px, auto, auto);
+          text-transform: uppercase;
+          color: $tertiary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+        }
+        .numberOfAppointments {
+          @include fontFSWH($primary-font, 24px, 400, 29px);
+          @include marginTBLR(5px, 0px, auto, auto);
+          color: $primary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 20px, 400, 24px);
+          }
+        }
+      }
+    }
+  }
+}

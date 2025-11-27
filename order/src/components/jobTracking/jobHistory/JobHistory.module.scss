@@ -1,0 +1,276 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.addUpdateStatusModalWrapper {
+  @include iris_container;
+  position: relative;
+
+  .header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    .rxLogsBtn {
+      @include primary_button;
+    }
+  }
+  .headingRight {
+    display: flex;
+    gap: 10px;
+  }
+
+  .marginGrid {
+    margin-top: 20px;
+  }
+
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .falseCls {
+    td {
+      background-color: $red !important;
+      color: $white !important;
+    }
+  }
+
+  .hoverCls:hover {
+    td {
+      background-color: $primary-border;
+    }
+  }
+
+  th {
+    &:last-child {
+      border-right: none;
+    }
+
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    @include paddingTBLR(16px, 16px, 10px, 5px);
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+    margin-right: 5px;
+  }
+
+  .formGroup {
+    flex-grow: 1;
+    .formFieldContainer {
+      margin: 5px;
+
+      .itemScanned {
+        color: $red;
+      }
+    }
+
+    .paddingTop {
+      padding-top: 16px;
+    }
+
+    .selectInput {
+      width: 100%;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 3px;
+      color: $black;
+      padding-bottom: 3px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      .menuItem {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        font-size: 16px !important;
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          font-size: 13px !important;
+        }
+      }
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .inputRoleLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .datePicker {
+      padding: 0px 5px;
+    }
+
+    .textInput {
+      margin: auto;
+      width: 100%;
+
+      fieldset {
+        border-radius: 10px;
+      }
+
+      input {
+        border-radius: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 10px 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 11px 15px;
+        }
+      }
+
+      textarea {
+        border-radius: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 2px 15px 15px 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 13px 2px;
+        }
+      }
+
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+
+    .disabled {
+      background-color: $primary-border;
+      border-radius: 10px;
+    }
+
+    .checkBoxLabel {
+      width: fit-content;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 10px;
+      color: $black;
+      padding-bottom: 10px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+  }
+
+  .addBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+
+  .resetBtn {
+    @include tertiary_button;
+    margin-top: 52px;
+    width: 100%;
+  }
+
+  .pointer {
+    cursor: pointer;
+  }
+
+  .patientName {
+    color: $primary-color;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+  .excelButtonContainer {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 35px;
+    left: 250px;
+
+    .exportExcelButton {
+      background: transparent;
+      border: none;
+      outline: none;
+      box-shadow: none;
+    }
+  }
+}
+
+.formRowContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.errorHelperText {
+  color: $red;
+  margin-left: 14px;
+}
+.selectListItem {
+  font-size: 16px !important;
+  font-family: $primary-font !important;
+  font-family: 400 !important;
+  line-height: 20px !important;
+  color: $black;
+
+  @media (max-width: $extra-large) {
+    font-size: 13px !important;
+    font-family: $primary-font !important;
+    font-family: 400 !important;
+    line-height: 17px !important;
+  }
+}

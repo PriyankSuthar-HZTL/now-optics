@@ -1,0 +1,71 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.doctorSchedulerPage {
+  .doctorSchedulerWrapper {
+    @include iris_container;
+
+    .doctorSchedulerhHeadingWrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: row;
+    }
+
+    .doctorSchedulerBreadcrumbsWrapper {
+      @include marginTBLR(60px, 40px, -20px, -20px);
+    }
+    .clinicalSchedulerContent {
+      background-color: $white;
+      border: 1px solid $primary-border;
+      padding: 10px, 30px 30px 30px;
+      margin-bottom: 50px;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        padding: 10px 20px 20px 20px;
+      }
+      & > div:first-child {
+        padding: 0;
+      }
+    }
+
+    .header {
+      @include flex(center, space-between, row);
+    }
+
+    .tabRoot {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      min-width: auto;
+      padding: 0;
+      margin: 5px 20px;
+
+      &:nth-child(1) {
+        margin-left: 0;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .activeTab {
+      background-color: $secondary-text;
+
+      @media (max-width: $extra-large) {
+        height: 1px;
+      }
+    }
+
+    .tabScroller {
+      height: 45px;
+    }
+
+    .selectedTab {
+      color: $secondary-text !important;
+    }
+  }
+}

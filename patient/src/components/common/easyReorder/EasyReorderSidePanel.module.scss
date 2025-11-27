@@ -1,0 +1,262 @@
+@import "../../../../../assets/styles/_variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.autoShipSectionWrapper {
+  width: 600px;
+  @media (max-width: $medium) {
+    width: 100%;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $secondary-color;
+    padding: 10px;
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 500, 24px);
+      color: $white;
+    }
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+  .autoShipBody {
+    margin: 10px;
+    .accordionContainer {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .productDetails {
+      margin-top: 10px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      .product {
+        display: flex;
+        flex-direction: column;
+        .productWrapper {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          @media (max-width: $medium) {
+            gap: 5px;
+          }
+          .productName {
+            @include fontFSWH($primary-font, 16px, 500, 20px);
+            color: $secondary-text;
+            @media (max-width: $medium) {
+              @include fontFSWH($primary-font, 14px, 400, 20px);
+            }
+          }
+        }
+      }
+      .price {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        .strikedPrice {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $secondary-text;
+          text-decoration: line-through;
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 14px, 400, 20px);
+          }
+        }
+        .discountedPrice {
+          @include fontFSWH($primary-font, 16px, 500, 20px);
+          color: $secondary-color;
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 14px, 400, 20px);
+          }
+        }
+      }
+    }
+
+    .accordionWrapper {
+      .accordionHeader {
+        border: 1px solid $primary-border;
+        border-radius: 10px;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .headerText {
+          @include fontFSWH($primary-font, 14px, 400, 20px);
+        }
+        .headerValue {
+          @include fontFSWH($primary-font, 14px, 500, 20px);
+        }
+        .collapseArrow {
+          cursor: pointer;
+          .arrowIcon {
+            transform: rotate(270deg);
+          }
+        }
+        .rotate {
+          transform: rotate(90deg);
+        }
+      }
+
+      .accordionBox {
+        border: 1px solid $primary-border;
+        border-radius: 10px;
+        padding: 10px;
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        .addNewtext {
+          @include fontFSWH($primary-font, 14px, 400, 20px);
+          color: $secondary-text;
+          margin-top: 10px;
+        }
+        .frequencySection {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          column-gap: 15px;
+          margin: 20px 0px;
+          .frequencySectionItem {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            column-gap: 7px;
+            min-width: 90px;
+            height: fit-content;
+            color: $secondary-color;
+            border: 1px solid $secondary-color;
+            border-radius: 5px;
+            cursor: pointer;
+            @include fontFSWH($primary-font, 18px, 500, 22px);
+            flex-direction: column;
+            padding: 10px 10px;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 500, 17px);
+            }
+            .itemName {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            }
+          }
+          .itemSelected {
+            background-color: $tertiary-text;
+          }
+        }
+        .eyeLabel {
+          @include fontFSWH($primary-font, 13px, 500, 20px);
+        }
+        .qtyDetailsWrapper {
+          width: fit-content;
+          padding: 15px;
+          display: flex;
+          flex-direction: column;
+          gap: 25px;
+          .qtyUpdateWrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            .eyeLabel {
+              @include fontFSWH($primary-font, 13px, 500, 20px);
+            }
+            .qtyUpdate {
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              .box {
+                width: 100%;
+                text-align: center;
+              }
+
+              .updateImage {
+                cursor: pointer;
+              }
+            }
+          }
+        }
+        .productOptionsWrapper {
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          .productOptionsItem {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+          }
+        }
+        .saveButtonWrapper {
+          display: flex;
+          justify-content: center;
+          .saveButton {
+            @include primary_button;
+            cursor: pointer;
+          }
+        }
+      }
+      .hide {
+        display: none;
+      }
+      .borderLeft {
+        border-left: 1px solid $primary-border;
+      }
+      .rxButtons {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+        width: 100%;
+        .addNewButton {
+          @include secondary_button;
+          margin: 0px;
+          cursor: pointer;
+          text-transform: uppercase;
+        }
+        .saveButton {
+          @include primary_button;
+          margin: 0px;
+          cursor: pointer;
+        }
+      }
+      .paymentBox {
+        gap: 0px;
+        align-items: flex-start;
+        .btns {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          .savePaymentBtn {
+            @include primary_button;
+            margin: 0px;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+  .footer {
+    display: flex;
+    margin: 25px 0px;
+    justify-content: center;
+    .reordersaveText {
+      @include fontFSWH($primary-font, 13px, 400, 20px);
+      color: $secondary-text;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  }
+}
+.autoShipDrawer div:nth-child(3) {
+  @media (max-width: $medium) {
+    width: 100%;
+  }
+}

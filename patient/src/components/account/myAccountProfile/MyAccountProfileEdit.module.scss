@@ -1,0 +1,239 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.profileEditWrapper {
+  padding: 15px 50px 30px 30px;
+  border-radius: 10px;
+  border: 1px solid $grey;
+
+  @media (max-width: $extra-large) {
+    padding: 10px 50px 24px 24px;
+  }
+  @media (max-width: $medium) {
+    padding: 0px;
+  }
+
+  .textInput {
+    input {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+      text-align: left;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $tertiary-text;
+    }
+  }
+
+  .genderInput {
+    label > span {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      letter-spacing: 0em;
+      text-align: left;
+      color: $secondary-text;
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .genderErrorText {
+    color: #d32f2f;
+    margin-top: 10px;
+    margin-left: 16px;
+  }
+
+  .profileEditBody {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 16px;
+    column-gap: 32px;
+    padding-right: 10px;
+    @media (max-width: $medium) {
+      padding-right: 0px;
+      column-gap: 16px;
+    }
+    @media (max-width: $small) {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .dobWrapper {
+      display: flex;
+      flex-direction: column;
+
+      .label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $black;
+        @media (max-width: $small) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      @media (max-width: $extra-large) {
+        .label {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          @media (max-width: $small) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+        }
+      }
+
+      .dobPicker {
+        margin-top: 5px;
+
+        @media (max-width: $extra-large) {
+          div {
+            height: 36px;
+          }
+        }
+      }
+    }
+
+    .genderWrapper {
+      display: flex;
+      justify-content: flex-end;
+      flex-direction: column;
+    }
+
+    // .mobileInput {
+    //   min-width: 250px;
+    // }
+  }
+
+  .profileEditHeader {
+    padding-top: 37px;
+    @include fontFSWH($secondary-font, 24px, 400, 32px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 20px, 400, 28px);
+    }
+  }
+
+  .editInnerWrapper {
+    width: 100%;
+    max-width: 800px;
+    @media (max-width: $medium) {
+      padding: 15px 30px;
+    }
+  }
+
+  .radioGroup {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    @media (max-width: $small) {
+      margin-top: 10px;
+    }
+  }
+
+  .email {
+    padding-top: 15px;
+  }
+
+  .profileUpdateButton {
+    @include primary_button;
+    margin-top: 20px;
+  }
+
+  .numberContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & > div:first-child {
+      margin-right: 16px;
+    }
+  }
+
+  .addPhoneBtn {
+    text-align: right;
+    color: $black;
+    width: 50%;
+    margin-top: 8px;
+
+    & > span {
+      cursor: pointer;
+    }
+  }
+
+  .inputPhone {
+    margin-top: 16px;
+
+    & > p {
+      margin: 0;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .inputPhoneType {
+    width: 100%;
+
+    & > div {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 12px;
+      @media (max-width: 375px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      & > div:last-child {
+        width: 100%;
+      }
+    }
+
+    & > div:last-child {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    & > span,
+    p {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .errorText {
+    color: $red;
+    margin-top: 5px;
+  }
+}

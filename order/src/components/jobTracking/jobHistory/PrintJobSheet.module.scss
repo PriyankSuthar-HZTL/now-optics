@@ -1,0 +1,201 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.printJobSheetWrapper {
+  @include iris_container;
+  padding: 0px;
+  .marginGrid {
+    margin-top: 20px;
+  }
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, normal);
+      font-style: normal;
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 18px, 400, normal);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $tertiary-text;
+
+    button {
+      min-width: 30px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        svg {
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 18px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+      }
+    }
+  }
+
+  .falseCls {
+    td {
+      background-color: $red !important;
+      color: $white !important;
+    }
+  }
+
+  th {
+    &:last-child {
+      border-right: none;
+    }
+
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    @include paddingTBLR(16px, 16px, 10px, 5px);
+  }
+
+  #actionBtnContainer {
+    padding: 0 0 0 5px;
+  }
+
+  #actionBtnContainer img {
+    cursor: pointer;
+    margin-right: 5px;
+  }
+
+  .formGroup {
+    .formFieldContainer {
+      margin: 5px;
+
+      .itemScanned {
+        color: $red;
+      }
+    }
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .inputRoleLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      border-radius: 10px;
+
+      input {
+        border-radius: 10px;
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 13px 15px;
+        }
+      }
+
+      div {
+        border-radius: 10px !important;
+
+        textarea {
+          border-radius: 10px !important;
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          padding: 2px 15px 15px 15px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+            padding: 13px 2px;
+          }
+        }
+      }
+
+      p {
+        margin: 5px 0 0 0px;
+      }
+    }
+
+    .disabled {
+      background-color: $primary-border;
+      border-radius: 10px;
+    }
+
+    .checkBoxLabel {
+      width: fit-content;
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 10px;
+      color: $black;
+      padding-bottom: 10px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      .checkBoxLabelText {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+  }
+
+  .addBtn {
+    @include primary_button;
+    margin-top: 20px;
+  }
+}
+
+.formRowContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.errorHelperText {
+  color: $red;
+  margin-left: 14px;
+}
+
+.reloadIcon {
+  margin-left: 20px;
+  cursor: pointer;
+}

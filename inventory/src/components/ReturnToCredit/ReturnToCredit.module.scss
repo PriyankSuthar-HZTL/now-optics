@@ -1,0 +1,40 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.returnToCreditWrapper {
+  @include iris_container;
+
+  .container {
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .historyButton {
+        @include primary_button;
+        text-transform: uppercase;
+        height: fit-content;
+      }
+    }
+
+    .statusText {
+      color: $primary-text;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      font-style: normal;
+      border: none;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+      }
+    }
+  }
+
+  .primaryButton {
+    @include primary_button;
+    text-transform: uppercase;
+    height: fit-content;
+
+    &:hover {
+      border: none;
+    }
+  }
+}

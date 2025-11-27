@@ -1,0 +1,107 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.contactsClubContainer {
+  margin-top: 30px;
+  .collapseArrow {
+    cursor: pointer;
+  }
+  .contactsClubBox {
+    padding: 20px;
+    background: $white;
+    border: 1px solid $grey;
+    border-radius: 10px;
+    height: fit-content;
+    box-sizing: border-box;
+
+    .headingWrapper {
+      display: flex;
+      justify-content: space-between;
+
+      .headingText {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+        }
+      }
+    }
+
+    .detailsWrapper {
+      display: flex;
+      margin-top: 13px;
+
+      .titleContent {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .valueContent {
+        @include fontFSWH($primary-font, 16px, 400, 19px);
+        font-style: normal;
+        margin-left: 15px;
+        color: $tertiary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .tablewrapper {
+      .tableRow {
+        .tableHeadContent {
+          padding: 18px 32px 7px 0px;
+        }
+
+        .tableRowContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $tertiary-text;
+          border-bottom: none;
+          padding: 15px 32px 16px 0px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .tableHeadText {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+      .contactClubTable {
+        max-width: 50%;
+        width: 100%;
+        @media (max-width: $small) {
+          max-width: 100%;
+        }
+      }
+    }
+
+    .redeemClubWrapper {
+      display: flex;
+      justify-content: flex-end;
+      margin: 16px 0px 8px 0px;
+
+      .redeemText {
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+        font-style: normal;
+        text-decoration-line: underline;
+        color: $tertiary-text;
+        cursor: pointer;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 15px);
+        }
+      }
+    }
+  }
+}

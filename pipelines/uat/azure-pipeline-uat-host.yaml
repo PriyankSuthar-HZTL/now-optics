@@ -1,0 +1,101 @@
+name: Iris-UI-Host-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'host/*'
+    exclude:
+      - 'pipelines/*'
+      - 'test/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-uat-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'host'
+      stage: uat
+      dependentProjects:
+            - host
+            - patient
+            - order
+
+ - template: ../shared/stage-test-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      projectPath: 'host'
+      stage: 'uat'
+     
+
+ - template: ../shared/stage-deploy-app.yml
+   parameters :
+        serviceConnection: 'no-iris-uat-sc'
+        agentName: 'no-iris-uat-pool'
+        resourceGroupName: 'no-iris-web-uat-sc-rg'
+        environmentName: 'no-iris-uat-sc-host-01'
+        stage: 'uat'
+        sourceSlotName: 'staging'
+        destSlotName: 'production'
+        moduleName: 'host'
+        notifyUsers: 'pnaik@nowoptics.com'
+        applicationSettings: |
+            [
+              {
+                "name": "APPINSIGHTS_INSTRUMENTATIONKEY",
+                "value": "$(appinsights_instrumentationkey)",
+                "slotSetting": false
+              },
+              {
+                "name": "APPLICATIONINSIGHTS_CONNECTION_STRING",
+                "value": "$(applicationinsights_connection_string)",
+                "slotSetting": false
+              },
+              {
+                "name": "ApplicationInsightsAgent_EXTENSION_VERSION",
+                "value": "$(applicationinsightsagent_extension_version)",
+                "slotSetting": false
+              },
+              {
+                "name": "NEXT_PUBLIC_APP_HOME",
+                "value": "$(next_public_app_home)",
+                "slotSetting": false
+              },
+              {
+                "name": "NEXT_PUBLIC_APP_HOST",
+                "value": "$(next_public_app_host)",
+                "slotSetting": false
+              },
+              {
+                "name": "NEXTAUTH_URL",
+                "value": "$(nextauth_url)",
+                "slotSetting": false
+              },
+              {
+                "name": "WEBSITE_ENABLE_SYNC_UPDATE_SITE",
+                "value": "true",
+                "slotSetting": false
+              },
+              {
+                "name": "WEBSITE_NODE_DEFAULT_VERSION",
+                "value": "$(website_node_default_version)",
+                "slotSetting": false
+              },
+              {
+                "name": "XDT_MicrosoftApplicationInsights_Mode",
+                "value": "default",
+                "slotSetting": false
+              },
+              {
+                "name": "XDT_MicrosoftApplicationInsights_NodeJS",
+                "value": "1",
+                "slotSetting": false
+              }
+            ]    

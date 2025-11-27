@@ -1,0 +1,32 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.nearByStoresWrapper {
+  @include iris_container;
+  margin-top: 60px;
+  background-color: $primary-bg;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  .nearbyHeading {
+    margin-bottom: 25px;
+    h2 {
+      @include fontFSWH($secondary-font, 24px, 600, 28.8px);
+      text-transform: capitalize;
+      text-align: center;
+    }
+  }
+  .nearByStoreWrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    .cardItem {
+      display: flex;
+    }
+    .cardItem > * {
+      flex: 1;
+    }
+    @media (max-width: $medium) {
+      grid-template-columns: repeat(1, minmax(300px, 1fr));
+    }
+  }
+}

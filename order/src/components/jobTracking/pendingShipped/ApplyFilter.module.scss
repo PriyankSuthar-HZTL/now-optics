@@ -1,0 +1,48 @@
+@import "../../../../../assets/styles/_mixin.scss";
+@import "../../../../../assets/styles/_variables.scss";
+
+.filterWrapper {
+  border: 2px solid $grey;
+  border-radius: 10px;
+  padding: 20px 20px 0 20px;
+  margin-bottom: 8px;
+
+  .filterHeading {
+    @include fontFSWH($secondary-font, 28px, 500, 34px);
+    color: $secondary-color;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 22px, 500, 28px);
+    }
+  }
+
+  .formGroup {
+    display: flex;
+    gap: 20px;
+    height: 110px;
+    flex-wrap: wrap;
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      margin-top: 20px;
+      margin-bottom: 5px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .headerRight {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      .searchBtn {
+        @include primary_button;
+      }
+      .resetBtn {
+        @include tertiary_button;
+      }
+    }
+  }
+}

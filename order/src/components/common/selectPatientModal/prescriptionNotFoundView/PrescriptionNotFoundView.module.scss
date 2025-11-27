@@ -1,0 +1,68 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.selectPatientModalContainer {
+  background-color: $white;
+  padding: 30px 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  outline: none;
+  max-width: 600px;
+  width: 100%;
+
+  .crossIcon {
+    position: absolute;
+    cursor: pointer;
+    top: 28px;
+    right: 20px;
+  }
+
+  .heading {
+    display: block;
+    @include fontFSWH($primary-font, 26px, 400, 30px);
+    color: $black;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 24px, 400, 28px);
+    }
+
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+    }
+  }
+
+  .buttonsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    margin-top: 40px;
+
+    .continueButton {
+      cursor: pointer;
+      @include secondary_button;
+      padding: 14px 25px;
+      margin: 0;
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+    }
+
+    .addButton {
+      cursor: pointer;
+      @include primary_button;
+      padding: 14px 25px;
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+    }
+  }
+
+  .bottomButton {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    column-gap: 5px;
+    @include fontFSWH($primary-font, 15px, 300, 19px);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}

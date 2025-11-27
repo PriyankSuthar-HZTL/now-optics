@@ -1,0 +1,98 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.eyeProtectionContainer {
+  margin-top: 30px;
+  .collapseArrow {
+    cursor: pointer;
+  }
+  .paginationWrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 18px;
+  }
+
+  .paginationItem {
+    border-radius: 0px;
+    margin: 0px 0px 0px 2px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 500, 17px);
+      min-width: 35px;
+      height: 35px;
+    }
+  }
+  .eyeProtectionBox {
+    padding: 20px;
+    background: $white;
+    border: 1px solid $grey;
+    border-radius: 10px;
+    height: fit-content;
+    box-sizing: border-box;
+
+    .headingWrapper {
+      display: flex;
+      justify-content: space-between;
+
+      .headingText {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+        }
+      }
+    }
+
+    .tablewrapper {
+      .tableRow {
+        .tableHeadContent {
+          padding: 18px 32px 7px 0px;
+        }
+
+        .tableRowContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $tertiary-text;
+          border-bottom: none;
+          padding: 10px 32px 10px 0px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .tableHeadText {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+      .eyeWeartable {
+        max-width: 300px;
+        width: 100%;
+        @media (max-width: $small) {
+          max-width: 100%;
+        }
+      }
+    }
+    .redeemClubWrapper {
+      display: flex;
+      justify-content: flex-end;
+      margin: 16px 0px 8px 0px;
+
+      .redeemText {
+        @include fontFSWH($primary-font, 14px, 400, 17px);
+        font-style: normal;
+        text-decoration-line: underline;
+        color: $tertiary-text;
+        cursor: pointer;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 15px);
+        }
+      }
+    }
+  }
+}

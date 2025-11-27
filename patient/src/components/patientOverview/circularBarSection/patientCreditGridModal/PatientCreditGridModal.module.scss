@@ -1,0 +1,66 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.patientCreditModalCOntainer {
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+  .modalContentWrapper {
+    max-height: 70vh;
+    height: 100%;
+    overflow-y: auto;
+    .topSection {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 25px;
+
+      @media (max-width: $extra-large) {
+        margin-top: 20px;
+      }
+      .availableCreditSection {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        .availableTextStyle {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+      .addNewCreditBtn {
+        @include primary_button;
+        cursor: pointer;
+      }
+    }
+    .noRecordFoundText {
+      padding: 15px;
+      margin-top: 15px;
+    }
+  }
+}

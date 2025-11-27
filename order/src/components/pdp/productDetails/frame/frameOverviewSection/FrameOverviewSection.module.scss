@@ -1,0 +1,119 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.overviewWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: 30px;
+  @media (max-width: $medium) {
+    padding: 0 24px;
+    row-gap: 24px;
+  }
+  @media (max-width: $small) {
+    row-gap: 16px;
+  }
+  .name {
+    @include fontFSWH($secondary-font, 28px, 500, 25px);
+    color: $primary-text;
+    display: block;
+    .model {
+      margin-top: 8px;
+      @include fontFSWH($primary-font, 12px, 400, 19px);
+    }
+    @media (max-width: $small) {
+      @include fontFSWH($secondary-font, 24px, 500, 25px);
+    }
+  }
+  .middleContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+  }
+  .priceTagContainer {
+    display: flex;
+    align-items: center;
+    column-gap: 11px;
+    .lineThroughPrice {
+      @include fontFSWH($primary-font, 21px, 500, 25px);
+      color: $tertiary-text;
+      text-decoration: line-through;
+    }
+    .price {
+      @include fontFSWH($primary-font, 21px, 500, 25px);
+      color: $black;
+    }
+  }
+  .highlightedTag {
+    display: flex;
+    column-gap: 8px;
+    .tagWrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 4px 12px;
+      background-color: color-mix(
+        in srgb,
+        var(--primary-color) 20%,
+        transparent
+      );
+      border-radius: 8px;
+      .tagText {
+        @include fontFSWH($primary-font, 12px, 500, 25px);
+        color: $primary-text;
+      }
+    }
+  }
+  .buttonSection {
+    .selectButtonsContainer {
+      display: flex;
+      align-items: center;
+      column-gap: 20px;
+    }
+
+    .disableForStockZero {
+      cursor: not-allowed !important;
+      pointer-events: unset !important;
+    }
+
+    .selectLenses {
+      @include secondary_button;
+      padding: 12px 18px;
+      column-gap: 12px;
+      height: 43px;
+      @include fontFSWH($primary-font, 14px, 600, 19px);
+      margin: 0;
+      svg > path {
+        fill: none;
+      }
+      &:hover svg > path {
+        fill: none;
+        stroke: $white;
+      }
+      &.disableForStockZero {
+        background-color: $primary-bg;
+        border: 1px solid $tertiary-text;
+        color: $tertiary-text;
+      }
+    }
+
+    .linkFrameOnly {
+      cursor: pointer;
+      color: $footer-gray;
+      @include fontFSWH($primary-font, 14px, 600, 19px);
+      padding: 0;
+      border: none !important;
+      background: none !important;
+    }
+  }
+  .outOfStockMessage {
+    @include fontFSWH($primary-font, 14px, 600, 19px);
+    color: $secondary-text;
+  }
+  .qtyStatusButton {
+    width: fit-content;
+    @include fontFSWH($primary-font, 14px, 600, 19px);
+    color: $secondary-text;
+    padding: 0;
+  }
+}

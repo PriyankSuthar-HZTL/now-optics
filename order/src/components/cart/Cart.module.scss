@@ -1,0 +1,198 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.cart {
+  background-color: $primary-bg;
+  .promoCartWrapper {
+    margin-top: 40px;
+  }
+  p {
+    margin: 0;
+  }
+
+  .cartContiner {
+    box-sizing: border-box;
+    @include iris_container;
+    padding: 20px 20px 50px 20px;
+
+    @media (max-width: $medium) {
+      padding: 20px;
+    }
+
+    .innerContainer {
+      display: flex;
+      align-items: flex-start;
+
+      @media (max-width: $medium) {
+        flex-direction: column;
+      }
+
+      .leftContainer {
+        width: 70%;
+
+        @media (max-width: $medium) {
+          width: 100%;
+        }
+      }
+
+      .rightContainer {
+        box-sizing: border-box;
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+        padding: 16px;
+
+        @media (max-width: $medium) {
+          width: 100%;
+          padding: 0;
+          margin-top: 20px;
+        }
+        @media (max-width: $small) {
+          margin-top: 20px;
+        }
+      }
+    }
+
+    .heading {
+      @include fontFSWH($primary-font, 26px, 400, 32px);
+      color: $black;
+      display: flex;
+      align-items: flex-end;
+      margin-bottom: 20px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 22px, 400, 26px);
+      }
+
+      @media (max-width: $medium) {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+      }
+
+      span {
+        margin-left: 30px;
+        @include fontFSWH($primary-font, 15px, 400, 20px);
+        color: $secondary-text;
+        text-decoration: underline;
+        cursor: pointer;
+
+        @media (max-width: $medium) {
+          @include fontFSWH($primary-font, 14px, 400, 18px);
+        }
+      }
+    }
+
+    .leftTopSection {
+      height: fit-content;
+    }
+
+    .dataContainer {
+      background-color: $white;
+      padding: 10px 16px;
+      width: 100%;
+      height: fit-content;
+      border-radius: 5px;
+      border: 1px solid $grey;
+    }
+
+    .shippingHeading {
+      @include fontFSWH($primary-font, 22px, 400, 26px);
+      margin-bottom: 10px;
+      color: $black;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 18px, 400, 22px);
+      }
+    }
+
+    .shippingDetail {
+      @include fontFSWH($primary-font, 15px, 400, 19px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+
+      color: $secondary-text;
+      display: flex;
+      align-items: center;
+      column-gap: 15px;
+      margin-top: 10px;
+    }
+
+    .summaryHeading {
+      @include fontFSWH($primary-font, 22px, 400, 26px);
+      color: $black;
+      margin-bottom: 30px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 18px, 400, 22px);
+      }
+    }
+
+    .orderPriceContainer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin: 12px 0;
+    }
+
+    .orderName {
+      display: flex;
+      align-items: center;
+      column-gap: 10px;
+    }
+
+    .price {
+      @include fontFSWH($primary-font, 18px, 400, 22px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 15px, 400, 19px);
+      }
+
+      color: $black;
+    }
+
+    .cnfBtn {
+      @include primary_button;
+      width: 100%;
+      margin: 20px 0 20px;
+    }
+
+    .cnfBtnDisabled {
+      cursor: not-allowed;
+      pointer-events: unset;
+    }
+
+    .recommendedSection {
+      padding: 20px 0px;
+      background-color: $white;
+
+      width: 100%;
+      margin: 40px 0;
+
+      @media (max-width: $medium) {
+        width: 100%;
+      }
+
+      .recommendedHeading {
+        @include fontFSWH($primary-font, 22px, 400, 26px);
+        color: $black;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 18px, 400, 22px);
+        }
+      }
+    }
+  }
+  .checkboxLabelText {
+    > span {
+      @include fontFSWH($secondary-font, 16px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}

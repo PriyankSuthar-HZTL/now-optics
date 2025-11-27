@@ -1,0 +1,229 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.findStore {
+  padding: 20px;
+  gap: 24px;
+  background: $white;
+  border-radius: 8px;
+
+  @media screen and (max-width: $medium) {
+    ::-webkit-scrollbar {
+      width: 2px;
+    }
+  }
+
+  .storecontainer {
+    overflow: auto;
+    gap: 24px;
+    padding-right: 20px;
+    padding-top: 2px;
+    padding-left: 2px;
+    padding-bottom: 5px;
+
+    &.noScroll {
+      padding-right: 2px;
+    }
+
+    @media screen and (max-width: 768px) {
+      padding-right: 20px;
+    }
+  }
+
+  .heading {
+    @include fontFSWH($secondary-font, 24px, 400, 33px);
+    letter-spacing: -0.03em !important;
+    color: $black;
+    padding-left: 1rem;
+  }
+
+  .search {
+    padding: 0px 16px;
+    height: 43px;
+    border-radius: 28px;
+
+    input {
+      @include fontFSWH($primary-font, 12px, 400, 18px);
+      letter-spacing: -0.03em !important;
+      color: $footer-gray;
+
+      &::placeholder {
+        @include fontFSWH($primary-font, 12px, 400, 18px);
+        letter-spacing: -0.03em !important;
+        color: $footer-gray;
+      }
+    }
+  }
+
+  .normalButton {
+    @include fontFSWH($primary-font, 12px, 600, 19px);
+    letter-spacing: 0.5px !important;
+    color: $primary-color;
+    text-transform: uppercase;
+    padding: 0;
+
+    &:hover {
+      background: none;
+    }
+
+    svg {
+      font-size: 18px;
+      margin-right: 0.25rem;
+    }
+  }
+
+  .centerBtn {
+    display: flex;
+    justify-content: center;
+  }
+
+  .loadMoreBtn {
+    @include tertiary_button;
+    width: fit-content;
+    padding: 0 !important;
+    background: none !important;
+    color: $secondary-color !important;
+    box-shadow: none !important;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+
+    svg {
+      width: 21px;
+      height: 21px;
+    }
+  }
+
+  .noStoreText {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    color: $footer-gray;
+  }
+
+  .toggleButtonWrapper {
+    width: 100%;
+    padding-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+
+    .toggleBtn {
+      border-color: $primary-color;
+      color: $primary-text;
+      padding: 10px;
+      width: 80px;
+      height: 40px;
+
+      &:hover {
+        color: $primary-color;
+        background-color: $secondary-text;
+        transition: all 0.5s ease;
+      }
+    }
+  }
+
+  .lookupSearch {
+    display: flex;
+
+    fieldset {
+      border-radius: 8px;
+      border-color: $primary-border;
+    }
+
+    input {
+      width: 65%;
+      padding: 8px 12px;
+      @include fontFSWH($primary-font, 14px, 400, 19px);
+      color: $black;
+    }
+
+    & .lookupBtn {
+      border: none !important;
+      color: $primary-color;
+      text-transform: uppercase;
+      width: fit-content;
+      @include fontFSWH($primary-font, 14px, 600, 19px);
+      padding: 0px;
+      background-color: white !important;
+    }
+
+    .width {
+      width: 100%;
+
+      >div {
+        height: 43px;
+        width: 167px;
+
+        @media screen and (max-width: $medium) {
+          width: fit-content;
+        }
+      }
+    }
+
+    .height {
+      width: auto;
+      justify-content: center;
+      align-items: center;
+      margin-top: 23px;
+      display: flex;
+      padding: 9px 20px 9px 0px;
+
+      @media screen and (max-width: $medium) {
+        width: fit-content;
+      }
+    }
+
+    .flexBox {
+      display: flex;
+      gap: 12px;
+
+      .inputLabel {
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+        color: $black;
+        margin: -4px 8px 4px;
+      }
+    }
+  }
+
+  .checkBoxWrapper {
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -4px;
+
+    @media screen and (max-width: $medium) {
+      width: 90%
+    }
+
+    .checkBoxController {
+      margin: 0px;
+    }
+
+    .checkBox {
+      padding: 0px;
+      color: $primary-text;
+    }
+
+    .checkBoxLabelText {
+      @include fontFSWH($primary-font, 14px, 400, 19px);
+      color: $primary-text;
+      margin-left: 10px;
+    }
+  }
+}
+
+.findStoreForSideBar {
+  padding: 0px;
+
+  .storecontainerForSideBar {
+    max-height: 75vh;
+  }
+
+  .storecontainerForSideBarFromAssociate {
+    max-height: 65vh;
+  }
+
+  .baMessage {
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    color: $red;
+  }
+}

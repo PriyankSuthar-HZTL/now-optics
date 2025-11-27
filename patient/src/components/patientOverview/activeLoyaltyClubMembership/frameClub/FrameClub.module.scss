@@ -1,0 +1,98 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.frameClubContainer {
+  .frameClubBox {
+    padding: 0 16px 16px 0;
+    background: $white;
+    height: fit-content;
+    box-sizing: border-box;
+
+    .detailsWrapper {
+      display: flex;
+      align-items: center;
+
+      .titleContent {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      .valueContent {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        margin-left: 15px;
+        color: $secondary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .tablewrapper {
+      text-wrap: nowrap;
+
+      .tableRow {
+        .tableHeadContent {
+          padding: 12px 12px 12px 0;
+        }
+
+        .tableRowContent {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $tertiary-text;
+          border-bottom: none;
+          padding: 12px 12px 5px 0px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .tableHeadText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+
+    .redeemClubWrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 16px 0px 8px 0px;
+
+      .transferClubBtn {
+        @include primary_button;
+        margin-right: 10px;
+        .transferIconWrapper {
+          margin-right: 8px;
+          display: flex;
+          align-items: center;
+        }
+      }
+
+      .redeemText {
+        @include fontFSWH($primary-font, 14px, 400, 16px);
+        text-decoration-line: underline;
+        color: $tertiary-text;
+        cursor: pointer;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 11px, 400, 13px);
+        }
+      }
+    }
+  }
+  ::-webkit-scrollbar {
+    height: 5px;
+  }
+  .tableContainerSection {
+    scrollbar-width: thin;
+  }
+}

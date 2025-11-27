@@ -1,0 +1,85 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.wrapper {
+  .modalTableSection {
+    margin-top: 10px;
+    position: relative;
+
+    .radioCheckBox {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+
+      .radioInput {
+        label > span {
+          color: $secondary-text;
+          @include fontFSWH($primary-font, 16px, 400, normal);
+          font-style: normal;
+          @include paddingTBLR(0px, 0px, 0px, 0px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, normal);
+          }
+
+          &:nth-child(1) {
+            @include marginTBLR(0px, 0px, 7px, 7px);
+          }
+        }
+      }
+    }
+    .textInputBox {
+      margin-top: 10px;
+    }
+    .excelButtonContainer {
+      display: flex;
+      justify-content: center;
+      position: absolute;
+      bottom: 10px;
+      left: 250px;
+      @media (max-width: $extra-large) {
+        bottom: 0;
+        left: 180px;
+      }
+    }
+    .exportExcelButton {
+      background: transparent;
+      border: none;
+      outline: none;
+      box-shadow: none;
+    }
+    .textInput {
+      max-width: 300px;
+      width: 100%;
+      margin: auto;
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding-top: 9px;
+        padding-bottom: 9px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+    .barcodeScanButton {
+      @include primary_button;
+      margin-left: 20px;
+      width: 120px;
+      justify-content: space-between;
+      cursor: pointer;
+
+      @media (max-width: $extra-large) {
+        width: 105px;
+      }
+    }
+  }
+}

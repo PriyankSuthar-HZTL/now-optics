@@ -1,0 +1,403 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.contactRxAddPrescription {
+  .divider {
+    color: $tertiary-text;
+    margin: 13px 0px;
+  }
+  .gap {
+    margin: 20px 0px;
+  }
+  .contactAddHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .headingTitle {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+  .rxWrapper {
+    max-height: 85vh;
+    overflow-y: auto;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    @media screen and (max-width: $large) {
+      max-height: 70vh;
+    }
+    @media screen and (max-width: $small) {
+      max-height: unset;
+      padding-right: 0px;
+    }
+  }
+  .rxTopSection {
+    display: flex;
+    gap: 10px;
+    @media (max-width: $small) {
+      flex-direction: column;
+    }
+
+    .rxTopSectionItem {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      max-width: 250px;
+      @media (max-width: $small) {
+        width: 100%;
+      }
+      .diagnosisCodeTextField {
+        & > div {
+          height: fit-content;
+          padding: 8px;
+        }
+      }
+      .rxTopSectionLabel {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+        @media (max-width: $small) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+        color: $tertiary-text;
+      }
+      .inputField {
+        border-radius: 10px;
+        border: 1px solid $tertiary-text;
+        background-color: $white;
+        height: 45px;
+        font-family: $primary-font;
+
+        @media (max-width: $extra-large) {
+          height: 36px;
+          font-size: 13px;
+        }
+        @media (max-width: $small) {
+          font-size: 16px;
+        }
+
+        & > input::placeholder {
+          color: $secondary-text;
+        }
+
+        color: $secondary-text;
+
+        & > fieldset {
+          border-color: transparent !important;
+        }
+      }
+      .inputError {
+        border: 1px solid $red;
+      }
+      .disabled {
+        background-color: $primary-border !important;
+      }
+    }
+  }
+
+  .contactAddBody {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-top: 10px;
+    @media (max-width: $large) {
+      grid-template-columns: 1fr;
+    }
+    .rxLeftRightEyeSection {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      .rightEyeSection,
+      .leftEyeSection {
+        border-radius: 10px;
+        border: 1px solid $tertiary-text;
+        padding: 10px;
+        .rxEye {
+          color: $secondary-text;
+          @include fontFSWH($primary-font, 16px, 500, 20px);
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 500, 17px);
+          }
+          @media screen and (max-width: $small) {
+            display: none;
+          }
+        }
+        .imageBrandContainer {
+          display: flex;
+          gap: 10px;
+          @media (max-width: $small) {
+            flex-direction: column;
+            align-items: center;
+          }
+          .mobileRxEye {
+            display: none;
+            @media (max-width: $small) {
+              display: flex;
+              align-items: center;
+              @include fontFSWH($primary-font, 13px, 500, 17px);
+              color: $secondary-text;
+              @media (max-width: $small) {
+                @include fontFSWH($primary-font, 16px, 400, 20px);
+              }
+            }
+          }
+          .brandName {
+            @include fontFSWH($primary-font, 20px, 400, 24px);
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+            }
+          }
+          .imageContainer {
+            height: auto;
+            width: 150px;
+            background-color: $primary-border;
+            text-align: center;
+          }
+          .brandContainer {
+            .rxEye {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 600, 17px);
+              }
+              color: $tertiary-text;
+            }
+            width: 50%;
+            @media (max-width: $small) {
+              width: 100%;
+            }
+            .autocomplete {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              width: 60%;
+              @media (max-width: $extra-large) {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 36px;
+              }
+              @media (max-width: $small) {
+                width: 100%;
+              }
+              & fieldset {
+                border-color: transparent !important;
+                height: 45px;
+              }
+              border-radius: 10px;
+              border: 1px solid $tertiary-text;
+              background-color: $white;
+              font-family: $primary-font;
+              & > input::placeholder {
+                color: $tertiary-text;
+              }
+              color: $tertiary-text;
+              input {
+                @include fontFSWH($primary-font, 16px, 400, 20px);
+                @media (max-width: $extra-large) {
+                  height: 36px;
+                  @include fontFSWH($primary-font, 13px, 400, 17px);
+                }
+                @media (max-width: $small) {
+                  @include fontFSWH($primary-font, 16px, 400, 20px);
+                }
+              }
+              & > div {
+                padding-top: 2px !important;
+                padding-bottom: 2px !important;
+              }
+            }
+            .autocompleteError {
+              border-radius: 10px;
+              border: 1px solid $red;
+            }
+          }
+        }
+        .rxContainer {
+          .rxTableContainer {
+            .contactRxTableRowHeading {
+              & > td {
+                padding: 16px 5px;
+              }
+              @media (max-width: $small) {
+                display: none;
+              }
+            }
+            .contactRxTableRow {
+              & > td {
+                border: none;
+                padding: 16px 5px;
+              }
+              @media (max-width: $small) {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                justify-content: center;
+                & > td {
+                  width: 100%;
+                  padding: 16px 0px;
+                }
+              }
+            }
+            .tableHeading {
+              display: flex;
+              align-items: center;
+              gap: 4px;
+
+              .headingTitle {
+                padding: 0;
+                margin: 0;
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+                color: $secondary-color;
+                @media (max-width: $small) {
+                  @include fontFSWH($primary-font, 16px, 400, 20px);
+                }
+              }
+            }
+            .tableWidth {
+              width: 127px;
+              .mobileHeading {
+                display: none;
+                @media (max-width: $small) {
+                  margin-bottom: 5px;
+                  display: flex;
+                  align-items: center;
+                  gap: 4px;
+
+                  .headingTitle {
+                    padding: 0;
+                    margin: 0;
+                    @include fontFSWH($primary-font, 13px, 400, 17px);
+                    color: $secondary-text;
+                    @media (max-width: $small) {
+                      @include fontFSWH($primary-font, 16px, 400, 20px);
+                    }
+                  }
+                }
+              }
+              .selectInput {
+                display: block;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .fullWidth {
+    grid-template-columns: 1fr;
+  }
+  .rxImageContainer {
+    & > div:first-child {
+      width: fit-content !important;
+      @media (max-width: $large) {
+        width: 100% !important;
+        padding: 30px 0px !important;
+      }
+    }
+  }
+  .btnContainer {
+    display: flex;
+    width: 100%;
+  }
+  .rxUploadSection {
+    display: flex;
+    width: 350px;
+    flex-direction: column;
+    align-items: flex-end;
+    @media (max-width: $medium) {
+      gap: 10px;
+    }
+    @media (max-width: $small) {
+      width: 100%;
+    }
+    .saveBtnContainer {
+      margin-left: auto;
+    }
+    & > div:first-child {
+      height: 65%;
+      @media (max-width: $large) {
+        height: 100%;
+      }
+      margin-bottom: 10px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .saveButton {
+      @include primary_button;
+      width: 100%;
+    }
+    .backButton {
+      @include tertiary_button;
+      width: fit-content;
+    }
+
+    .updateButton {
+      @include primary_button;
+      width: fit-content;
+      margin-top: 10px;
+    }
+  }
+}
+.moreInfoPopoverContainerContactRx {
+  margin-top: 20px;
+  box-shadow: unset;
+
+  .moreInfoPopover {
+    position: relative;
+    max-width: 500px;
+    background-color: $grey;
+    border-radius: 4px;
+    padding: 24px 20px;
+    @media (max-width: $small) {
+      padding: 14px 10px;
+    }
+    cursor: pointer;
+    z-index: 2;
+    .infoHeader {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .topTriangle {
+      position: fixed;
+      z-index: 1;
+      margin-top: -32px;
+      margin-left: 200px;
+      width: 0;
+      height: 0;
+      border-bottom: 10px solid $grey;
+      border-right: 10px solid transparent;
+      border-left: 10px solid transparent;
+    }
+
+    img {
+      position: absolute;
+      right: 20px;
+    }
+
+    .popoverTitle {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .popoverDescription {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+@import "../../../../../../assets/styles/mixin";
+@import "../../../../../../assets/styles/variables";
+
+.chatBotMessageContainer {
+  min-height: 250px;
+  max-height: 350px;
+  overflow-y: auto;
+  margin-top: 13px;
+  padding-right: 10px;
+  scroll-behavior: smooth;
+  @media only screen and (max-height: 500px) and (max-width: 1024px) and (orientation: landscape) {
+    min-height: 150px;
+    max-height: 50vh;
+  }
+  .senderTextContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 4px;
+    gap: 4px;
+    flex-direction: row-reverse;
+
+    .messageBubbleForSender {
+      background-color: white;
+      border-radius: 20px;
+      height: auto;
+      border: 1px solid $primary-border;
+      padding: 8px 14px;
+
+      .senderMessageText {
+        overflow-wrap: break-word;
+        word-break: break-word;
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+        color: $primary-text;
+      }
+    }
+  }
+
+  .avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .receiverTextContainer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 4px 0px;
+    gap: 4px;
+
+    .messageBubbleForReceiver {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border: 1px solid $primary-border;
+      background-color: $primary-bg;
+      border-radius: 20px;
+      max-width: 252px;
+      height: auto;
+      padding: 8px 14px;
+
+      .receiverMessageText {
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+        color: $primary-text;
+      }
+
+      .receiverLinkText {
+        @include fontFSWH($primary-font, 12px, 600, 19px);
+        color: $primary-text;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      .receiverBoldText {
+        @include fontFSWH($primary-font, 12px, 600, 19px);
+        color: $secondary-text;
+      }
+
+      .receiverList {
+        list-style: none;
+      }
+
+      .chatImage {
+        width: 80px;
+        height: 57px;
+        border-radius: 10px;
+        border: 1px solid $primary-border;
+        background-color: $primary-bg;
+      }
+      .orderHistoryContainer {
+        display: flex;
+        flex-direction: column;
+        margin-top: 16px;
+        .orderHistoryCard {
+          display: flex;
+          flex-direction: row;
+          gap: 16px;
+          align-items: center;
+          justify-content: center;
+          .orderHistoryImage {
+            width: 80px;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid $primary-border;
+            background-color: $primary-bg;
+          }
+          .orderHistoryDetails {
+            display: flex;
+            flex-direction: column;
+            .orderData {
+              @include fontFSWH($primary-font, 12px, 400, 19px);
+              color: $primary-text;
+              opacity: 0.5;
+            }
+          }
+        }
+      }
+
+      .divider {
+        width: 100%;
+        border-top: 1px solid $primary-border;
+        margin: 12px 0px;
+      }
+
+      .chatSmallButton {
+        @include secondary_button;
+        height: auto;
+        width: 49%;
+        text-transform: uppercase;
+        cursor: pointer;
+        padding: 5px 24px;
+        margin: 0px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 40px;
+        margin-bottom: 2px;
+        margin-right: 2px;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+          padding: 6px 20px;
+          border-radius: 40px;
+        }
+        .btnText {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+        }
+      }
+
+      .chatLargeButton {
+        @include secondary_button;
+        height: auto;
+        width: 100%;
+        text-transform: uppercase;
+        cursor: pointer;
+        padding: 5px 17px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 40px;
+        margin-bottom: 2px;
+        display: flex;
+        flex-direction: column;
+        margin: 0 0 5px;
+        @media (max-width: $extra-large) {
+          padding: 5px 17px;
+          border-radius: 40px;
+          margin: 0 0 5px;
+        }
+        .btnText {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+        }
+        .examTypeSubText {
+          @include fontFSWH($primary-font, 10px, 400, 19px);
+        }
+        .callIconConatiner {
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          .callIcon {
+            color: $primary-color;
+          }
+          .callIcon:hover {
+            color: $white;
+          }
+        }
+      }
+      .examBookingSuccessContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        .examBookingMessage {
+          @include fontFSWH($primary-font, 12px, 400, 19px);
+          color: $primary-text;
+        }
+        .examBookingDetail {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 6px;
+          .examBookingImage {
+            width: 18px;
+            height: 18px;
+            color: $primary-color;
+          }
+          .examBookingText {
+            @include fontFSWH($primary-font, 12px, 400, 19px);
+            color: $primary-text;
+          }
+        }
+      }
+
+      .specialAssistanceContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        .receiverMessageText {
+          @include fontFSWH($primary-font, 12px, 400, 19px);
+          color: $primary-text;
+        }
+      }
+
+      .rescheduleAppointmentContainer {
+        display: flex;
+        flex-direction: column;
+
+        .receiverMessageText {
+          @include fontFSWH($primary-font, 12px, 400, 19px);
+          color: $primary-text;
+          margin-bottom: 8px;
+        }
+      }
+
+      .examTypeContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .appointmentTimeSelectorContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .sessionClosedContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .sessionClosedActions {
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    }
+  }
+}

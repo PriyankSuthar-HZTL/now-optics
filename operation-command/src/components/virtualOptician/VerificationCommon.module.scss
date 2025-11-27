@@ -1,0 +1,137 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.mainBox {
+  .storeHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+
+    .headerRight {
+      .addButton {
+        @include primary_button;
+      }
+      .viewDeactivatedAppointmentTypesCheckBoxLabel {
+        .viewDeactivatedAppointmentTypesCheckBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        @include marginTBLR(0, 0, 0, 40px);
+      }
+      .viewDeactivatedAppointmentTypesCheckBox {
+        color: $tertiary-text;
+      }
+    }
+  }
+
+  .tableWrapper {
+    background-color: $white;
+    padding: 10px;
+    border: 1px solid $secondary-text;
+    border-radius: 5px;
+  }
+
+  .tabHeader {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    color: $secondary-text;
+    text-transform: none;
+  }
+
+  .actionWrapper {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+
+    > img {
+      cursor: pointer;
+    }
+  }
+
+  .tabHeader:first-letter {
+    text-transform: uppercase !important;
+  }
+
+  .tabBar {
+    background: $white;
+    border: 1px solid $grey;
+    border-radius: 10px;
+    padding: 10px 25px 25px 25px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+
+    @media (max-width: $extra-large) {
+      margin-top: 20px;
+      padding: 5px 20px 20px 20px;
+    }
+    .tabScroller {
+      height: 45px;
+    }
+    .scrollButton {
+      padding-top: 10px;
+    }
+
+    .tabItems {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      min-width: auto;
+      padding: 0;
+      margin: 5px 20px;
+
+      &:nth-child(1) {
+        margin-left: 0;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text;
+    }
+  }
+
+  .tableHeaderIcon {
+    cursor: pointer;
+  }
+
+  .active {
+    background-color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      height: 1px;
+    }
+  }
+
+  .tabPanel {
+    position: relative;
+
+    .tabItem {
+      padding: 10px 0px;
+
+      @media (max-width: $extra-large) {
+        padding: 0px;
+      }
+    }
+  }
+  .orderNumber {
+    cursor: pointer;
+    text-decoration: underline;
+  }
+}

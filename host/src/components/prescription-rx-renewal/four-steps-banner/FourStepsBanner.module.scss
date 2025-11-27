@@ -1,0 +1,103 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+.fourStepsContainer {
+  @include iris_container;
+  // NOTE: this color not in variables
+  background-color: #fef3e6;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 350px;
+  position: relative;
+  border-radius: 8px;
+  .desktopBanner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    .imageItem {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      .stepImage {
+        height: auto !important;
+      }
+      .stepText {
+        @include fontFSWH($primary-font, 18px, 500, 35px);
+        color: $secondary-text;
+      }
+    }
+  }
+  .mainCarousalContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    .mainCarousal {
+      width: 100%;
+      min-height: 225px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .carousalInner {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      .mobileBannerImage {
+        max-width: 200px;
+        border: none;
+        width: 40%;
+        height: auto;
+        animation: blurEffect 1s;
+      }
+      .act {
+        display: block;
+      }
+      .nonAct {
+        display: none;
+      }
+      @keyframes blurEffect {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    }
+  }
+  .dotContainer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: auto;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #ccc;
+    margin: 0 5px;
+  }
+
+  .active {
+    background-color: $secondary-text;
+  }
+}
+/* white downward triangle at top center */
+.fourStepsContainer::before {
+  content: "";
+  position: absolute;
+  top: 0; /* start at the top */
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 0;
+  height: 0;
+  border-left: 80px solid transparent;
+  border-right: 80px solid transparent;
+  border-top: 60px solid $white; /* white triangle pointing down */
+}

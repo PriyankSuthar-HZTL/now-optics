@@ -1,0 +1,139 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/variables";
+
+.formContainer {
+  flex: 1;
+  padding: 32px;
+
+  .sameShippingContainer {
+    position: absolute;
+    right: 80px;
+  }
+
+  .formHeader {
+    @include fontFSWH($primary-font, 20px, 400, 27px);
+    color: $black;
+    position: relative;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+
+    &::after {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 1px;
+      bottom: -4px;
+      left: -2px;
+      background-color: $secondary-text;
+    }
+  }
+
+  .formTabs {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 20px;
+    & > a {
+      cursor: pointer;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $tertiary-text;
+      margin-right: 30px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .activeTab {
+      color: $primary-text;
+    }
+  }
+
+  .formAddressInputs {
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 16px;
+    column-gap: 32px;
+
+    & > div:nth-child(1) {
+      grid-column: 1 / 3;
+    }
+
+    & > div:nth-child(2) {
+      grid-column: 1 / 3;
+    }
+  }
+
+  .addressFormFooter {
+    margin-top: 32px;
+  }
+
+  .checkBox {
+    justify-content: flex-start;
+    margin-top: 16px;
+    column-gap: 6px;
+  }
+
+  .updateButton {
+    @include primary_button;
+  }
+
+  .label {
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 12px, 400, 15px);
+    }
+  }
+
+  .formInputGridItem {
+    border: 1px solid $grey;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin-top: 8px;
+    height: 45px;
+
+    @media (max-width: $extra-large) {
+      height: 36px;
+      font-size: 12px;
+    }
+  }
+
+  .formFooter {
+    text-align: right;
+  }
+
+  .disabled {
+    background-color: $primary-border;
+  }
+}
+
+.errorContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 8px;
+
+  .addressValid {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    margin-left: 8px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 15px);
+    }
+  }
+
+  .addressInvalid {
+    @include fontFSWH($primary-font, 16px, 400, 18px);
+    margin-left: 8px;
+    color: $red;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 15px);
+    }
+  }
+}

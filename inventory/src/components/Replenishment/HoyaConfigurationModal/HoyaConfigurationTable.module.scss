@@ -1,0 +1,15 @@
+.tableContainer {
+  margin-top: 15px;
+
+  .noDataFoundText {
+    padding: 7.5px;
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+}

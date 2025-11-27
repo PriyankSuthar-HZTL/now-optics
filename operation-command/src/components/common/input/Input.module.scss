@@ -1,0 +1,33 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets/styles/fonts";
+
+.inputRoot {
+  & fieldset {
+    border: 1px solid $tertiary-text;
+    border-radius: 10px;
+  }
+  border-radius: 10px;
+  background-color: $white;
+  font-family: $primary-font;
+  & > input::placeholder {
+    color: $primary-border;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+  }
+  color: $secondary-text;
+  & > div {
+    height: 45px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+      height: 36px;
+    }
+  }
+}
+
+.disabledInput {
+  & > div {
+    background-color: $primary-border;
+    border-radius: 10px;
+  }
+}

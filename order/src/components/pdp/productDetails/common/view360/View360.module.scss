@@ -1,0 +1,131 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.fullView360Modal {
+  display: block;
+}
+
+.view360Modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.view360Container {
+  width: fit-content;
+  background-color: $white;
+  outline: none;
+
+  .crossIcon {
+    float: right;
+    margin: 24px;
+    cursor: pointer;
+  }
+
+  .fullCrossIcon {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    cursor: pointer;
+  }
+
+  .containerPreview {
+    .view360 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: $white;
+      -webkit-user-select: none;
+      -khtml-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      -o-user-select: none;
+      user-select: none;
+      overflow: hidden;
+      max-width: 90vh;
+      max-height: 45vh;
+
+      @media (max-width: 767px) {
+        img {
+          max-width: 50vh;
+        }
+      }
+    }
+
+    .isFullContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: $white;
+      -webkit-user-select: none;
+      -khtml-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      -o-user-select: none;
+      user-select: none;
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      @media (max-width: 767px) {
+        img {
+          max-width: 100vh;
+        }
+      }
+    }
+  }
+
+  svg {
+    fill: $black;
+    cursor: pointer;
+  }
+  svg:hover {
+    fill: $black;
+  }
+
+  .actions {
+    margin: auto;
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    div {
+      margin-right: 1rem;
+    }
+  }
+
+  .actionsFull {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    bottom: 0;
+    div {
+      margin-right: 1rem;
+    }
+  }
+
+  .icon-react360 {
+    height: 4em;
+    position: relative;
+    padding-top: 3em;
+  }
+
+  .leftIcon {
+    transform: rotate(180deg);
+  }
+}
+
+.imageContainer {
+  min-width: 1000px;
+  min-height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .rotatingImage {
+    position: unset;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+  }
+}

@@ -1,0 +1,52 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.insuranceGridContainer {
+  .pageHeadingSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .addNewPlanBtn {
+      @include primary_button;
+      cursor: pointer;
+    }
+    .selectInput {
+      @include fontFSWH($primary-font, 15px, 400, 18px);
+      border-radius: 10px;
+      border: 1px solid $secondary-text;
+      background-color: $white;
+      height: 36px;
+      color: $tertiary-text;
+      margin-right: 10px;
+
+      & > div:first-child {
+        display: flex;
+        align-items: center;
+      }
+      & > input::placeholder {
+        color: $secondary-text;
+      }
+      & > fieldset {
+        border-color: transparent !important;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+    }
+  }
+  .viewImageStyle {
+    cursor: pointer;
+  }
+  .delImageStyle {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+  .headerIcon {
+    cursor: pointer;
+  }
+  .actionWrapper {
+    display: flex;
+    justify-content: flex-start;
+  }
+}

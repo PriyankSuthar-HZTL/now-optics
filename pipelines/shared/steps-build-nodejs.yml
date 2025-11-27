@@ -1,0 +1,181 @@
+parameters:
+    - name: buildConfiguration
+      default: 'Release'
+    - name: projectPath
+      default: 'host'
+    - name: stage
+      default: ''
+    - name: nodeVersion
+      default: '16.x'
+
+steps:
+
+   - powershell: |
+       Get-ChildItem -Path Env:\ | Format-List
+     enabled: true
+
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'dev') }}
+    
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'uat') }}
+   
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'qa') }}
+
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'stg') }}
+   
+   - task: Npm@1
+     displayName: 'Building package for ${{ parameters.projectPath }}'
+     inputs:
+      command: 'custom'
+      workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+      customCommand: 'run build'
+     condition: ${{ eq(parameters.stage, 'prod') }}
+  
+   - task: CopyFiles@2
+     condition: succeeded()
+     inputs:
+      sourceFolder: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}/.next/standalone'
+      contents: |
+           **/*
+           !server.js
+      targetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+     displayName: 'Copy standalone into the ${{ parameters.projectPath }} folder'   
+
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}/.next/static'
+      Contents: '**/*'
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/.next/static'
+     displayName: 'Copy static into the .next folder'
+
+   - task: DownloadSecureFile@1
+     name: webconfigfile
+     displayName: 'Downloading web.config'
+     inputs:
+       secureFile: 'web.config'
+       retryCount: 3
+       
+   - task: DownloadSecureFile@1
+     name: appServer
+     displayName: 'Downloading appServer.js'
+     inputs:
+       secureFile: 'appServer.js'
+       retryCount: 3
+       
+   - task: DownloadSecureFile@1
+     name: DEVserverfile
+     displayName: 'Downloading server.js based on environment'
+     inputs:
+       secureFile: 'server-dev.js'
+       retryCount: 3
+     condition: ${{ eq(parameters.stage, 'dev') }}
+
+   - task: DownloadSecureFile@1
+     name: QAserverfile
+     displayName: 'Downloading server.js based on environment'
+     inputs:
+       secureFile: 'server-qa.js'
+       retryCount: 3
+     condition: ${{ eq(parameters.stage, 'qa') }}
+       
+   - task: DownloadSecureFile@1
+     name: UATserverfile
+     displayName: 'Downloading server.js based on environment'
+     inputs:
+       secureFile: 'server-uat.js'
+       retryCount: 3
+     condition: ${{ eq(parameters.stage, 'uat') }}
+
+   - task: DownloadSecureFile@1
+     name: STGserverfile
+     displayName: 'Downloading server.js based on environment'
+     inputs:
+       secureFile: 'server-stg.js'
+       retryCount: 3
+     condition: ${{ eq(parameters.stage, 'stg') }}
+
+   - task: DownloadSecureFile@1
+     name: PRODserverfile
+     displayName: 'Downloading server.js based on environment'
+     inputs:
+       secureFile: 'server-prod.js'
+       retryCount: 3
+     condition: ${{ eq(parameters.stage, 'prod') }}
+
+   - task: CmdLine@2
+     displayName: 'updating server.js file'
+     inputs:
+      script: ren $(Agent.TempDirectory)\server-dev.js  server.js
+     condition: ${{ eq(parameters.stage, 'dev') }}
+
+   - task: CmdLine@2
+     displayName: 'updating server.js file'
+     inputs:
+      script: ren $(Agent.TempDirectory)\server-qa.js  server.js
+     condition: ${{ eq(parameters.stage, 'qa') }}
+
+   - task: CmdLine@2
+     displayName: 'updating server.js file'
+     inputs:
+      script: ren $(Agent.TempDirectory)\server-uat.js  server.js
+     condition: ${{ eq(parameters.stage, 'uat') }}      
+
+   - task: CmdLine@2
+     displayName: 'updating server.js file'
+     inputs:
+      script: ren $(Agent.TempDirectory)\server-stg.js  server.js
+     condition: ${{ eq(parameters.stage, 'stg') }}
+
+   - task: CmdLine@2
+     displayName: 'updating server.js file'
+     inputs:
+      script: ren $(Agent.TempDirectory)\server-prod.js  server.js
+     condition: ${{ eq(parameters.stage, 'prod') }}
+     
+   - task: CopyFiles@2
+     inputs:
+      SourceFolder: '$(Agent.TempDirectory)'
+      Contents: |
+        server.js
+        web.config
+        appServer.js
+        
+      TargetFolder: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}/'
+      
+   - task: ArchiveFiles@2
+     displayName: 'Archive files to ${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+     inputs:
+        rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}'
+        includeRootFolder: false
+        archiveType: zip
+        archiveFile: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+        replaceExistingArchive: true
+
+   - task: PublishPipelineArtifact@1
+     inputs:
+      targetPath: '$(Build.ArtifactStagingDirectory)/${{ parameters.projectPath }}-${{ parameters.stage }}.zip'
+      artifact: '${{ parameters.projectPath }}-${{ parameters.stage }}'
+      publishLocation: 'pipeline'

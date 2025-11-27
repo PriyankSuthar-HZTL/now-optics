@@ -1,0 +1,69 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.innerContainer {
+  position: relative;
+  padding: 25px;
+  background-color: $white;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 100%;
+  border: none;
+  outline: none;
+  @media (max-width: $medium) {
+    width: 95%;
+    max-width: none;
+  }
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+
+  .textInput {
+    width: 100%;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    margin: 35px 0px;
+    div {
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $secondary-text;
+    }
+  }
+
+  .buttonWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    .applyButton {
+      @include primary_button;
+    }
+  }
+}

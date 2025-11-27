@@ -1,0 +1,20 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.pendingCartTableWrapper {
+  .tableRow {
+    border-left: 1px solid $primary-border !important;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .deleteButton {
+      @include primary_button;
+    }
+  }
+  .actionIconWrapper {
+    display: flex;
+    gap: 5px;
+  }
+}

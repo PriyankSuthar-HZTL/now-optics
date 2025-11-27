@@ -1,0 +1,6 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.closingTableWrapper {
+  @include iris_container;
+}

@@ -1,0 +1,39 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.userSetupMainContainer {
+  .userSetupContainerWrapper {
+    .userSetupHeadingSection {
+      padding: 22px;
+      .headingText {
+        @include fontFSWH($primary-font, 28px, 400, 38px);
+        font-style: normal;
+        color: $black;
+      }
+    }
+    .userSetupTableSection {
+      th:nth-child(1),
+      td:nth-child(1) {
+        width: 35%; /* Adjust the width value for the first column */
+      }
+      th:nth-child(2),
+      td:nth-child(2) {
+        width: 50%; /* Adjust the width value for the second column */
+      }
+      th:nth-child(3),
+      td:nth-child(3) {
+        width: 15%; /* Adjust the width value for the third column */
+      }
+    }
+    .statusText {
+      color: $primary-text;
+      @include fontFSWH($primary-font, 16px, 400, normal);
+      font-style: normal;
+      border: none;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+      }
+    }
+  }
+}

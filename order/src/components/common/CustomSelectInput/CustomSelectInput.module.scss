@@ -1,0 +1,91 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.customSchedulerSelectInputWrapper {
+  width: -webkit-fill-available;
+
+  .customSelectLabelWrapper {
+    .customSelectLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .customSelectField {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    color: $primary-text;
+    background: $white;
+    border-radius: 10px;
+    width: -webkit-fill-available;
+    outline: none;
+    border: 1px solid $tertiary-text;
+
+    fieldset {
+      display: none;
+    }
+
+    img {
+      right: 10px;
+      top: 19px;
+    }
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      border-radius: 8px;
+
+      img {
+        right: 8px;
+        top: 15px;
+      }
+    }
+  }
+
+  .errorBorder {
+    border: 1px solid red;
+  }
+
+  .customSelectoutlinedInput {
+    @include paddingTBLR(0px, 0px, 0px, 0px);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    max-height: 46px;
+
+    @media (max-width: $extra-large) {
+      margin-top: 4px;
+      margin-bottom: 4px;
+      max-height: 37px;
+
+      & div {
+        line-height: 17px;
+      }
+    }
+  }
+
+  .disabled {
+    background: $primary-border;
+  }
+
+  .customSelectField:disabled {
+    background-color: $primary-border;
+  }
+
+  .selectIconStyle {
+    margin-right: 18px;
+
+    @media (max-width: $extra-large) {
+      margin-right: 14px;
+    }
+  }
+}
+
+.menuItemListItem {
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+  color: $primary-text;
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

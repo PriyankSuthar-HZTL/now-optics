@@ -1,0 +1,187 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.doctorSchedulerTableWrapper {
+  background: $white;
+  padding-top: 30px;
+
+  @media (max-width: $extra-large) {
+    padding-top: 20px;
+  }
+
+  .alertsWraper {
+    .alertClass {
+      > div:nth-child(2) {
+        width: 100%;
+      }
+    }
+  }
+
+  .dateRangeWrapper {
+    @include marginTBLR(5px, 35px, 5px, 5px);
+
+    @media (max-width: $extra-large) {
+      margin-bottom: 20px;
+    }
+  }
+
+  .tableWrapper {
+    .colorBlack {
+      color: $primary-text;
+    }
+
+    .noDataFoundWrapper {
+      text-align: center;
+
+      p {
+        @include fontFSWH($secondary-font, 14px, 400, 16px);
+        color: $primary-text;
+      }
+    }
+
+    .doctorSchedulerTableHead {
+      @include paddingTBLR(12px, 12px, 10px, 10px);
+      @include fontFSWH($primary-font, 14px, 600, 16px);
+      background: white;
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 600, 14px);
+      }
+    }
+
+    .currentDateBackground {
+      background: $secondary-color;
+      color: $white;
+    }
+
+    .backGroundWhite {
+      background: $white;
+    }
+
+    .alignCenter {
+      text-align: center;
+    }
+  }
+
+  .doctorSchedulerEmptyRowContent {
+    text-align: center;
+  }
+
+  .displayNone {
+    display: none;
+    cursor: none;
+  }
+
+  .displayBlock {
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .doctorSchedulerRowContent {
+    position: relative;
+
+    .addShfitIconButton {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      transition-duration: 1s;
+      transition: opacity 0.3s;
+      opacity: 0;
+      padding: 0px;
+
+      &:hover {
+        opacity: 1;
+      }
+    }
+
+    text-align: center;
+
+    .text {
+      text-transform: uppercase;
+      @include fontFSWH($primary-font, 14px, 400, 16px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 12px, 400, 14px);
+      }
+    }
+
+    .subText {
+      text-transform: uppercase;
+      @include fontFSWH($primary-font, 13px, 400, 15px);
+      color: $tertiary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 11px, 400, 13px);
+      }
+    }
+
+    .employeeName {
+      text-transform: inherit;
+    }
+
+    .breakInfoWrapper {
+      @include displayFlex;
+      @include marginTBLR(5px, 0px, 0px, 0px);
+      align-items: flex-start;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      img {
+        @include marginTBLR(0px, 0px, 0px, 5px);
+      }
+    }
+  }
+
+  .clickable {
+    cursor: pointer;
+  }
+
+  .alignLeft {
+    text-align: start;
+  }
+}
+
+.cancelEditMenu {
+  div {
+    border: 1px solid $primary-border;
+    border-radius: 10px;
+    box-shadow: none;
+  }
+
+  div > ul {
+    padding: 10px;
+    width: 150px;
+    background: $white;
+
+    li {
+      padding: 10px 15px;
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+      }
+
+      span:nth-child(2) {
+        padding-top: 2px;
+      }
+
+      img {
+        margin-left: 15.2px;
+      }
+    }
+
+    li:hover {
+      color: $primary-text;
+    }
+
+    .changeStatusMenuItem {
+      @include displayFlex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+  }
+}

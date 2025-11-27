@@ -1,0 +1,2569 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="151" failures="21" errors="0" time="35.596">
+  <testsuite name="Demographic" errors="0" failures="1" skipped="0" timestamp="2023-08-25T14:33:49" time="7.975" tests="6">
+    <testcase classname="Demographic renders the component correctly" name="Demographic renders the component correctly" time="0.635">
+    </testcase>
+    <testcase classname="Demographic renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" name="Demographic renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" time="0.699">
+    </testcase>
+    <testcase classname="Demographic calls handlesort " name="Demographic calls handlesort " time="0.119">
+    </testcase>
+    <testcase classname="Demographic calls the delete action and open the modal" name="Demographic calls the delete action and open the modal" time="0.073">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;table-delete-button&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body
+  style=&quot;&quot;
+&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;orderCommunicationHeader MuiBox-root css-0&quot;
+    &gt;
+      &lt;div
+        class=&quot;headerLeft MuiBox-root css-0&quot;
+      &gt;
+        &lt;h3
+          class=&quot;MuiTypography-root MuiTypography-body1 iris_table_heading css-ahj2mt-MuiTypography-root&quot;
+        &gt;
+          Contact Information
+        &lt;/h3&gt;
+        &lt;button
+          class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium reloadButton css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+          tabindex=&quot;0&quot;
+          type=&quot;button&quot;
+        &gt;
+          &lt;span
+            class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+          /&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;headerRight MuiBox-root css-0&quot;
+      &gt;
+        &lt;label
+          class=&quot;MuiFormControlLabel-root MuiFormControlLabel-labelPlacementEnd checkboxContainer css-j204z7-MuiFormControlLabel-root&quot;
+        &gt;
+          &lt;span
+            class=&quot;MuiButtonBase-root MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium PrivateSwitchBase-root MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium checkboxStyle css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root&quot;
+          &gt;
+            &lt;input
+              aria-label=&quot;controlled&quot;
+              class=&quot;PrivateSwitchBase-input css-1m9pwf3&quot;
+              data-indeterminate=&quot;false&quot;
+              type=&quot;checkbox&quot;
+            /&gt;
+            &lt;svg
+              aria-hidden=&quot;true&quot;
+              class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-i4bv87-MuiSvgIcon-root&quot;
+              data-testid=&quot;CheckBoxOutlineBlankIcon&quot;
+              focusable=&quot;false&quot;
+              viewBox=&quot;0 0 24 24&quot;
+            &gt;
+              &lt;path
+                d=&quot;M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z&quot;
+              /&gt;
+            &lt;/svg&gt;
+            &lt;span
+              class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+            /&gt;
+          &lt;/span&gt;
+          &lt;span
+            class=&quot;MuiTypography-root MuiTypography-body1 MuiFormControlLabel-label css-ahj2mt-MuiTypography-root&quot;
+          &gt;
+            View Deactivated
+          &lt;/span&gt;
+        &lt;/label&gt;
+        &lt;div
+          class=&quot;MuiBox-root css-0&quot;
+        &gt;
+          &lt;button
+            class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium addButton css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+            tabindex=&quot;0&quot;
+            type=&quot;button&quot;
+          &gt;
+            Add
+            &lt;span
+              class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+            /&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div
+      class=&quot;MuiBox-root css-0&quot;
+    &gt;
+      &lt;div
+        class=&quot;iris_table&quot;
+        data-testid=&quot;basic-table&quot;
+        style=&quot;margin-top: 0px;&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiTableContainer-root css-6z79sv-MuiTableContainer-root&quot;
+        &gt;
+          &lt;table
+            class=&quot;MuiTable-root css-130xbax-MuiTable-root&quot;
+          &gt;
+            &lt;thead
+              class=&quot;MuiTableHead-root css-15wwp11-MuiTableHead-root&quot;
+            &gt;
+              &lt;tr
+                class=&quot;MuiTableRow-root MuiTableRow-head css-1q1u3t4-MuiTableRow-root&quot;
+              &gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;tableHeadText&quot;
+                    &gt;
+                      Communication Type
+                    &lt;/span&gt;
+                    &lt;div
+                      class=&quot;tableHeadIcons&quot;
+                    &gt;
+                      &lt;button
+                        class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                        data-testid=&quot;sort-click-CommunicationType&quot;
+                        tabindex=&quot;0&quot;
+                        type=&quot;button&quot;
+                      &gt;
+                        &lt;span
+                          class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                        /&gt;
+                      &lt;/button&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/th&gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;tableHeadText&quot;
+                    &gt;
+                      SMS Content
+                    &lt;/span&gt;
+                    &lt;div
+                      class=&quot;tableHeadIcons&quot;
+                    &gt;
+                      &lt;button
+                        class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                        data-testid=&quot;sort-click-SmsContent&quot;
+                        tabindex=&quot;0&quot;
+                        type=&quot;button&quot;
+                      &gt;
+                        &lt;span
+                          class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                        /&gt;
+                      &lt;/button&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/th&gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;tableHeadText&quot;
+                    &gt;
+                      SMS Variables
+                    &lt;/span&gt;
+                    &lt;div
+                      class=&quot;tableHeadIcons&quot;
+                    &gt;
+                      &lt;button
+                        class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                        data-testid=&quot;sort-click-SmsVariables&quot;
+                        tabindex=&quot;0&quot;
+                        type=&quot;button&quot;
+                      &gt;
+                        &lt;span
+                          class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                        /&gt;
+                      &lt;/button&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/th&gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;tableHeadText&quot;
+                    &gt;
+                      Action
+                    &lt;/span&gt;
+                  &lt;/div&gt;
+                &lt;/th&gt;
+              &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody
+              class=&quot;MuiTableBody-root css-apqrd9-MuiTableBody-root&quot;
+            &gt;
+              &lt;tr
+                class=&quot;MuiTableRow-root css-1q1u3t4-MuiTableRow-root&quot;
+              &gt;
+                &lt;td
+                  class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+                  colspan=&quot;13&quot;
+                &gt;
+                  &lt;p
+                    class=&quot;MuiTypography-root MuiTypography-body1 css-ahj2mt-MuiTypography-root&quot;
+                  &gt;
+                    No Record Found
+                  &lt;/p&gt;
+                &lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tbody&gt;
+          &lt;/table&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:109:15
+    at Object.getAllByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\demographic\test\Demographic.test.tsx:114:26)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="Demographic should render basic table and open the delete modal" name="Demographic should render basic table and open the delete modal" time="0.599">
+    </testcase>
+    <testcase classname="Demographic click on view deactive checkbox" name="Demographic click on view deactive checkbox" time="0.122">
+    </testcase>
+  </testsuite>
+  <testsuite name="Scheduling" errors="0" failures="1" skipped="0" timestamp="2023-08-25T14:33:49" time="8.019" tests="5">
+    <testcase classname="Scheduling renders the component correctly" name="Scheduling renders the component correctly" time="0.478">
+    </testcase>
+    <testcase classname="Scheduling renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" name="Scheduling renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" time="0.842">
+    </testcase>
+    <testcase classname="Scheduling calls handlesort " name="Scheduling calls handlesort " time="0.157">
+    </testcase>
+    <testcase classname="Scheduling should render basic table and open the delete modal" name="Scheduling should render basic table and open the delete modal" time="0.236">
+      <failure>TypeError: (0 , _patientCommunication.GetAppointmentType) is not a function
+    at fetchDropDownData (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\SchedulingModal.tsx:209:25)
+    at fetchDropDownData (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\SchedulingModal.tsx:414:5)
+    at commitHookEffectListMount (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:23150:26)
+    at commitPassiveMountOnFiber (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:24931:11)
+    at commitPassiveMountEffects_complete (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:24891:9)
+    at commitPassiveMountEffects_begin (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:24878:7)
+    at commitPassiveMountEffects (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:24866:3)
+    at flushPassiveEffectsImpl (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:27039:3)
+    at flushPassiveEffects (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:26984:14)
+    at commitRootImpl (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:26935:5)
+    at commitRoot (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at performSyncWorkOnRoot (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:26117:3)
+    at flushSyncCallbacks (D:\IRIS\Iris-UI\patient-communication\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at flushActQueue (D:\IRIS\Iris-UI\patient-communication\node_modules\react\cjs\react.development.js:2667:24)
+    at act (D:\IRIS\Iris-UI\patient-communication\node_modules\react\cjs\react.development.js:2582:11)
+    at Object.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\Scheduling.test.tsx:67:8)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;delete-confirm-modal&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body
+  style=&quot;&quot;
+&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;orderCommunicationHeader MuiBox-root css-0&quot;
+    &gt;
+      &lt;div
+        class=&quot;headerLeft MuiBox-root css-0&quot;
+      &gt;
+        &lt;h3
+          class=&quot;MuiTypography-root MuiTypography-body1 iris_table_heading css-ahj2mt-MuiTypography-root&quot;
+        &gt;
+          Scheduling Communications
+        &lt;/h3&gt;
+        &lt;button
+          class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium reloadButton css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+          tabindex=&quot;0&quot;
+          type=&quot;button&quot;
+        &gt;
+          &lt;span
+            class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+          /&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;headerRight MuiBox-root css-0&quot;
+      &gt;
+        &lt;label
+          class=&quot;MuiFormControlLabel-root MuiFormControlLabel-labelPlacementEnd checkboxContainer css-j204z7-MuiFormControlLabel-root&quot;
+        &gt;
+          &lt;span
+            class=&quot;MuiButtonBase-root MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium PrivateSwitchBase-root MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium MuiCheckbox-root MuiCheckbox-colorPrimary MuiCheckbox-sizeMedium checkboxStyle css-12wnr2w-MuiButtonBase-root-MuiCheckbox-root&quot;
+          &gt;
+            &lt;input
+              aria-label=&quot;controlled&quot;
+              class=&quot;PrivateSwitchBase-input css-1m9pwf3&quot;
+              data-indeterminate=&quot;false&quot;
+              type=&quot;checkbox&quot;
+            /&gt;
+            &lt;svg
+              aria-hidden=&quot;true&quot;
+              class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-i4bv87-MuiSvgIcon-root&quot;
+              data-testid=&quot;CheckBoxOutlineBlankIcon&quot;
+              focusable=&quot;false&quot;
+              viewBox=&quot;0 0 24 24&quot;
+            &gt;
+              &lt;path
+                d=&quot;M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z&quot;
+              /&gt;
+            &lt;/svg&gt;
+            &lt;span
+              class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+            /&gt;
+          &lt;/span&gt;
+          &lt;span
+            class=&quot;MuiTypography-root MuiTypography-body1 MuiFormControlLabel-label css-ahj2mt-MuiTypography-root&quot;
+          &gt;
+            View Deactivated
+          &lt;/span&gt;
+        &lt;/label&gt;
+        &lt;div
+          class=&quot;MuiBox-root css-0&quot;
+        &gt;
+          &lt;button
+            class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium addButton css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+            tabindex=&quot;0&quot;
+            type=&quot;button&quot;
+          &gt;
+            Add
+            &lt;span
+              class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+            /&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div
+      class=&quot;MuiBox-root css-0&quot;
+    &gt;
+      &lt;div
+        class=&quot;iris_table&quot;
+        data-testid=&quot;basic-table&quot;
+        style=&quot;margin-top: 0px;&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiTableContainer-root css-6z79sv-MuiTableContainer-root&quot;
+        &gt;
+          &lt;table
+            class=&quot;MuiTable-root css-130xbax-MuiTable-root&quot;
+          &gt;
+            &lt;thead
+              class=&quot;MuiTableHead-root css-15wwp11-MuiTableHead-root&quot;
+            &gt;
+              &lt;tr
+                class=&quot;MuiTableRow-root MuiTableRow-head css-1q1u3t4-MuiTableRow-root&quot;
+              &gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;tableHeadText&quot;
+                    &gt;
+                      Appoinment Status
+                    &lt;/span&gt;
+                    &lt;div
+                      class=&quot;tableHeadIcons&quot;
+                    &gt;
+                      &lt;button
+                        class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                        data-testid=&quot;sort-click-AppointmentStatus&quot;
+                        tabindex=&quot;0&quot;
+                        type=&quot;button&quot;
+                      &gt;
+                        &lt;span
+                          class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                        /&gt;
+                      &lt;/button&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/th&gt;
+                &lt;th
+                  class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                  scope=&quot;col&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;textIconWrapper&quot;
+                  &gt;
+                    &lt;span
+                      class...
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\Scheduling.test.tsx:98:26)
+    at runNextTicks (node:internal/process/task_queues:60:5)
+    at processTimers (node:internal/timers:509:9)</failure>
+    </testcase>
+    <testcase classname="Scheduling click on view deactive checkbox" name="Scheduling click on view deactive checkbox" time="0.192">
+    </testcase>
+  </testsuite>
+  <testsuite name="MultiSelect component" errors="0" failures="3" skipped="0" timestamp="2023-08-25T14:33:57" time="2.609" tests="4">
+    <testcase classname="MultiSelect component renders the component with options" name="MultiSelect component renders the component with options" time="0.157">
+      <failure>TypeError: expect(...).toHaveTextContent is not a function
+    at Object.toHaveTextContent (D:\IRIS\Iris-UI\patient-communication\src\components\common\multiselect\test\MultiSelect.test.tsx:29:26)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="MultiSelect component triggers the changeHandler when options are selected" name="MultiSelect component triggers the changeHandler when options are selected" time="0.372">
+    </testcase>
+    <testcase classname="MultiSelect component should render all the list items" name="MultiSelect component should render all the list items" time="0.031">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;list-of-multi-select&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;autoCompleteContainer&quot;
+    &gt;
+      &lt;p
+        data-testid=&quot;label&quot;
+      &gt;
+        Select Options
+         
+        &lt;span /&gt;
+      &lt;/p&gt;
+      &lt;div
+        class=&quot;MuiAutocomplete-root paddingForRoot MuiAutocomplete-hasPopupIcon css-1h51icj-MuiAutocomplete-root&quot;
+        data-testid=&quot;multi-select&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root textInput css-wb57ya-MuiFormControl-root-MuiTextField-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedEnd MuiAutocomplete-inputRoot css-154xyx0-MuiInputBase-root-MuiOutlinedInput-root&quot;
+          &gt;
+            &lt;input
+              aria-autocomplete=&quot;list&quot;
+              aria-expanded=&quot;false&quot;
+              aria-invalid=&quot;false&quot;
+              autocapitalize=&quot;none&quot;
+              autocomplete=&quot;off&quot;
+              class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputAdornedEnd MuiAutocomplete-input MuiAutocomplete-inputFocused css-nxo287-MuiInputBase-input-MuiOutlinedInput-input&quot;
+              id=&quot;multiSelect&quot;
+              placeholder=&quot;Select&quot;
+              role=&quot;combobox&quot;
+              spellcheck=&quot;false&quot;
+              type=&quot;text&quot;
+              value=&quot;&quot;
+            /&gt;
+            &lt;div
+              class=&quot;MuiAutocomplete-endAdornment css-1q60rmi-MuiAutocomplete-endAdornment&quot;
+            &gt;
+              &lt;button
+                aria-label=&quot;Open&quot;
+                class=&quot;MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-popupIndicator paddingForPopupIndicator css-qzbt6i-MuiButtonBase-root-MuiIconButton-root-MuiAutocomplete-popupIndicator&quot;
+                tabindex=&quot;-1&quot;
+                title=&quot;Open&quot;
+                type=&quot;button&quot;
+              &gt;
+                &lt;img
+                  alt=&quot;multi-select-icon&quot;
+                  src=&quot;&quot;
+                /&gt;
+                &lt;span
+                  class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                /&gt;
+              &lt;/button&gt;
+            &lt;/div&gt;
+            &lt;fieldset
+              aria-hidden=&quot;true&quot;
+              class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+            &gt;
+              &lt;legend
+                class=&quot;css-ihdtdm&quot;
+              &gt;
+                &lt;span
+                  class=&quot;notranslate&quot;
+                &gt;
+                  ​
+                &lt;/span&gt;
+              &lt;/legend&gt;
+            &lt;/fieldset&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:109:15
+    at Object.getAllByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\common\multiselect\test\MultiSelect.test.tsx:65:23)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="MultiSelect component should show selected options with the checked state" name="MultiSelect component should show selected options with the checked state" time="0.092">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;list-of-multi-select&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;autoCompleteContainer&quot;
+    &gt;
+      &lt;p
+        data-testid=&quot;label&quot;
+      &gt;
+        Select Options
+         
+        &lt;span /&gt;
+      &lt;/p&gt;
+      &lt;div
+        class=&quot;MuiAutocomplete-root paddingForRoot MuiAutocomplete-hasClearIcon MuiAutocomplete-hasPopupIcon css-1h51icj-MuiAutocomplete-root&quot;
+        data-testid=&quot;multi-select&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root textInput css-wb57ya-MuiFormControl-root-MuiTextField-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedStart MuiInputBase-adornedEnd MuiAutocomplete-inputRoot css-1gywuxd-MuiInputBase-root-MuiOutlinedInput-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-deletable MuiChip-deletableColorDefault MuiChip-filledDefault chips css-1mywu95-MuiButtonBase-root-MuiChip-root&quot;
+              data-tag-index=&quot;0&quot;
+              role=&quot;button&quot;
+              tabindex=&quot;-1&quot;
+            &gt;
+              &lt;span
+                class=&quot;MuiChip-label MuiChip-labelMedium css-6od3lo-MuiChip-label&quot;
+              &gt;
+                Option 1
+              &lt;/span&gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiChip-deleteIcon MuiChip-deleteIconMedium MuiChip-deleteIconColorDefault MuiChip-deleteIconFilledColorDefault css-i4bv87-MuiSvgIcon-root&quot;
+                data-testid=&quot;CancelIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z&quot;
+                /&gt;
+              &lt;/svg&gt;
+            &lt;/div&gt;
+            &lt;input
+              aria-autocomplete=&quot;list&quot;
+              aria-expanded=&quot;false&quot;
+              aria-invalid=&quot;false&quot;
+              autocapitalize=&quot;none&quot;
+              autocomplete=&quot;off&quot;
+              class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputAdornedStart MuiInputBase-inputAdornedEnd MuiAutocomplete-input MuiAutocomplete-inputFocused css-152mnda-MuiInputBase-input-MuiOutlinedInput-input&quot;
+              id=&quot;options&quot;
+              placeholder=&quot;&quot;
+              role=&quot;combobox&quot;
+              spellcheck=&quot;false&quot;
+              type=&quot;text&quot;
+              value=&quot;&quot;
+            /&gt;
+            &lt;div
+              class=&quot;MuiAutocomplete-endAdornment css-1q60rmi-MuiAutocomplete-endAdornment&quot;
+            &gt;
+              &lt;button
+                aria-label=&quot;Clear&quot;
+                class=&quot;MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-clearIndicator css-1glvl0p-MuiButtonBase-root-MuiIconButton-root-MuiAutocomplete-clearIndicator&quot;
+                tabindex=&quot;-1&quot;
+                title=&quot;Clear&quot;
+                type=&quot;button&quot;
+              &gt;
+                &lt;svg
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeSmall css-ptiqhd-MuiSvgIcon-root&quot;
+                  data-testid=&quot;CloseIcon&quot;
+                  focusable=&quot;false&quot;
+                  viewBox=&quot;0 0 24 24&quot;
+                &gt;
+                  &lt;path
+                    d=&quot;M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z&quot;
+                  /&gt;
+                &lt;/svg&gt;
+                &lt;span
+                  class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                /&gt;
+              &lt;/button&gt;
+              &lt;button
+                aria-label=&quot;Open&quot;
+                class=&quot;MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-popupIndicator paddingForPopupIndicator css-qzbt6i-MuiButtonBase-root-MuiIconButton-root-MuiAutocomplete-popupIndicator&quot;
+                tabindex=&quot;-1&quot;
+                title=&quot;Open&quot;
+                type=&quot;button&quot;
+              &gt;
+                &lt;img
+                  alt=&quot;multi-select-icon&quot;
+                  src=&quot;&quot;
+                /&gt;
+                &lt;span
+                  class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                /&gt;
+              &lt;/button&gt;
+            &lt;/div&gt;
+            &lt;fieldset
+              aria-hidden=&quot;true&quot;
+              class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+            &gt;
+              &lt;legend
+                class=&quot;css-ihdtdm&quot;
+              &gt;
+                &lt;span
+                  class=&quot;notranslate&quot;
+                &gt;
+                  ​
+                &lt;/span&gt;
+              &lt;/legend&gt;
+            &lt;/fieldset&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\common\multiselect\test\MultiSelect.test.tsx:81:27)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="BasicTextArea" errors="0" failures="1" skipped="0" timestamp="2023-08-25T14:34:00" time="1.988" tests="6">
+    <testcase classname="BasicTextArea renders without errors" name="BasicTextArea renders without errors" time="0.152">
+    </testcase>
+    <testcase classname="BasicTextArea displays the label correctly" name="BasicTextArea displays the label correctly" time="0.035">
+    </testcase>
+    <testcase classname="BasicTextArea calls the handler function when input value changes" name="BasicTextArea calls the handler function when input value changes" time="0.066">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: &quot;test&quot;
+Received: &quot;&quot;
+    at Object.toBe (D:\IRIS\Iris-UI\patient-communication\src\components\common\textarea\test\BasicTextArea.test.tsx:40:40)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="BasicTextArea applies the provided placeholder correctly" name="BasicTextArea applies the provided placeholder correctly" time="0.03">
+    </testcase>
+    <testcase classname="BasicTextArea applies the provided value correctly" name="BasicTextArea applies the provided value correctly" time="0.023">
+    </testcase>
+    <testcase classname="BasicTextArea displays the required indicator when required prop is true" name="BasicTextArea displays the required indicator when required prop is true" time="0.021">
+    </testcase>
+  </testsuite>
+  <testsuite name="AddOrder" errors="0" failures="2" skipped="0" timestamp="2023-08-25T14:33:49" time="13.758" tests="10">
+    <testcase classname="AddOrder renders the component correctly" name="AddOrder renders the component correctly" time="1.001">
+    </testcase>
+    <testcase classname="AddOrder handles checkbox changes correctly" name="AddOrder handles checkbox changes correctly" time="1.072">
+    </testcase>
+    <testcase classname="AddOrder Test dropdowns correctly" name="AddOrder Test dropdowns correctly" time="0.306">
+      <failure>Error: expect(received).toBeInTheDocument()
+
+received value must be an HTMLElement or an SVGElement.
+Received has value: null
+    at __EXTERNAL_MATCHER_TRAP__ (D:\IRIS\Iris-UI\patient-communication\node_modules\expect\build\index.js:325:30)
+    at Object.throwingMatcher [as toBeInTheDocument] (D:\IRIS\Iris-UI\patient-communication\node_modules\expect\build\index.js:326:15)
+    at Object.toBeInTheDocument (D:\IRIS\Iris-UI\patient-communication\src\components\orderCommunication\test\AddOrder.test.tsx:48:20)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="AddOrder Autocomplete Works perfectly" name="AddOrder Autocomplete Works perfectly" time="3.091">
+    </testcase>
+    <testcase classname="AddOrder handles the Is Day Cutt off time? checkbox" name="AddOrder handles the Is Day Cutt off time? checkbox" time="0.559">
+    </testcase>
+    <testcase classname="AddOrder handles the Delay Time? checkbox" name="AddOrder handles the Delay Time? checkbox" time="0.367">
+    </testcase>
+    <testcase classname="AddOrder handles the SAVE button click event" name="AddOrder handles the SAVE button click event" time="0.32">
+    </testcase>
+    <testcase classname="AddOrder calls handleClose when the close icon is clicked" name="AddOrder calls handleClose when the close icon is clicked" time="0.201">
+    </testcase>
+    <testcase classname="AddOrder changes the value of Order Status and Order Type dropdowns" name="AddOrder changes the value of Order Status and Order Type dropdowns" time="0.169">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: &quot;New Value&quot;
+Received: &quot;&quot;
+    at Object.toBe (D:\IRIS\Iris-UI\patient-communication\src\components\orderCommunication\test\AddOrder.test.tsx:126:39)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="AddOrder calls handleOnEdit when UPDATE button is clicked" name="AddOrder calls handleOnEdit when UPDATE button is clicked" time="0.224">
+    </testcase>
+  </testsuite>
+  <testsuite name="SchedulingModal" errors="0" failures="4" skipped="0" timestamp="2023-08-25T14:33:49" time="14.77" tests="14">
+    <testcase classname="SchedulingModal renders correctly with initial values" name="SchedulingModal renders correctly with initial values" time="0.892">
+    </testcase>
+    <testcase classname="SchedulingModal handles checkbox changes correctly" name="SchedulingModal handles checkbox changes correctly" time="0.793">
+    </testcase>
+    <testcase classname="SchedulingModal should close the modal when the close icon is clicked" name="SchedulingModal should close the modal when the close icon is clicked" time="0.288">
+    </testcase>
+    <testcase classname="SchedulingModal should render the SendReminderScheduling component when &apos;Is Reminder&apos; checkbox is checked" name="SchedulingModal should render the SendReminderScheduling component when &apos;Is Reminder&apos; checkbox is checked" time="0.252">
+    </testcase>
+    <testcase classname="SchedulingModal should render the SendSmsScheduling component when &apos;Send Sms&apos; checkbox is checked" name="SchedulingModal should render the SendSmsScheduling component when &apos;Send Sms&apos; checkbox is checked" time="0.354">
+    </testcase>
+    <testcase classname="SchedulingModal should render the SendEmailScheduling component when &apos;Send Email&apos; checkbox is checked" name="SchedulingModal should render the SendEmailScheduling component when &apos;Send Email&apos; checkbox is checked" time="0.288">
+    </testcase>
+    <testcase classname="SchedulingModal Autocomplete Works perfectly" name="SchedulingModal Autocomplete Works perfectly" time="1.959">
+    </testcase>
+    <testcase classname="SchedulingModal handles the SAVE button click event" name="SchedulingModal handles the SAVE button click event" time="0.261">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalled()
+
+Expected number of calls: &gt;= 1
+Received number of calls:    0
+    at Object.toHaveBeenCalled (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\SchedulingModal.test.tsx:231:31)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SchedulingModal calls handleClose when the close icon is clicked" name="SchedulingModal calls handleClose when the close icon is clicked" time="0.185">
+    </testcase>
+    <testcase classname="SchedulingModal Display the cuttoff component" name="SchedulingModal Display the cuttoff component" time="0.423">
+    </testcase>
+    <testcase classname="SchedulingModal Display the appstart component" name="SchedulingModal Display the appstart component" time="0.293">
+      <failure>TestingLibraryElementError: Unable to find a label with the text of: Based on Appointment Time?
+
+Ignored nodes: comments, script, style
+&lt;body
+  style=&quot;padding-right: 1024px; overflow: hidden;&quot;
+&gt;
+  &lt;div
+    aria-hidden=&quot;true&quot;
+  &gt;
+    &lt;div
+      class=&quot;MuiBox-root css-0&quot;
+      data-testid=&quot;add-myaccount-component&quot;
+    /&gt;
+  &lt;/div&gt;
+  &lt;div
+    aria-describedby=&quot;modal-modal-description&quot;
+    aria-labelledby=&quot;modal-modal-title&quot;
+    class=&quot;modalScroll MuiModal-root css-79ws1d-MuiModal-root&quot;
+    role=&quot;presentation&quot;
+  &gt;
+    &lt;div
+      aria-hidden=&quot;true&quot;
+      class=&quot;MuiBackdrop-root MuiModal-backdrop css-i9fmh8-MuiBackdrop-root-MuiModal-backdrop&quot;
+      style=&quot;opacity: 1; webkit-transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;&quot;
+    /&gt;
+    &lt;div
+      data-testid=&quot;sentinelStart&quot;
+      tabindex=&quot;0&quot;
+    /&gt;
+    &lt;div
+      class=&quot;modalRoot MuiBox-root css-0&quot;
+      tabindex=&quot;-1&quot;
+    &gt;
+      &lt;div
+        class=&quot;positionRelative MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;root border&quot;
+        &gt;
+          &lt;span&gt;
+            Add New
+          &lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;iconStyle&quot;
+          data-testid=&quot;add-order-component-close&quot;
+        &gt;
+          &lt;img
+            alt=&quot;cross-icon&quot;
+            data-nimg=&quot;1&quot;
+            decoding=&quot;async&quot;
+            height=&quot;12&quot;
+            src=&quot;&quot;
+            style=&quot;color: transparent;&quot;
+            width=&quot;12&quot;
+          /&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;modalInner MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 css-dkakg3-MuiGrid-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;root&quot;
+            &gt;
+              &lt;p&gt;
+                Appointment Status
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root css-1qp0kl8-MuiFormControl-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl selectBox css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root&quot;
+                &gt;
+                  &lt;div
+                    aria-expanded=&quot;false&quot;
+                    aria-haspopup=&quot;listbox&quot;
+                    class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                    role=&quot;button&quot;
+                    tabindex=&quot;0&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;selectStyle&quot;
+                    &gt;
+                      Select
+                    &lt;/span&gt;
+                  &lt;/div&gt;
+                  &lt;input
+                    aria-hidden=&quot;true&quot;
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiSelect-nativeInput css-yf8vq0-MuiSelect-nativeInput&quot;
+                    data-testid=&quot;Appointment Status&quot;
+                    tabindex=&quot;-1&quot;
+                    value=&quot;&quot;
+                  /&gt;
+                  &lt;svg
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiSelect-icon MuiSelect-iconOutlined css-hfutr2-MuiSvgIcon-root-MuiSelect-icon&quot;
+                    data-testid=&quot;ArrowDropDownIcon&quot;
+                    focusable=&quot;false&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                  &gt;
+                    &lt;path
+                      d=&quot;M7 10l5 5 5-5z&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;fieldset
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                  &gt;
+                    &lt;legend
+                      class=&quot;css-ihdtdm&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;notranslate&quot;
+                      &gt;
+                        ​
+                      &lt;/span&gt;
+                    &lt;/legend&gt;
+                  &lt;/fieldset&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;autoCompleteContainer&quot;
+            &gt;
+              &lt;p
+                data-testid=&quot;label&quot;
+              &gt;
+                Appointment Type
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiAutocomplete-root paddingForRoot MuiAutocomplete-hasPopupIcon css-1h51icj-MuiAutocomplete-root&quot;
+                data-testid=&quot;multi-select&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root textInput css-wb57ya-MuiFormControl-ro...
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at getAllByLabelText (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\queries\label-text.js:111:38)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByLabelText (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\SchedulingModal.test.tsx:266:30)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SchedulingModal Dropdown works properly" name="SchedulingModal Dropdown works properly" time="1.22">
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>Error: Unable to find an element by: [data-testid=&quot;Appointment Type&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body
+  style=&quot;padding-right: 1024px; overflow: hidden;&quot;
+&gt;
+  &lt;div
+    aria-hidden=&quot;true&quot;
+  &gt;
+    &lt;div
+      class=&quot;MuiBox-root css-0&quot;
+      data-testid=&quot;add-myaccount-component&quot;
+    /&gt;
+  &lt;/div&gt;
+  &lt;div
+    aria-describedby=&quot;modal-modal-description&quot;
+    aria-labelledby=&quot;modal-modal-title&quot;
+    class=&quot;modalScroll MuiModal-root css-79ws1d-MuiModal-root&quot;
+    role=&quot;presentation&quot;
+  &gt;
+    &lt;div
+      aria-hidden=&quot;true&quot;
+      class=&quot;MuiBackdrop-root MuiModal-backdrop css-i9fmh8-MuiBackdrop-root-MuiModal-backdrop&quot;
+      style=&quot;opacity: 1; webkit-transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;&quot;
+    /&gt;
+    &lt;div
+      data-testid=&quot;sentinelStart&quot;
+      tabindex=&quot;0&quot;
+    /&gt;
+    &lt;div
+      class=&quot;modalRoot MuiBox-root css-0&quot;
+      tabindex=&quot;-1&quot;
+    &gt;
+      &lt;div
+        class=&quot;positionRelative MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;root border&quot;
+        &gt;
+          &lt;span&gt;
+            Add New
+          &lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;iconStyle&quot;
+          data-testid=&quot;add-order-component-close&quot;
+        &gt;
+          &lt;img
+            alt=&quot;cross-icon&quot;
+            data-nimg=&quot;1&quot;
+            decoding=&quot;async&quot;
+            height=&quot;12&quot;
+            src=&quot;&quot;
+            style=&quot;color: transparent;&quot;
+            width=&quot;12&quot;
+          /&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;modalInner MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 css-dkakg3-MuiGrid-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;root&quot;
+            &gt;
+              &lt;p&gt;
+                Appointment Status
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root css-1qp0kl8-MuiFormControl-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl selectBox css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root&quot;
+                &gt;
+                  &lt;div
+                    aria-expanded=&quot;false&quot;
+                    aria-haspopup=&quot;listbox&quot;
+                    class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                    role=&quot;button&quot;
+                    tabindex=&quot;0&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;selectStyle&quot;
+                    &gt;
+                      Select
+                    &lt;/span&gt;
+                  &lt;/div&gt;
+                  &lt;input
+                    aria-hidden=&quot;true&quot;
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiSelect-nativeInput css-yf8vq0-MuiSelect-nativeInput&quot;
+                    data-testid=&quot;Appointment Status&quot;
+                    tabindex=&quot;-1&quot;
+                    value=&quot;&quot;
+                  /&gt;
+                  &lt;svg
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiSelect-icon MuiSelect-iconOutlined css-hfutr2-MuiSvgIcon-root-MuiSelect-icon&quot;
+                    data-testid=&quot;ArrowDropDownIcon&quot;
+                    focusable=&quot;false&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                  &gt;
+                    &lt;path
+                      d=&quot;M7 10l5 5 5-5z&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;fieldset
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                  &gt;
+                    &lt;legend
+                      class=&quot;css-ihdtdm&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;notranslate&quot;
+                      &gt;
+                        ​
+                      &lt;/span&gt;
+                    &lt;/legend&gt;
+                  &lt;/fieldset&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;autoCompleteContainer&quot;
+            &gt;
+              &lt;p
+                data-testid=&quot;label&quot;
+              &gt;
+                Appointment Type
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiAutocomplete-root paddingForRoot MuiAutocomplete-hasPopupIcon css-1h51icj-MuiAutocomplete-root&quot;
+                data-testid=&quot;multi-select&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root textInput css-wb57ya-MuiFormControl-ro...
+    at waitForWrapper (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\wait-for.js:160:27)
+    at Object.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\SchedulingModal.test.tsx:277:18)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SchedulingModal Dropdown Option Change" name="SchedulingModal Dropdown Option Change" time="1.145">
+      <failure>AxiosError: Network Error
+    at XMLHttpRequest.handleError (D:\IRIS\Iris-UI\patient-communication\node_modules\axios\lib\adapters\xhr.js:158:14)
+    at XMLHttpRequest.invokeTheCallbackFunction (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:131:3)
+    at Object.dispatchError (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:60:3)
+    at Request.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:525:35)
+    at ClientRequest.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:121:14)
+    at ClientRequest.emit (node:events:513:28)
+    at Socket.socketErrorListener (node:_http_client:502:9)
+    at Socket.emit (node:events:513:28)
+    at emitErrorNT (node:internal/streams/destroy:151:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</failure>
+      <failure>Error: Unable to find an element by: [data-testid=&quot;Appointment Type&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body
+  style=&quot;padding-right: 1024px; overflow: hidden;&quot;
+&gt;
+  &lt;div
+    aria-hidden=&quot;true&quot;
+  &gt;
+    &lt;div
+      class=&quot;MuiBox-root css-0&quot;
+      data-testid=&quot;add-myaccount-component&quot;
+    /&gt;
+  &lt;/div&gt;
+  &lt;div
+    aria-describedby=&quot;modal-modal-description&quot;
+    aria-labelledby=&quot;modal-modal-title&quot;
+    class=&quot;modalScroll MuiModal-root css-79ws1d-MuiModal-root&quot;
+    role=&quot;presentation&quot;
+  &gt;
+    &lt;div
+      aria-hidden=&quot;true&quot;
+      class=&quot;MuiBackdrop-root MuiModal-backdrop css-i9fmh8-MuiBackdrop-root-MuiModal-backdrop&quot;
+      style=&quot;opacity: 1; webkit-transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms; transition: opacity 225ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;&quot;
+    /&gt;
+    &lt;div
+      data-testid=&quot;sentinelStart&quot;
+      tabindex=&quot;0&quot;
+    /&gt;
+    &lt;div
+      class=&quot;modalRoot MuiBox-root css-0&quot;
+      tabindex=&quot;-1&quot;
+    &gt;
+      &lt;div
+        class=&quot;positionRelative MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;root border&quot;
+        &gt;
+          &lt;span&gt;
+            Add New
+          &lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;iconStyle&quot;
+          data-testid=&quot;add-order-component-close&quot;
+        &gt;
+          &lt;img
+            alt=&quot;cross-icon&quot;
+            data-nimg=&quot;1&quot;
+            decoding=&quot;async&quot;
+            height=&quot;12&quot;
+            src=&quot;&quot;
+            style=&quot;color: transparent;&quot;
+            width=&quot;12&quot;
+          /&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;modalInner MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 css-dkakg3-MuiGrid-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;root&quot;
+            &gt;
+              &lt;p&gt;
+                Appointment Status
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root css-1qp0kl8-MuiFormControl-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl selectBox css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root&quot;
+                &gt;
+                  &lt;div
+                    aria-expanded=&quot;false&quot;
+                    aria-haspopup=&quot;listbox&quot;
+                    class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                    role=&quot;button&quot;
+                    tabindex=&quot;0&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;selectStyle&quot;
+                    &gt;
+                      Select
+                    &lt;/span&gt;
+                  &lt;/div&gt;
+                  &lt;input
+                    aria-hidden=&quot;true&quot;
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiSelect-nativeInput css-yf8vq0-MuiSelect-nativeInput&quot;
+                    data-testid=&quot;Appointment Status&quot;
+                    tabindex=&quot;-1&quot;
+                    value=&quot;&quot;
+                  /&gt;
+                  &lt;svg
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiSelect-icon MuiSelect-iconOutlined css-hfutr2-MuiSvgIcon-root-MuiSelect-icon&quot;
+                    data-testid=&quot;ArrowDropDownIcon&quot;
+                    focusable=&quot;false&quot;
+                    viewBox=&quot;0 0 24 24&quot;
+                  &gt;
+                    &lt;path
+                      d=&quot;M7 10l5 5 5-5z&quot;
+                    /&gt;
+                  &lt;/svg&gt;
+                  &lt;fieldset
+                    aria-hidden=&quot;true&quot;
+                    class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                  &gt;
+                    &lt;legend
+                      class=&quot;css-ihdtdm&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;notranslate&quot;
+                      &gt;
+                        ​
+                      &lt;/span&gt;
+                    &lt;/legend&gt;
+                  &lt;/fieldset&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-6 css-1fyyp8j-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;autoCompleteContainer&quot;
+            &gt;
+              &lt;p
+                data-testid=&quot;label&quot;
+              &gt;
+                Appointment Type
+                 
+                &lt;span&gt;
+                  *
+                &lt;/span&gt;
+              &lt;/p&gt;
+              &lt;div
+                class=&quot;MuiAutocomplete-root paddingForRoot MuiAutocomplete-hasPopupIcon css-1h51icj-MuiAutocomplete-root&quot;
+                data-testid=&quot;multi-select&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root textInput css-wb57ya-MuiFormControl-ro...
+    at waitForWrapper (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\wait-for.js:160:27)
+    at Object.&lt;anonymous&gt; (D:\IRIS\Iris-UI\patient-communication\src\components\scheduling\test\SchedulingModal.test.tsx:287:18)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SchedulingModal Clicks on edit button" name="SchedulingModal Clicks on edit button" time="0.184">
+    </testcase>
+  </testsuite>
+  <testsuite name="SendSms" errors="0" failures="3" skipped="0" timestamp="2023-08-25T14:34:02" time="3.106" tests="5">
+    <testcase classname="SendSms renders without errors" name="SendSms renders without errors" time="0.299">
+    </testcase>
+    <testcase classname="SendSms all text area work fine" name="SendSms all text area work fine" time="0.134">
+    </testcase>
+    <testcase classname="SendSms handles change of SMS Content input" name="SendSms handles change of SMS Content input" time="0.138">
+      <failure>TestingLibraryElementError: Unable to find a label with the text of: SMS Content
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;MuiBox-root css-1ebprri&quot;
+    &gt;
+      &lt;div
+        class=&quot;root false&quot;
+      &gt;
+        &lt;span&gt;
+          SMS
+        &lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;root MuiBox-root css-0&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiBox-root css-0&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiGrid-root MuiGrid-container MuiGrid-direction-xs-column css-1vpwcmr-MuiGrid-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiGrid-root MuiGrid-item css-1gwbbpj-MuiGrid-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;root&quot;
+              &gt;
+                &lt;p
+                  class=&quot;labelStyle&quot;
+                &gt;
+                  SMS Content
+                   
+                  &lt;span
+                    data-testid=&quot;req&quot;
+                  &gt;
+                    *
+                  &lt;/span&gt;
+                &lt;/p&gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiTextField-root textInput css-1tjmygu-MuiFormControl-root-MuiTextField-root&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline css-dpjnhs-MuiInputBase-root-MuiOutlinedInput-root&quot;
+                  &gt;
+                    &lt;textarea
+                      aria-invalid=&quot;false&quot;
+                      class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMultiline css-1sqnrkk-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                      data-testid=&quot;smsContent&quot;
+                      id=&quot;smsContent&quot;
+                      name=&quot;smsContent&quot;
+                      placeholder=&quot;Hello &lt;&lt;1&gt;&gt;, Please access your account here &lt;&lt;2&gt;&gt;.&quot;
+                      rows=&quot;3&quot;
+                      style=&quot;height: 0px; overflow: hidden;&quot;
+                    /&gt;
+                    &lt;textarea
+                      aria-hidden=&quot;true&quot;
+                      class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMultiline css-1sqnrkk-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                      readonly=&quot;&quot;
+                      style=&quot;visibility: hidden; position: absolute; overflow: hidden; height: 0px; top: 0px; left: 0px; transform: translateZ(0); padding-top: 0px; padding-bottom: 0px; width: 100%;&quot;
+                      tabindex=&quot;-1&quot;
+                    /&gt;
+                    &lt;fieldset
+                      aria-hidden=&quot;true&quot;
+                      class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                    &gt;
+                      &lt;legend
+                        class=&quot;css-ihdtdm&quot;
+                      &gt;
+                        &lt;span
+                          class=&quot;notranslate&quot;
+                        &gt;
+                          ​
+                        &lt;/span&gt;
+                      &lt;/legend&gt;
+                    &lt;/fieldset&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;MuiGrid-root MuiGrid-item css-r4jj1p-MuiGrid-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;root&quot;
+              &gt;
+                &lt;p
+                  class=&quot;labelStyle&quot;
+                &gt;
+                  SMS Content (Partial)
+                   
+                  &lt;span
+                    data-testid=&quot;req&quot;
+                  &gt;
+                    *
+                  &lt;/span&gt;
+                &lt;/p&gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiTextField-root textInput css-90yaeb-MuiFormControl-root-MuiTextField-root&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline css-dpjnhs-MuiInputBase-root-MuiOutlinedInput-root&quot;
+                  &gt;
+                    &lt;textarea
+                      aria-invalid=&quot;false&quot;
+                      class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMultiline css-1sqnrkk-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                      data-testid=&quot;smsContentTwo&quot;
+                      id=&quot;smsContentTwo&quot;
+                      name=&quot;smsContentTwo&quot;
+                      placeholder=&quot;Hello &lt;&lt;1&gt;&gt;, Please access your account here &lt;&lt;2&gt;&gt;.&quot;
+                      rows=&quot;6&quot;
+                      style=&quot;height: 0px; overflow: hidden;&quot;
+                    /&gt;
+                    &lt;textarea
+                      aria-hidden=&quot;true&quot;
+                      class=&quot;MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputMultiline css-1sqnrkk-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                      readonly=&quot;&quot;
+                      style=&quot;visibility: hidden; position: absolute; overflow: hidden; height: 0px; top: 0px; left: 0px; transform: translateZ(0); padding-top: 0px; padding-bottom: 0px; width: 100%;&quot;
+                      tabindex=&quot;-1&quot;
+                    /&gt;
+                    &lt;fieldset
+                      aria-hidden=&quot;true&quot;
+                      class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                    &gt;
+                      &lt;legend
+                        class=&quot;css-ihdtdm&quot;
+                      &gt;
+                        &lt;span
+                          class=...
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at getAllByLabelText (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\queries\label-text.js:111:38)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByLabelText (D:\IRIS\Iris-UI\patient-communication\src\components\sendSms\test\SendSms.test.tsx:63:36)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SendSms handles change of SMS Variable" name="SendSms handles change of SMS Variable" time="0.867">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+Expected number of calls: 1
+Received number of calls: 0
+    at Object.toHaveBeenCalledTimes (D:\IRIS\Iris-UI\patient-communication\src\components\sendSms\test\SendSms.test.tsx:102:32)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="SendSms showBorder displays border" name="SendSms showBorder displays border" time="0.162">
+      <failure>TypeError: expect(...).toBeInTheDocument is not a function
+    at Object.toBeInTheDocument (D:\IRIS\Iris-UI\patient-communication\src\components\sendSms\test\SendSms.test.tsx:124:20)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="SendReminderScheduling" errors="0" failures="2" skipped="0" timestamp="2023-08-25T14:33:58" time="7.004" tests="5">
+    <testcase classname="SendReminderScheduling renders SendReminderScheduling component" name="SendReminderScheduling renders SendReminderScheduling component" time="0.44">
+    </testcase>
+    <testcase classname="SendReminderScheduling clicking on &apos;+&apos; button adds a new reminder item" name="SendReminderScheduling clicking on &apos;+&apos; button adds a new reminder item" time="0.163">
+    </testcase>
+    <testcase classname="SendReminderScheduling Should call setSchedulinReminder once on input change" name="SendReminderScheduling Should call setSchedulinReminder once on input change" time="0.262">
+      <failure>Error: Unable to fire a &quot;change&quot; event - please provide a DOM element.
+    at createEvent (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\events.js:27:11)
+    at Function.createEvent.&lt;computed&gt; [as change] (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\events.js:106:38)
+    at Function.fireEvent.&lt;computed&gt; [as change] (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\events.js:110:68)
+    at Function.fireEvent.&lt;computed&gt; [as change] (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\react\dist\fire-event.js:15:52)
+    at Object.change (D:\IRIS\Iris-UI\patient-communication\src\components\sendReminder\test\SendReminderScheduler.test.tsx:71:15)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SendReminderScheduling should increment total and totalReminder when the add button is clicked" name="SendReminderScheduling should increment total and totalReminder when the add button is clicked" time="0.35">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+Expected number of calls: 3
+Received number of calls: 0
+    at Object.toHaveBeenCalledTimes (D:\IRIS\Iris-UI\patient-communication\src\components\sendReminder\test\SendReminderScheduler.test.tsx:94:38)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SendReminderScheduling dropdown works correctly" name="SendReminderScheduling dropdown works correctly" time="0.107">
+    </testcase>
+  </testsuite>
+  <testsuite name="GetDemographicData" errors="0" failures="1" skipped="0" timestamp="2023-08-25T14:34:05" time="0.676" tests="17">
+    <testcase classname="GetDemographicData returns data without sorting when sortField and sortDecending are null" name="GetDemographicData returns data without sorting when sortField and sortDecending are null" time="0.006">
+    </testcase>
+    <testcase classname="GetDemographicData returns data with sorting when sortField and sortDecending are provided" name="GetDemographicData returns data with sorting when sortField and sortDecending are provided" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData returns data with sorting when sortField and sortDecending are null for scheduling" name="GetDemographicData returns data with sorting when sortField and sortDecending are null for scheduling" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData returns data with sorting when sortField and sortDecending are provided for scheduling" name="GetDemographicData returns data with sorting when sortField and sortDecending are provided for scheduling" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData returns data with sorting when sortField and sortDecending are null for order" name="GetDemographicData returns data with sorting when sortField and sortDecending are null for order" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData returns data with sorting when sortField and sortDecending are provided for order" name="GetDemographicData returns data with sorting when sortField and sortDecending are provided for order" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData should make a POST request with the correct URL, payload, and headers" name="GetDemographicData should make a POST request with the correct URL, payload, and headers" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData should make a POST request with the correct URL, payload, and headers" name="GetDemographicData should make a POST request with the correct URL, payload, and headers" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData should make a POST request with the correct URL, payload, and headers for Add Orders" name="GetDemographicData should make a POST request with the correct URL, payload, and headers for Add Orders" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData should make a PUT request with the correct URL, payload and headers for Update Demographics " name="GetDemographicData should make a PUT request with the correct URL, payload and headers for Update Demographics " time="0.002">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledTimes(expected)
+
+Expected number of calls: 1
+Received number of calls: 0
+    at Object.toHaveBeenCalledTimes (D:\IRIS\Iris-UI\patient-communication\src\service\test\patientCommunication.test.ts:270:24)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="GetDemographicData should make a DELETE request for Delete Demographics" name="GetDemographicData should make a DELETE request for Delete Demographics" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData should make a GET request for Get Demographics Data GetDemographicDataForEdit" name="GetDemographicData should make a GET request for Get Demographics Data GetDemographicDataForEdit" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData Should make a GET request for  GetSchedulerDataForEdit" name="GetDemographicData Should make a GET request for  GetSchedulerDataForEdit" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData should make a GET request for GetMyAccountDataForEdit" name="GetDemographicData should make a GET request for GetMyAccountDataForEdit" time="0">
+    </testcase>
+    <testcase classname="GetDemographicData Should make a PUT request for  UpdateSchedulerData" name="GetDemographicData Should make a PUT request for  UpdateSchedulerData" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData should make a PUT request for UpdateMyAccount" name="GetDemographicData should make a PUT request for UpdateMyAccount" time="0.001">
+    </testcase>
+    <testcase classname="GetDemographicData GetOrderDataForEdit" name="GetDemographicData GetOrderDataForEdit" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="BasicTable" errors="0" failures="2" skipped="0" timestamp="2023-08-25T14:34:04" time="5.424" tests="5">
+    <testcase classname="BasicTable renders table headers and rows correctly" name="BasicTable renders table headers and rows correctly" time="0.323">
+    </testcase>
+    <testcase classname="BasicTable renders table actions when showTableAction prop is true" name="BasicTable renders table actions when showTableAction prop is true" time="0.368">
+    </testcase>
+    <testcase classname="BasicTable clicks the button of sorting" name="BasicTable clicks the button of sorting" time="0.034">
+    </testcase>
+    <testcase classname="BasicTable clicks the button of edit" name="BasicTable clicks the button of edit" time="0.103">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;add-myaccount-component&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;iris_table&quot;
+      data-testid=&quot;basic-table&quot;
+      style=&quot;margin-top: 0px;&quot;
+    &gt;
+      &lt;div
+        class=&quot;MuiTableContainer-root css-6z79sv-MuiTableContainer-root&quot;
+      &gt;
+        &lt;table
+          class=&quot;MuiTable-root css-130xbax-MuiTable-root&quot;
+        &gt;
+          &lt;thead
+            class=&quot;MuiTableHead-root css-15wwp11-MuiTableHead-root&quot;
+          &gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-head css-1q1u3t4-MuiTableRow-root&quot;
+            &gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Name
+                  &lt;/span&gt;
+                  &lt;div
+                    class=&quot;tableHeadIcons&quot;
+                  &gt;
+                    &lt;button
+                      class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                      data-testid=&quot;sort-click-name&quot;
+                      tabindex=&quot;0&quot;
+                      type=&quot;button&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                      /&gt;
+                    &lt;/button&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Age
+                  &lt;/span&gt;
+                  &lt;div
+                    class=&quot;tableHeadIcons&quot;
+                  &gt;
+                    &lt;button
+                      class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                      data-testid=&quot;sort-click-age&quot;
+                      tabindex=&quot;0&quot;
+                      type=&quot;button&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                      /&gt;
+                    &lt;/button&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Action
+                  &lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody
+            class=&quot;MuiTableBody-root css-apqrd9-MuiTableBody-root&quot;
+          &gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-hover css-1q1u3t4-MuiTableRow-root&quot;
+              role=&quot;checkbox&quot;
+              tabindex=&quot;-1&quot;
+            &gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                Abhisek Mishra
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                24
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiBox-root css-k008qs&quot;
+                &gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-edit-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;edit icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-delete-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;delete icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                &lt;/div&gt;
+              &lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-hover css-1q1u3t4-MuiTableRow-root&quot;
+              role=&quot;checkbox&quot;
+              tabindex=&quot;-1&quot;
+            &gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                Abhiraj Mishra
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                22
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiBox-root css-k008qs&quot;
+                &gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-edit-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;edit icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-delete-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;delete icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                &lt;/div&gt;
+              &lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\common\table\test\BasicTable.test.tsx:83:28)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="BasicTable clicks the button of delete" name="BasicTable clicks the button of delete" time="0.09">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;delete-modal&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;iris_table&quot;
+      data-testid=&quot;basic-table&quot;
+      style=&quot;margin-top: 0px;&quot;
+    &gt;
+      &lt;div
+        class=&quot;MuiTableContainer-root css-6z79sv-MuiTableContainer-root&quot;
+      &gt;
+        &lt;table
+          class=&quot;MuiTable-root css-130xbax-MuiTable-root&quot;
+        &gt;
+          &lt;thead
+            class=&quot;MuiTableHead-root css-15wwp11-MuiTableHead-root&quot;
+          &gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-head css-1q1u3t4-MuiTableRow-root&quot;
+            &gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Name
+                  &lt;/span&gt;
+                  &lt;div
+                    class=&quot;tableHeadIcons&quot;
+                  &gt;
+                    &lt;button
+                      class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                      data-testid=&quot;sort-click-name&quot;
+                      tabindex=&quot;0&quot;
+                      type=&quot;button&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                      /&gt;
+                    &lt;/button&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Age
+                  &lt;/span&gt;
+                  &lt;div
+                    class=&quot;tableHeadIcons&quot;
+                  &gt;
+                    &lt;button
+                      class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                      data-testid=&quot;sort-click-age&quot;
+                      tabindex=&quot;0&quot;
+                      type=&quot;button&quot;
+                    &gt;
+                      &lt;span
+                        class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                      /&gt;
+                    &lt;/button&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+              &lt;th
+                class=&quot;MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root&quot;
+                scope=&quot;col&quot;
+              &gt;
+                &lt;div
+                  class=&quot;textIconWrapper&quot;
+                &gt;
+                  &lt;span
+                    class=&quot;tableHeadText&quot;
+                  &gt;
+                    Action
+                  &lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody
+            class=&quot;MuiTableBody-root css-apqrd9-MuiTableBody-root&quot;
+          &gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-hover css-1q1u3t4-MuiTableRow-root&quot;
+              role=&quot;checkbox&quot;
+              tabindex=&quot;-1&quot;
+            &gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                Abhisek Mishra
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                24
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiBox-root css-k008qs&quot;
+                &gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-edit-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;edit icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-delete-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;delete icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                &lt;/div&gt;
+              &lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr
+              class=&quot;MuiTableRow-root MuiTableRow-hover css-1q1u3t4-MuiTableRow-root&quot;
+              role=&quot;checkbox&quot;
+              tabindex=&quot;-1&quot;
+            &gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                Abhiraj Mishra
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                22
+              &lt;/td&gt;
+              &lt;td
+                class=&quot;MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiBox-root css-k008qs&quot;
+                &gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-edit-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;edit icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                  &lt;button
+                    class=&quot;MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-root MuiButton-text MuiButton-textPrimary MuiButton-sizeMedium MuiButton-textSizeMedium css-1e6y48t-MuiButtonBase-root-MuiButton-root&quot;
+                    data-testid=&quot;table-delete-button&quot;
+                    tabindex=&quot;0&quot;
+                    type=&quot;button&quot;
+                  &gt;
+                    &lt;img
+                      alt=&quot;delete icon&quot;
+                      data-nimg=&quot;1&quot;
+                      decoding=&quot;async&quot;
+                      height=&quot;20&quot;
+                      src=&quot;&quot;
+                      style=&quot;color: transparent;&quot;
+                      width=&quot;20&quot;
+                    /&gt;
+                    &lt;span
+                      class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+                    /&gt;
+                  &lt;/button&gt;
+                &lt;/div&gt;
+              &lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at D:\IRIS\Iris-UI\patient-communication\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByTestId (D:\IRIS\Iris-UI\patient-communication\src\components\common\table\test\BasicTable.test.tsx:98:28)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="SendEmailMyAccount" errors="0" failures="1" skipped="0" timestamp="2023-08-25T14:34:05" time="4.496" tests="4">
+    <testcase classname="SendEmailMyAccount Renders correctly" name="SendEmailMyAccount Renders correctly" time="0.007">
+    </testcase>
+    <testcase classname="SendEmailMyAccount displays input boxes for each brand" name="SendEmailMyAccount displays input boxes for each brand" time="0.16">
+    </testcase>
+    <testcase classname="SendEmailMyAccount updates the brandData state when all text field value changes" name="SendEmailMyAccount updates the brandData state when all text field value changes" time="0.038">
+      <failure>Error: expect(element).toHaveValue(new value)
+
+Expected the element to have value:
+  new value
+Received:
+
+    at Object.toHaveValue (D:\IRIS\Iris-UI\patient-communication\src\components\sendSms\test\SendEmailMyAccount.test.tsx:27:25)
+    at Promise.then.completed (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:300:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\utils.js:233:10)
+    at _callCircusTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:315:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:251:3)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:125:9)
+    at _runTestsForDescribeBlock (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:120:9)
+    at run (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\run.js:70:3)
+    at runAndTransformResultsToJestFormat (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\IRIS\Iris-UI\patient-communication\node_modules\jest-runner\build\testWorker.js:108:12)</failure>
+    </testcase>
+    <testcase classname="SendEmailMyAccount show the divider when showDivider is true" name="SendEmailMyAccount show the divider when showDivider is true" time="0.025">
+    </testcase>
+  </testsuite>
+  <testsuite name="OrderCommunication" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:06" time="5.177" tests="6">
+    <testcase classname="OrderCommunication renders the component correctly" name="OrderCommunication renders the component correctly" time="0.73">
+    </testcase>
+    <testcase classname="OrderCommunication opens AddOrder component when &apos;Add&apos; button is clicked" name="OrderCommunication opens AddOrder component when &apos;Add&apos; button is clicked" time="0.647">
+    </testcase>
+    <testcase classname="OrderCommunication closes AddOrder component when handleClose is called" name="OrderCommunication closes AddOrder component when handleClose is called" time="0.404">
+    </testcase>
+    <testcase classname="OrderCommunication calls handlesort " name="OrderCommunication calls handlesort " time="0.133">
+    </testcase>
+    <testcase classname="OrderCommunication should render basic table and open the delete modal" name="OrderCommunication should render basic table and open the delete modal" time="0.393">
+    </testcase>
+    <testcase classname="OrderCommunication click on view deactive checkbox" name="OrderCommunication click on view deactive checkbox" time="0.119">
+    </testcase>
+  </testsuite>
+  <testsuite name="AddMyAccountModal" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:06" time="6.613" tests="11">
+    <testcase classname="AddMyAccountModal renders correctly with initial values" name="AddMyAccountModal renders correctly with initial values" time="0.59">
+    </testcase>
+    <testcase classname="AddMyAccountModal handles checkbox changes correctly" name="AddMyAccountModal handles checkbox changes correctly" time="0.441">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleClose when closed" name="AddMyAccountModal calls handleClose when closed" time="0.233">
+    </testcase>
+    <testcase classname="AddMyAccountModal Test dropdowns correctly" name="AddMyAccountModal Test dropdowns correctly" time="0.179">
+    </testcase>
+    <testcase classname="AddMyAccountModal Autocomplete Works perfectly" name="AddMyAccountModal Autocomplete Works perfectly" time="1.612">
+    </testcase>
+    <testcase classname="AddMyAccountModal Autocomplete for store not working" name="AddMyAccountModal Autocomplete for store not working" time="0.643">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleOnSave when SAVE button is clicked" name="AddMyAccountModal calls handleOnSave when SAVE button is clicked" time="0.196">
+    </testcase>
+    <testcase classname="AddMyAccountModal handles Autocomplete onChange and onInputChange correctly" name="AddMyAccountModal handles Autocomplete onChange and onInputChange correctly" time="0.153">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleOnSave when SAVE button is clicked" name="AddMyAccountModal calls handleOnSave when SAVE button is clicked" time="0.172">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleOnSave when SAVE button is clicked" name="AddMyAccountModal calls handleOnSave when SAVE button is clicked" time="0.147">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls all data fetching functions when rendered" name="AddMyAccountModal calls all data fetching functions when rendered" time="0.112">
+    </testcase>
+  </testsuite>
+  <testsuite name="MyAccount" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:10" time="5.198" tests="5">
+    <testcase classname="MyAccount renders the component correctly" name="MyAccount renders the component correctly" time="0.762">
+    </testcase>
+    <testcase classname="MyAccount renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" name="MyAccount renders AddMyAccountModal when &apos;Add&apos; button is clicked and closes the modal" time="0.627">
+    </testcase>
+    <testcase classname="MyAccount calls handlesort " name="MyAccount calls handlesort " time="0.114">
+    </testcase>
+    <testcase classname="MyAccount should render basic table and open the delete modal" name="MyAccount should render basic table and open the delete modal" time="0.42">
+    </testcase>
+    <testcase classname="MyAccount click on view deactive checkbox" name="MyAccount click on view deactive checkbox" time="0.09">
+    </testcase>
+  </testsuite>
+  <testsuite name="AddMyAccountModal" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:10" time="7.583" tests="9">
+    <testcase classname="AddMyAccountModal renders correctly with initial values" name="AddMyAccountModal renders correctly with initial values" time="0.638">
+    </testcase>
+    <testcase classname="AddMyAccountModal handles checkbox changes correctly" name="AddMyAccountModal handles checkbox changes correctly" time="0.574">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleClose when closed" name="AddMyAccountModal calls handleClose when closed" time="0.196">
+    </testcase>
+    <testcase classname="AddMyAccountModal Test dropdowns correctly" name="AddMyAccountModal Test dropdowns correctly" time="0.445">
+    </testcase>
+    <testcase classname="AddMyAccountModal Autocomplete Works perfectly" name="AddMyAccountModal Autocomplete Works perfectly" time="1.382">
+    </testcase>
+    <testcase classname="AddMyAccountModal Autocomplete for store not working" name="AddMyAccountModal Autocomplete for store not working" time="0.548">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleOnSave when SAVE button is clicked" name="AddMyAccountModal calls handleOnSave when SAVE button is clicked" time="0.181">
+    </testcase>
+    <testcase classname="AddMyAccountModal calls handleOnSave when SAVE button is clicked" name="AddMyAccountModal calls handleOnSave when SAVE button is clicked" time="0.186">
+    </testcase>
+    <testcase classname="AddMyAccountModal handles Autocomplete onChange and onInputChange correctly" name="AddMyAccountModal handles Autocomplete onChange and onInputChange correctly" time="0.125">
+    </testcase>
+  </testsuite>
+  <testsuite name="AutocompleteComp" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:12" time="5.653" tests="3">
+    <testcase classname="AutocompleteComp renders AutocompleteComp correctly" name="AutocompleteComp renders AutocompleteComp correctly" time="0.17">
+    </testcase>
+    <testcase classname="AutocompleteComp calls handleChangeMultiselectDropDown on selecting options" name="AutocompleteComp calls handleChangeMultiselectDropDown on selecting options" time="0.451">
+    </testcase>
+    <testcase classname="AutocompleteComp calls handleStoreInputChange on input change" name="AutocompleteComp calls handleStoreInputChange on input change" time="0.184">
+    </testcase>
+  </testsuite>
+  <testsuite name="Dropdown" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:17" time="3.738" tests="7">
+    <testcase classname="Dropdown renders without errors" name="Dropdown renders without errors" time="0.172">
+    </testcase>
+    <testcase classname="Dropdown displays the label correctly" name="Dropdown displays the label correctly" time="0.023">
+    </testcase>
+    <testcase classname="Dropdown calls the change handler function when selecting an option" name="Dropdown calls the change handler function when selecting an option" time="0.025">
+    </testcase>
+    <testcase classname="Dropdown renders the first item as selected when value is empty" name="Dropdown renders the first item as selected when value is empty" time="0.022">
+    </testcase>
+    <testcase classname="Dropdown displays the label when showLabel prop is true" name="Dropdown displays the label when showLabel prop is true" time="0.013">
+    </testcase>
+    <testcase classname="Dropdown does not display the label when showLabel prop is false" name="Dropdown does not display the label when showLabel prop is false" time="0.016">
+    </testcase>
+    <testcase classname="Dropdown shows error message" name="Dropdown shows error message" time="0.018">
+    </testcase>
+  </testsuite>
+  <testsuite name="SendSmsMyAccount" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:18" time="2.471" tests="4">
+    <testcase classname="SendSmsMyAccount Renders correctly" name="SendSmsMyAccount Renders correctly" time="0.231">
+    </testcase>
+    <testcase classname="SendSmsMyAccount updates myAccountSendSms state when multiselect dropdown value changes" name="SendSmsMyAccount updates myAccountSendSms state when multiselect dropdown value changes" time="0.296">
+    </testcase>
+    <testcase classname="SendSmsMyAccount updates myAccountSendSms state when textarea value changes" name="SendSmsMyAccount updates myAccountSendSms state when textarea value changes" time="0.04">
+    </testcase>
+    <testcase classname="SendSmsMyAccount show the divider when showDivider is true" name="SendSmsMyAccount show the divider when showDivider is true" time="0.045">
+    </testcase>
+  </testsuite>
+  <testsuite name="PatientCommunicationContainer" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:14" time="6.712" tests="1">
+    <testcase classname="PatientCommunicationContainer renders correctly" name="PatientCommunicationContainer renders correctly" time="0.366">
+    </testcase>
+  </testsuite>
+  <testsuite name="InputBox" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:21" time="1.238" tests="7">
+    <testcase classname="InputBox renders without errors" name="InputBox renders without errors" time="0.064">
+    </testcase>
+    <testcase classname="InputBox displays the label correctly" name="InputBox displays the label correctly" time="0.014">
+    </testcase>
+    <testcase classname="InputBox calls the handler function when input value changes" name="InputBox calls the handler function when input value changes" time="0.042">
+    </testcase>
+    <testcase classname="InputBox applies the provided placeholder correctly" name="InputBox applies the provided placeholder correctly" time="0.007">
+    </testcase>
+    <testcase classname="InputBox applies the provided value correctly" name="InputBox applies the provided value correctly" time="0.006">
+    </testcase>
+    <testcase classname="InputBox displays the required indicator when required prop is true" name="InputBox displays the required indicator when required prop is true" time="0.012">
+    </testcase>
+    <testcase classname="InputBox display the error message when error prop is provided" name="InputBox display the error message when error prop is provided" time="0.017">
+    </testcase>
+  </testsuite>
+  <testsuite name="Daycuttoff" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:21" time="1.8" tests="3">
+    <testcase classname="Daycuttoff renders two dropdowns with correct options" name="Daycuttoff renders two dropdowns with correct options" time="0.235">
+    </testcase>
+    <testcase classname="Daycuttoff calls handleChangeTime correctly when selecting hours" name="Daycuttoff calls handleChangeTime correctly when selecting hours" time="0.064">
+    </testcase>
+    <testcase classname="Daycuttoff calls handleChangeTime correctly when selecting minutes" name="Daycuttoff calls handleChangeTime correctly when selecting minutes" time="0.056">
+    </testcase>
+  </testsuite>
+  <testsuite name="BasicTabs" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:21" time="1.429" tests="2">
+    <testcase classname="BasicTabs renders tabs correctly" name="BasicTabs renders tabs correctly" time="0.236">
+    </testcase>
+    <testcase classname="BasicTabs renders the correct tab content when clicked" name="BasicTabs renders the correct tab content when clicked" time="0.074">
+    </testcase>
+  </testsuite>
+  <testsuite name="SendEmail component" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:19" time="3.8" tests="5">
+    <testcase classname="SendEmail component renders the component" name="SendEmail component renders the component" time="0.184">
+    </testcase>
+    <testcase classname="SendEmail component displays input boxes for each brand" name="SendEmail component displays input boxes for each brand" time="0.047">
+    </testcase>
+    <testcase classname="SendEmail component calls setOrderData when email input changes" name="SendEmail component calls setOrderData when email input changes" time="0.062">
+    </testcase>
+    <testcase classname="SendEmail component calls setOrderData when brand input changes" name="SendEmail component calls setOrderData when brand input changes" time="0.052">
+    </testcase>
+    <testcase classname="SendEmail component showDivider shows border" name="SendEmail component showDivider shows border" time="0.046">
+    </testcase>
+  </testsuite>
+  <testsuite name="BasicCheckBox" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:22" time="1.223" tests="4">
+    <testcase classname="BasicCheckBox renders without error" name="BasicCheckBox renders without error" time="0.126">
+    </testcase>
+    <testcase classname="BasicCheckBox sets the checkbox as checked when checked prop is true" name="BasicCheckBox sets the checkbox as checked when checked prop is true" time="0.02">
+    </testcase>
+    <testcase classname="BasicCheckBox sets the checkbox as unchecked when checked prop is false" name="BasicCheckBox sets the checkbox as unchecked when checked prop is false" time="0.018">
+    </testcase>
+    <testcase classname="BasicCheckBox applies color and !important rule when color prop is provided" name="BasicCheckBox applies color and !important rule when color prop is provided" time="0.026">
+    </testcase>
+  </testsuite>
+  <testsuite name="Header" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:22" time="0.738" tests="2">
+    <testcase classname="Header renders without errors" name="Header renders without errors" time="0.017">
+    </testcase>
+    <testcase classname="Header displays the provided title correctly" name="Header displays the provided title correctly" time="0.005">
+    </testcase>
+  </testsuite>
+  <testsuite name="useAxiosLoader" errors="0" failures="0" skipped="0" timestamp="2023-08-25T14:34:23" time="0.637" tests="1">
+    <testcase classname="useAxiosLoader sets loading state to true during API request and false after response" name="useAxiosLoader sets loading state to true during API request and false after response" time="0.038">
+    </testcase>
+  </testsuite>
+</testsuites>

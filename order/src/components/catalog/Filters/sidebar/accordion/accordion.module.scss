@@ -1,0 +1,173 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/_mixin.scss";
+
+.accordionSummary {
+  position: relative !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+
+  @media (max-width: $small) {
+    padding-left: 0;
+  }
+}
+
+.accordionDetails {
+  padding: 0 !important;
+
+  .accordionFormGroup {
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+.accordionContent {
+  justify-content: space-between;
+  margin-right: 24px;
+  align-items: center;
+
+  .accordionTitle {
+    color: $black;
+    @include fontFSWH($primary-font, 14px, 500, 19px);
+  }
+
+  .clearBtn {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+    text-decoration: underline;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}
+
+.booleanFacet {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 0;
+  border-bottom: 1px solid $primary-border;
+  border-radius: 0px !important;
+
+  .booleanFacetTitle {
+    color: $black;
+    @include fontFSWH($primary-font, 14px, 500, 19px);
+  }
+
+  label {
+    margin: 0;
+  }
+}
+
+.labelChecked {
+  background-color: $primary-border;
+}
+
+.filterLabel,
+.sunglassLabel {
+  padding: 4px 8px;
+  border: 1px solid $tertiary-text;
+  border-radius: 16px;
+  margin: 4px;
+  @include fontFSWH($primary-font, 12px, 500, 19px);
+  display: flex;
+  justify-content: center;
+  min-width: 120px;
+  align-items: center;
+  text-transform: uppercase;
+}
+
+.limitedLetter {
+  width: 120px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: block;
+  text-align: center;
+}
+
+.shapeLabel {
+  border: 1px solid $primary-bg;
+  border-radius: 12px;
+  padding: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 4px;
+  @include fontFSWH($primary-font, 14px, 500, 19px);
+
+  img {
+    border-radius: 12px;
+    height: auto;
+  }
+
+  .shapeImageDiv {
+    display: flex;
+    margin-bottom: 5px;
+
+    .shapeImage {
+      height: 67px;
+      background-color: $primary-bg;
+    }
+  }
+}
+
+.accordionFormGroup > div {
+  &:nth-child(even) {
+    .shapeLabel {
+      @media (min-width: $small) {
+        margin-right: 0;
+      }
+    }
+  }
+
+  &:nth-child(odd) {
+    .shapeLabel {
+      @media (min-width: $small) {
+        margin-left: 0;
+      }
+    }
+  }
+}
+
+.sunglassLabel {
+  cursor: pointer;
+}
+
+.colorDiv {
+  width: 13.33px;
+  height: 13.33px;
+  border-radius: 50%;
+  display: flex;
+  margin-right: 4px;
+
+  .subColorDiv {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  }
+
+  .whiteColorDiv {
+    border: 0.5px solid $tertiary-text;
+  }
+}
+
+.jcl {
+  justify-content: space-between !important;
+}
+
+.hide {
+  display: none;
+}
+
+.radioGroupStyle {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.accordionBottomBorder {
+  border-bottom: 1px solid $primary-border;
+  border-radius: 0px !important;
+}

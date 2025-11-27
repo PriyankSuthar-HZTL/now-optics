@@ -1,0 +1,242 @@
+@import "../../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../../assets/styles/_mixin.scss";
+
+.newStoreFormWrapper {
+  border-top: 1px solid $tertiary-text;
+
+  .formGroup {
+    height: 100%;
+    margin-bottom: 20px;
+
+    .inputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding-top: 10px;
+      padding-bottom: 5px;
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .textInput {
+      margin: auto;
+
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        padding: 8.5px 14px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      label {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $tertiary-text;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+
+      fieldset {
+        border-radius: 10px;
+      }
+
+      p {
+        margin-left: 0;
+      }
+    }
+
+    .selectInput {
+      width: 100%;
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+
+    .selectInput > div {
+      padding: 8.5px 14px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .datePicker {
+      width: 100%;
+
+      fieldset {
+        border-radius: 10px;
+      }
+    }
+
+    .multipleSelectInput {
+      width: 100%;
+
+      fieldset {
+        border-radius: 10px;
+      }
+
+      input {
+        @media (max-width: $extra-large) {
+          padding: 0 0 0 10px;
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .TerminalContainer {
+      margin-top: 10px;
+      border-radius: 10px;
+      border: 1px solid $primary-border;
+      padding: 10px;
+
+      .TerminalHeading {
+        padding: 10px;
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        border-bottom: 1px solid $primary-border;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+    }
+  }
+
+  .formRowContainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 30px;
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+    }
+
+    .checkBox {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .formFieldContainer {
+      padding-top: 10px;
+      width: 100%;
+
+      .checkBoxLabel {
+        width: 100%;
+        justify-content: flex-end;
+        margin-left: 0;
+
+        .checkBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+
+      .locationPageUrl {
+        word-wrap: break-word;
+      }
+    }
+
+    .mobileNoContainer {
+      padding: 10px;
+      width: 60%;
+
+      & div {
+        margin: auto;
+      }
+
+      @media (max-width: 768px) {
+        max-width: 140px;
+      }
+    }
+
+    .countryCodeContainer {
+      padding: 10px;
+      width: 40%;
+
+      @media (max-width: 768px) {
+        max-width: 110px;
+      }
+    }
+  }
+
+  .VirtualOpticianContainer {
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid $primary-border;
+    padding: 10px;
+
+    .TerminalHeading {
+      padding: 10px;
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      border-bottom: 1px solid $primary-border;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .formFieldContainer {
+      width: 50%;
+
+      .checkBoxHeading {
+        display: flex;
+        justify-content: center;
+        width: 50%;
+        gap: 7%;
+        margin: 20px 0;
+      }
+
+      .checkBoxLabel {
+        width: 100%;
+        margin-left: 0;
+        justify-content: flex-end;
+        gap: 5%;
+
+        .checkBoxLabelText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+
+      .checkBoxLabel span:nth-of-type(3) {
+        width: 15%;
+      }
+
+      .locationPageUrl {
+        word-wrap: break-word;
+      }
+    }
+  }
+
+  .errorHelperText {
+    color: $red;
+  }
+
+  .updateButton {
+    margin-top: 20px;
+    @include primary_button;
+  }
+}
+
+.multiselectListItem {
+  @include fontFSWH($primary-font, 15px, 400, 19px);
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

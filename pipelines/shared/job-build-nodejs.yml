@@ -1,0 +1,43 @@
+parameters:
+    - name: buildConfiguration
+      default: 'Release'
+    - name: projectPath
+      default: 'host'
+    - name: dependentProjects
+      type: object
+      default:
+      - host
+    - name: stage
+      default: ''
+    - name: nodeVersion
+      default: '16.x'
+
+      
+
+jobs:
+  - job: 'build_job'
+    timeoutInMinutes: 120
+    displayName: 'Build Node Packages for ${{ parameters.projectPath }}'
+ 
+    steps: 
+        
+      - ${{ each value in parameters.dependentProjects }}: 
+        - template: steps-install-nodejs-linux.yml              
+          parameters:
+            nodeVersion: '${{ parameters.nodeVersion }}'
+            projectPath: '${{ value }}'
+           
+           
+
+      -  template: steps-build-nodejs.yml
+         parameters:
+          projectPath: '${{ parameters.projectPath }}'
+          buildConfiguration: '${{ parameters.buildConfiguration }}' 
+          stage: '${{ parameters.stage }}'
+          
+
+
+
+   
+
+      

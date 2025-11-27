@@ -1,0 +1,28 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.schSetupCustomFilterWrapper {
+  width: 100%;
+  display: flex;
+  padding-top: 5px;
+
+  .filterHeader {
+    color: $secondary-text;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    overflow: hidden;
+    height: 18px;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .schedulerSetupProcessBtn {
+    @include primary_button;
+  }
+  .schedulerSetupClearBtn {
+    @include tertiary_button;
+  }
+}

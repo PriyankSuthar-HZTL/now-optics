@@ -1,0 +1,103 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.modalContainer {
+  max-width: 600px;
+  background: $white;
+  border-radius: 5px;
+  padding: 20px;
+  @include iris_modal_container;
+
+  .iconStyle {
+    cursor: pointer;
+  }
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+  }
+
+  .lineStyle {
+    border: 1px solid $primary-border;
+  }
+
+  .alertSectionConatiner {
+    max-height: 70vh;
+    height: 100%;
+    overflow-y: auto;
+
+    .boxWrapper {
+      background: $white;
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+      box-sizing: border-box;
+      margin: 15px 0;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      .alertBody {
+        width: 95%;
+        display: flex;
+        align-items: center;
+      }
+      .toolTipWrapper {
+        width: 5%;
+        .toolTipBody {
+          margin-left: 10px;
+        }
+      }
+
+      .alertIconWrapper {
+        margin-right: 9px;
+      }
+
+      .alertTextWrapper {
+        .alertText {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 20px);
+          }
+        }
+
+        .alertLinkWrapper {
+          margin-top: 15px;
+
+          .alertLinkText {
+            margin-right: 30px;
+            @include fontFSWH($primary-font, 14px, 400, 17px);
+            font-style: normal;
+            text-decoration-line: underline;
+            color: $secondary-text;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+
+  .buttonWrapper {
+    display: flex;
+    justify-content: flex-end;
+    .button {
+      @include primary_button;
+      cursor: pointer;
+    }
+  }
+}

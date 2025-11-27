@@ -1,0 +1,138 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.patientActivitySectionContainer {
+  width: 50%;
+  margin: 30px 0 0 20px;
+
+  .patientActivityContainer {
+    height: fit-content;
+    padding: 25px;
+    box-sizing: border-box;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 24px, 400, 33px);
+      font-style: normal;
+      color: $black;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+      }
+    }
+
+    .appointmentWrapper {
+      padding: 15px;
+      margin-top: 20px;
+
+      .appointmentText {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      .appointmentDetails {
+        display: flex;
+        flex-direction: column;
+        margin-top: 8px;
+
+        .titleContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $secondary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .upcomingContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $secondary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .valueContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $secondary-text;
+          margin-left: 15px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .todayAppointmentWrapper {
+          margin: 15px 0px;
+        }
+      }
+    }
+
+    .intakeFormWrapper {
+      padding: 15px;
+      margin-top: 15px;
+
+      .intakeText {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+        font-style: normal;
+        color: $black;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      .intakeDetails {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 8px;
+
+        .titleContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $secondary-text;
+          margin-right: 10px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .valueContent {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+          font-style: normal;
+          text-decoration-line: underline;
+          color: $secondary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+    }
+
+    .visitedStoreWrapper {
+      padding: 15px;
+      margin-top: 15px;
+      .visitedDetails {
+        .titleContent {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          font-style: normal;
+          color: $black;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+
+        .valueContent {
+          @include fontFSWH($primary-font, 14px, 400, 17px);
+          font-style: normal;
+          color: $secondary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 11px, 400, 13px);
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.PromotionsWrapper {
+  .PromotionsContainer {
+    .tableContainer {
+      background: $white;
+      border-radius: 10px;
+      .PromotionsHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-bottom: 13px;
+        .headerLeft {
+          display: flex;
+          .PromotionsHeading {
+            @include fontFSWH($secondary-text, 28px, 400, 38px);
+          }
+        }
+        .headerRight {
+          .viewAllPlanLink {
+            margin-right: 24px;
+            cursor: pointer;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $black;
+            text-decoration: underline;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+
+            &:hover {
+              color: $primary-color;
+            }
+          }
+          .addButton {
+            @include primary_button;
+          }
+          .viewDeactivatedRecordsCheckBoxLabel {
+            .viewDeactivatedRecordsCheckBoxLabelText {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+              color: $black;
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 17px);
+              }
+            }
+            @include marginTBLR(0, 0, 0, 40px);
+          }
+          .viewDeactivatedRecordsCheckBox {
+            color: $tertiary-text;
+          }
+        }
+      }
+      .promotionsBody {
+        .tableActionButton {
+          min-width: 20px;
+        }
+        .promotionsTableTextIconWrapper {
+          display: flex;
+          flex-direction: row;
+          gap: 10px;
+
+          .promotionsTableHeadIcons {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+          }
+        }
+      }
+
+      .statusText {
+        color: $primary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        border: none;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+        }
+      }
+    }
+  }
+}
+
+#actionContainer {
+  padding: 0 0 0 5px;
+}
+
+.customSwitchStyle {
+  width: 60px;
+  height: 38px;
+  .MuiSwitch-switchBase {
+    top: -2px;
+  }
+}

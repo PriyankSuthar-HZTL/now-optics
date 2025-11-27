@@ -1,0 +1,50 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin";
+
+.selectExamContainer {
+  .heading {
+    @include fontFSWH($secondary-font, 26px, 400, 30px);
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($secondary-font, 22px, 400, 26px);
+    }
+    @media (max-width: $medium) {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+    }
+  }
+
+  .crossBtn {
+    cursor: pointer;
+  }
+
+  .hr {
+    margin: 10px 0px;
+    opacity: 0.5;
+  }
+
+  .continueButton {
+    @include primary_button;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+
+  .continueButtonDisabled {
+    cursor: not-allowed;
+    pointer-events: visible;
+  }
+
+  .selectExamTablewrapper {
+    max-height: 70vh;
+    height: 100%;
+    overflow-y: auto;
+    .firstBlockStyle {
+      border-left: 1px solid $primary-border;
+      .examCodeWrapper {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
+    }
+  }
+}

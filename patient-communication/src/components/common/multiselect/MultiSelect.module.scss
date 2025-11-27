@@ -1,0 +1,64 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.autoCompleteContainer {
+  width: 98%;
+
+  p {
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    margin-left: 2px;
+    margin-bottom: 5px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .chips {
+    border: 1px solid $tertiary-text;
+    border-radius: 5px;
+    @include fontFSWH($primary-font, 15px, 400, 19px);
+    color: $secondary-text;
+    background-color: $white;
+    margin-right: 5px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .textInput {
+    @include iris_input_style;
+  }
+
+  li {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .paddingForPopupIndicator {
+    transform: rotate(0deg) !important;
+  }
+}
+
+.paddingForRoot {
+  & > div > div {
+    padding: 6px !important;
+  }
+}
+
+.errorHelperText {
+  color: $red;
+  margin-left: 0px;
+}
+
+.multiselectListItem {
+  @include fontFSWH($primary-font, 15px, 400, 19px);
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

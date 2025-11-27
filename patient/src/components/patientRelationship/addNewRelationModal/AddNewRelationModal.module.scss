@@ -1,0 +1,54 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.addNewRelationModalContainer {
+  min-height: 300px;
+
+  .headingwrapper {
+    display: flex;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin: 0px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      text-align: center;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+    margin-top: 11px;
+  }
+
+  .modalContent {
+    @include marginTBLR(25px, 0px, 0px, 0px);
+  }
+
+  .modalContentWithForm {
+    max-height: 75vh;
+    height: 100%;
+    padding-right: 10px;
+    overflow-y: auto;
+    padding-bottom: 10px;
+    margin-top: 25px;
+  }
+}
+
+.addNewRelationModalContainerWithForm {
+  height: auto;
+  padding-bottom: 40px;
+  @media (max-width: $extra-large) {
+    padding-bottom: 30px;
+  }
+}

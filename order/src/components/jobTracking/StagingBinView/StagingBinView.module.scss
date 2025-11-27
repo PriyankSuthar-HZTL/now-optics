@@ -1,0 +1,73 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.stagingBinWrapper {
+  margin-bottom: 50px;
+  padding: 0px 80px;
+
+  .stagingBinContainer {
+    @include iris_container;
+    .tableContainer {
+      padding: 20px;
+      .warningContent {
+        display: flex;
+        gap: 5px;
+        flex-wrap: wrap;
+        .innerContent {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+      .stagingBinHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 13px;
+        align-items: center;
+        .headerLeft {
+          display: flex;
+          gap: 8px;
+          margin-bottom: 5px;
+          .headerLeftItemContent {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 135px;
+            height: 35px;
+            padding: 10px;
+            border: 1px solid $black;
+            border-radius: 10px;
+            .content {
+              display: flex;
+              width: 15px;
+              height: 15px;
+            }
+          }
+        }
+      }
+      .headerRight {
+        .addButton {
+          @include primary_button;
+        }
+        .removeButton {
+          margin-left: 10px;
+          @include tertiary_button;
+        }
+      }
+    }
+    .stagingBinBody {
+      .tableCell {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+      }
+    }
+  }
+}
+
+.mainContent {
+  display: flex;
+  gap: "5px";
+  margin-bottom: 2px;
+}

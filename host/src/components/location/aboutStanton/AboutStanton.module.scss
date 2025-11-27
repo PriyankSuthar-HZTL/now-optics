@@ -1,0 +1,149 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.aboutStantonWrapper {
+  @include iris_container;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 130px;
+  padding: 0 50px;
+  @media (max-width: $medium) {
+    grid-template-columns: 1fr;
+  }
+  margin-top: 100px;
+  .aboutFaqSection {
+    .about {
+      .title {
+        margin-bottom: 20px;
+        h1 {
+          @include fontFSWH($secondary-font, 24px, 600, 32px);
+          @media (max-width: $medium) {
+            @include fontFSWH($secondary-font, 18px, 600, 24px);
+          }
+        }
+      }
+      .des {
+        @include fontFSWH($primary-font, 14px, 400, 19px);
+      }
+    }
+    .faq {
+      margin-top: 50px;
+      .heading {
+        h2 {
+          @include fontFSWH($secondary-font, 24px, 600, 32px);
+          @media (max-width: $medium) {
+            @include fontFSWH($secondary-font, 18px, 600, 24px);
+          }
+        }
+      }
+      .faqsWrapper {
+        .faqItemWrapper {
+          margin: 20px 0px;
+          .question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            .addIcon {
+              cursor: pointer;
+            }
+            .questiontext {
+              @include fontFSWH($primary-font, 14px, 600, 19px);
+            }
+          }
+          .answer {
+            margin-top: 10px;
+            .answerContent {
+              @include fontFSWH($primary-font, 14px, 400, 19px);
+            }
+          }
+        }
+      }
+    }
+  }
+  .featurePromoSection {
+    .featureSectionWrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .featureItemWrapper {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 30px;
+        .description {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          h2 {
+            @include fontFSWH($primary-font, 14px, 600, 19px);
+          }
+          .subText {
+            p {
+              @include fontFSWH($primary-font, 12px, 400, 19px);
+            }
+          }
+        }
+      }
+      .checkTimesButton {
+        @include primary_button;
+        width: 212px;
+        justify-content: center;
+        margin-top: 25px;
+        @media (max-width: $medium) {
+          width: 255px;
+        }
+        @media (max-width: $small) {
+          width: 100%;
+        }
+        margin-bottom: 35px;
+      }
+      @media (max-width: $medium) {
+        align-items: center;
+      }
+    }
+    .promoOfferWrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 20px;
+      .promoItemWrapper {
+        .promotionItem {
+          img {
+            border-radius: 8px;
+            width: 100%;
+            height: auto;
+          }
+          p {
+            @include fontFSWH($primary-font, 12px, 400, 14.4px);
+          }
+        }
+        .seeOfferDetails {
+          margin-top: 15px;
+          @include fontFSWH($primary-font, 12px, 400, 19px);
+          color: $secondary-text;
+          cursor: pointer;
+        }
+        @media (max-width: $medium) {
+          width: 100%;
+        }
+      }
+      .hidePromo {
+        @media (max-width: $small) {
+          display: none;
+        }
+      }
+
+      @media (max-width: $medium) {
+        justify-content: space-between;
+      }
+      @media(max-width: $small){
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  }
+}
+.seeOfferDetailsContent {
+  button {
+    justify-content: end;
+  }
+}

@@ -1,0 +1,236 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.formContainer {
+  flex: 1;
+  padding: 32px;
+
+  .formHeader {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+    color: $black;
+    position: relative;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+
+    &::after {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 1px;
+      bottom: -4px;
+      left: -2px;
+      background-color: $secondary-text;
+    }
+  }
+
+  .formBody {
+    margin: 20px 0;
+
+    & > h2 {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+
+    .formInputInformation {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      row-gap: 16px;
+      column-gap: 32px;
+
+      .label {
+        @include fontFSWH($primary-font, 15px, 400, 18px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 12px, 400, 15px);
+        }
+      }
+
+      .languageLabel {
+        @include fontFSWH($primary-font, 20px, 400, 24px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+
+      .formInputGridItem {
+        border: 1px solid $grey;
+        border-radius: 10px;
+        box-sizing: border-box;
+        margin-top: 8px;
+        height: 45px;
+
+        @media (max-width: $extra-large) {
+          height: 36px;
+          font-size: 12px;
+        }
+      }
+
+      .disabled {
+        background-color: $primary-border;
+      }
+
+      .emailErrorIcon {
+        margin-right: 8px;
+      }
+
+      .emailAlert {
+        display: flex;
+        align-items: flex-end;
+        align-items: center;
+
+        .emailValid {
+          @include fontFSWH($primary-font, 16px, 400, 19px);
+          margin-left: 8px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 15px);
+          }
+        }
+
+        .emailInvalid {
+          @include fontFSWH($primary-font, 16px, 400, 18px);
+          margin-left: 8px;
+          color: $red;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 15px);
+          }
+        }
+      }
+
+      .phoneNumberWrapper {
+        grid-column: 1 / -1;
+
+        .inputPhone {
+          margin-top: 16px;
+          grid-column: 1 / -1;
+          & > p {
+            margin: 0;
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            color: $primary-text;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 12px, 400, 15px);
+            }
+          }
+
+          .numberContainer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            & > div:first-child {
+              margin-right: 16px;
+            }
+
+            .inputPhoneType {
+              @include fontFSWH($primary-font, 16px, 400, 19px);
+              align-self: baseline;
+              width: 100%;
+              margin-top: 8px;
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 16px);
+              }
+
+              & > div {
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                & > div:last-child {
+                  margin-left: 12px;
+                }
+              }
+
+              & > span {
+                @include fontFSWH($primary-font, 15px, 400, 18px);
+                display: block;
+                color: $tertiary-text;
+                margin: 16px 0;
+
+                @media (max-width: $extra-large) {
+                  @include fontFSWH($primary-font, 12px, 400, 15px);
+                  margin: 12px 0;
+                }
+              }
+
+              .phoneNumberField {
+                display: flex;
+                flex-direction: row;
+                align-items: flex-start;
+
+                .phoneNumberContainer {
+                  display: flex;
+                  flex-direction: column;
+                }
+                .countryCode {
+                  min-width: 120px;
+
+                  @media (max-width: $extra-large) {
+                    min-width: 100px;
+                  }
+                }
+                .phoneNumber {
+                  min-width: 175px;
+
+                  @media (max-width: $extra-large) {
+                    min-width: 150px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .languageInput {
+        grid-row: 5 / 6;
+        & > h2 {
+          @include fontFSWH($primary-font, 15px, 400, 18px);
+          color: $primary-text;
+          margin-bottom: 16px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 12px, 400, 15px);
+          }
+        }
+      }
+
+      .addPhoneButtonWrapper {
+        display: flex;
+        justify-content: flex-end;
+        grid-column: 1 / -1;
+        width: 50%;
+
+        .addPhoneBtn {
+          text-align: right;
+          color: $primary-text;
+          width: 50%;
+          margin-right: 10px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 12px, 400, 12px);
+          }
+
+          & > span {
+            cursor: pointer;
+          }
+        }
+      }
+    }
+  }
+  .formFooter {
+    text-align: right;
+
+    .updateButton {
+      @include primary_button;
+    }
+  }
+}

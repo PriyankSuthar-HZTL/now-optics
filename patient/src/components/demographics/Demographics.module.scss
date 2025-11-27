@@ -1,0 +1,19 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.container {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 850px;
+  gap: 25px;
+
+  .formBody {
+    margin: 20px 0;
+
+    & > h2 {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      color: $black;
+    }
+  }
+}

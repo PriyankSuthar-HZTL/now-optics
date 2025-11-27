@@ -1,0 +1,9 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.BreadcrumbWrapper {
+  .Breadcrumb {
+    @include iris_container;
+    padding-top: 20px;
+  }
+}

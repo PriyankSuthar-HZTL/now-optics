@@ -1,0 +1,73 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.patientDateInput {
+  .inputContainer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .input {
+    border-radius: 10px;
+    border: 1px solid $tertiary-text;
+    background-color: $white;
+    height: 45px;
+    @media (max-width: $extra-large) {
+      height: 36px;
+      font-size: 13px;
+    }
+    @media (max-width: $small) {
+      font-size: 16px;
+    }
+    font-family: $primary-font;
+    & > input::placeholder {
+      color: $tertiary-text;
+    }
+    color: $black;
+
+    & > fieldset {
+      border-color: transparent !important;
+    }
+  }
+
+  .label {
+    @include fontFSWH($primary-font, 16px, 400, 19px);
+    margin-bottom: 8px;
+    color: $black;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+    }
+  }
+
+  .inputError {
+    border: 1px solid $red;
+  }
+
+  .errorText {
+    @include fontFSWH($primary-font, 13px, 400, 19px);
+    color: $red;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .errorContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 8px;
+    & > span {
+      @include fontFSWH($primary-font, 16px, 400, 19px);
+      margin-left: 8px;
+      color: $red;
+    }
+  }
+}
+.disabledInput {
+  background-color: $primary-border !important;
+}

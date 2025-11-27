@@ -1,0 +1,52 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.customSchedulerInputFieldWrapper {
+  .customInputLabelWrapper {
+    .customInputLabel {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $primary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+  .customInputFieldWrapper {
+    @include marginTBLR(5px, 5px, auto, auto);
+    @media (max-width: $extra-large) {
+      @include marginTBLR(4px, 4px, auto, auto);
+    }
+    .timePickerStyle {
+      width: 100%;
+      input {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        @include paddingTBLR(12px, 12px, 18px, 18px);
+        color: $primary-text;
+        background: $white;
+        border-radius: 10px;
+        width: -webkit-fill-available;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          @include paddingTBLR(10px, 10px, 15px, 15px);
+          border-radius: 10px;
+        }
+      }
+      fieldset {
+        border-radius: 10px;
+        @media (max-width: $extra-large) {
+          border-radius: 8px;
+        }
+      }
+      input:disabled {
+        background-color: $primary-border;
+        color: $tertiary-text;
+      }
+    }
+    .disabled {
+      > div {
+        background-color: $primary-border;
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+name: Iris-Dev1-UI-Home-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - Development
+  paths:
+    include:
+      - 'home/*'
+    exclude:
+      - 'pipelines/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-dev1-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'home'
+      stage: 'dev'
+      dependentProjects:
+          - host
+          - home
+     
+
+ - template: ../shared/stage-deploy-app.yml
+   parameters :
+        serviceConnection: 'no-iris-dev1-sc'
+        agentName: 'no-iris-dev1-pool'
+        resourceGroupName: 'no-iris-web-dev1-sc-rg'
+        environmentName: 'no-iris-dev1-sc-home-01'
+        stage: 'dev'
+        sourceSlotName: 'staging'
+        destSlotName: 'production'
+        moduleName: 'home'
+        notifyUsers: 'amit.x.kumar@nowoptics.com'
+        applicationSettings: |
+            [
+              {
+                "name": "APPINSIGHTS_INSTRUMENTATIONKEY",
+                "value": "$(appinsights_instrumentationkey)",
+                "slotSetting": false
+              }
+            ]

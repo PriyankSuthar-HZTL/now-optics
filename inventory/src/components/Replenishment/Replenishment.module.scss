@@ -1,0 +1,16 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.wrapper {
+  @include iris_container;
+
+  .primaryButton {
+    @include primary_button;
+    text-transform: uppercase;
+    height: fit-content;
+
+    &:hover {
+      border: none;
+    }
+  }
+}

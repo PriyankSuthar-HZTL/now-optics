@@ -1,0 +1,63 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.reSchedulerComponentWrapper {
+  padding: 10px 0px 20px 0px;
+  background: $white;
+  .reSchedulerWrapper {
+    max-height: 55vh;
+    overflow: auto;
+  }
+  .nonWorkingDay {
+    background-color: $primary-border;
+  }
+  .workingDay {
+    background-color: $white;
+  }
+  .storeInfoWrapper {
+    @include displayFlex;
+    @include marginTBLR(0px, 15px, 0px, 0px);
+    flex-direction: row;
+    justify-content: flex-start;
+
+    .storeIdWrapper {
+      @include marginTBLR(0px, 0px, 15px, 0px);
+    }
+    .changeStoreWrapper {
+      margin-left: 16px;
+      .changeStoreButton {
+        @include fontFSWH($secondary-font, 20px, 400, 28px);
+        color: $tertiary-text;
+        text-transform: none;
+      }
+    }
+
+    div > p {
+      @include fontFSWH($secondary-font, 20px, 400, 28px);
+      color: $tertiary-text;
+      padding: 6px 8px;
+    }
+
+    @media (max-width: $extra-large) {
+      @include marginTBLR(8px, 13px, 0px, 0px);
+      .storeIdWrapper {
+        margin-left: 11px;
+      }
+      .changeStoreWrapper {
+        margin-left: 13px;
+        .changeStoreButton {
+          @include fontFSWH($secondary-font, 16px, 400, 20px);
+        }
+      }
+      div > p {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+        padding: 5px 6.5px;
+      }
+    }
+  }
+
+  .appointmentDetailsTabPanelWrapper {
+    max-height: 60vh;
+    overflow: auto;
+  }
+}

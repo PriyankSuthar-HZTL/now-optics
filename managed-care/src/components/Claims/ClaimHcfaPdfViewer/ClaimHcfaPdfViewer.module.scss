@@ -1,0 +1,62 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.claimHcfaWrapper {
+  margin-top: 20px;
+  margin-bottom: 100px;
+  padding: 0px 130px;
+  @media (max-width: 1700px) {
+    padding: 0 4px;
+  }
+  @media (max-width: 768px) {
+    padding: 0;
+  }
+  .claimHcfaContainer {
+    @include iris_container;
+    margin-top: 30px;
+    .tableContainer {
+      background-color: $white;
+      @include fontFSWH($primary-font, 28px, 400, 38px);
+      border: 1px solid $primary-border;
+      border-radius: 10px;
+      @media (max-width: $extra-large) {
+        padding: 20px;
+      }
+      padding: 30px;
+      .claimHcfaHeader {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-bottom: 13px;
+        .headerLeft {
+          display: flex;
+          .claimHcfaHeading {
+            @include fontFSWH($secondary-font, 28px, 400, 38px);
+          }
+        }
+        .headerRight {
+          .editBtn {
+            @include primary_button;
+            margin-right: 10px;
+          }
+          .formToggleBtn {
+            @include primary_button;
+          }
+        }
+      }
+    }
+  }
+
+  .claimHcfaPdfViewerWrapper {
+    height: 1200px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .claimHcfaPdfViewerObject {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}

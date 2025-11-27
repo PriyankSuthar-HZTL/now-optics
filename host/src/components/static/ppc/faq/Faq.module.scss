@@ -1,0 +1,46 @@
+@import "../../../../../../assets/styles/mixin";
+@import "../../../../../../assets/styles/variables";
+
+.faqContainer {
+    margin: 40px 0;
+    padding: 2rem;
+
+    .heading {
+        font-size: 2rem;
+        font-family: $secondary-font;
+        font-weight: 600;
+        margin-bottom: 2rem;
+        text-align: center;
+
+        @media screen and (max-width: $small) {
+            font-size: 24px;
+        }
+    }
+
+    .faq {
+        display: grid;
+        gap: 1rem;
+        max-width: 869px;
+        margin: auto;
+
+        .item {
+            &__question {
+                font-weight: 600;
+                font-size: 1rem;
+            }
+
+            &__answer {
+                display: grid;
+                gap: 0.6rem;
+
+                & :is(ul, ol) {
+                    padding-left: 1rem;
+
+                    li:not(:last-child) {
+                        margin-bottom: 0.4rem;
+                    }
+                }
+            }
+        }
+    }
+}

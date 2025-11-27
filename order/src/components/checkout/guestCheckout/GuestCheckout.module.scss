@@ -1,0 +1,51 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.guestCheckout {
+  background-color: $primary-bg;
+
+  .guestCheckoutContainer {
+    @include iris_container;
+    padding: 20px;
+
+    .heading {
+      @include fontFSWH($secondary-font, 26px, 500, 32px);
+      color: $primary-text;
+      margin: 20px 0;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 22px, 500, 25px);
+        margin: 15px 0;
+      }
+      @media (max-width: $medium) {
+        @include fontFSWH($secondary-font, 20px, 500, 24px);
+        margin: 0;
+      }
+    }
+
+    .checkoutInnerContainer {
+      display: flex;
+      column-gap: 60px;
+      @media (max-width: $medium) {
+        flex-direction: column;
+        row-gap: 20px;
+      }
+    }
+
+    .leftSection {
+      width: 60%;
+      @media (max-width: $medium) {
+        width: 100%;
+      }
+    }
+
+    .rightSection {
+      width: 40%;
+      border: 1px solid $primary-border;
+      border-radius: 8px;
+      @media (max-width: $medium) {
+        width: 100%;
+      }
+    }
+  }
+}

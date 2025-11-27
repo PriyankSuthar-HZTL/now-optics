@@ -1,0 +1,114 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.addNewManufacturerContainer {
+  .addNewManufacturerHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid $tertiary-text;
+    .closeIcon {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .addNewHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+      @media (max-width: $small) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+  .addNewManufacturerContent {
+    margin-top: 10px;
+    .addNewManufacturerForm {
+      display: grid;
+      grid-template-columns: 1fr;
+      row-gap: 20px;
+      .addNewManufacturerFormRow {
+        .inputLabel {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $black;
+          margin-bottom: 5px;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        .rebateUrlField {
+          margin: auto;
+          width: 100%;
+          input {
+            border-radius: 10px;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+
+            padding: 15px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+              padding: 10px 15px;
+            }
+          }
+
+          fieldset {
+            border-radius: 10px;
+          }
+        }
+        .autocomplete {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          & fieldset {
+            border-color: transparent !important;
+          }
+          div {
+            div {
+              height: 45px;
+              @media (max-width: $extra-large) {
+                height: 36px;
+              }
+            }
+          }
+          input {
+            border-radius: 10px;
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+          border-radius: 10px;
+          border: 1px solid $tertiary-text;
+          background-color: $white;
+          font-family: $primary-font;
+          & > input::placeholder {
+            color: $tertiary-text;
+          }
+          color: $tertiary-text;
+        }
+        .autocompleteError {
+          border-radius: 10px;
+          border: 1px solid $red;
+        }
+        .inputError {
+          fieldset {
+            border: 1px solid $red;
+            border-radius: 10px;
+          }
+        }
+        .errorText {
+          color: $red;
+          margin-top: 10px;
+          margin-left: 16px;
+        }
+      }
+    }
+    .addNewManufacturerActions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 20px;
+      .addButton {
+        @include primary_button;
+      }
+    }
+  }
+}

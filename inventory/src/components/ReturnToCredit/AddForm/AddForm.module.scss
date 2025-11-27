@@ -1,0 +1,109 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.container {
+  gap: 20px;
+  @include iris_container;
+  padding: 0;
+  .helpText {
+    color: $red;
+    margin-left: 10px;
+  }
+  .inputLabel {
+    @include fontFSWH($primary-font, 12px, 500, 18px);
+    padding-top: 10px;
+    padding-bottom: 5px;
+    color: $primary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+  .textInput {
+    margin: auto;
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      padding: 8.5px 8px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    label {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $tertiary-text;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+
+  .selectInput {
+    width: 100%;
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+
+  .selectInput > div {
+    padding: 8.5px 14px;
+    width: 100%;
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .disabled {
+    border-radius: 10px;
+    background-color: $primary-border;
+  }
+
+  .bottomPadding {
+    padding-bottom: 32px;
+  }
+
+  .addButton {
+    @include tertiary_button;
+    align-self: flex-end;
+  }
+
+  .editButtons {
+    display: flex;
+    gap: 10px;
+    align-self: flex-end;
+  }
+
+  .editButton {
+    @include primary_button;
+  }
+
+  .cancelButton {
+    @include tertiary_button;
+  }
+}
+
+.autoCompleteBox {
+  background-color: white;
+  @include fontFSWH($primary-font, 16px, 400, normal);
+  font-style: normal;
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, normal);
+
+    @media (max-width: $medium) {
+      width: 100%;
+    }
+  }
+
+  .option {
+    padding: 5px;
+  }
+}

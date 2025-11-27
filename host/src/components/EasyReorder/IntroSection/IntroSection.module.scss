@@ -1,0 +1,52 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.wrapper {
+  background: $grey 0% 0% no-repeat padding-box;
+
+  .introSection {
+    @include iris_container;
+    padding: 0;
+
+    .heading {
+      text-align: left;
+      font: normal normal 500 38px/38px $primary-font;
+      letter-spacing: 1.32px;
+      color: $secondary-text;
+      text-transform: uppercase;
+      max-width: 200px;
+
+      @media screen and (max-width: 900px) {
+        font: normal normal 500 33px/34px $primary-font;
+        max-width: 180px;
+      }
+    }
+
+    .headingImg {
+      height: 137px;
+      width: 137px;
+
+      @media screen and (max-width: 900px) {
+        height: 130px;
+        width: 130px;
+      }
+    }
+
+    .subHeading {
+      text-align: center;
+      font: normal normal 600 16px/22px $primary-font;
+      letter-spacing: 0px;
+      color: $secondary-text;
+      width: 175px;
+
+      @media screen and (max-width: 600px) {
+        text-align: left;
+      }
+    }
+
+    .subHeadingImg {
+      height: 122px;
+      width: 122px;
+    }
+  }
+}

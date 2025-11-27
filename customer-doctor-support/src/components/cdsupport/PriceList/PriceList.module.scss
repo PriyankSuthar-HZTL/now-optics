@@ -1,0 +1,19 @@
+@import "../../../../.././assets/styles/_variables.scss";
+@import "../../../../.././assets/styles/_mixin.scss";
+
+
+
+.contentHeading {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: $black;
+    @include fontFSWH($primary-font, 1.2rem, 600, 19px);
+}
+
+.loadingScreenText {
+    @include fontFSWH($primary-font, 16px, 400, normal);
+
+    @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+}

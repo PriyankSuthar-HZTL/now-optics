@@ -1,0 +1,406 @@
+{
+  "id": "home",
+  "name": "home",
+  "metaData": {
+    "name": "home",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "0.1.0",
+      "buildName": "home"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "path": "",
+      "type": "commonjs-module"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "home",
+    "pluginVersion": "0.19.1",
+    "prefetchInterface": false,
+    "publicPath": "/_next/"
+  },
+  "shared": [
+    {
+      "singleton": true,
+      "requiredVersion": "^1.12.2",
+      "shareScope": "default",
+      "name": "axios",
+      "version": "1.13.2",
+      "eager": false,
+      "id": "home:axios",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/axios-73304df43d9b86a0.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/dynamic",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/dynamic",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./BookEyeExam"
+      ]
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/head",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/head",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/image",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/image",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/link",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/link",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/router",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/router",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./BookEyeExam"
+      ]
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^14.2.32",
+      "shareScope": "default",
+      "name": "next/script",
+      "version": "14.2.32",
+      "eager": false,
+      "id": "home:next/script",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/next.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react/jsx-dev-runtime",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "home:react/jsx-dev-runtime",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/react-fa06bbd90b4d0697.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./BookEyeExam"
+      ]
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react/jsx-runtime",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "home:react/jsx-runtime",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/react-fa06bbd90b4d0697.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^5.1.1",
+      "shareScope": "default",
+      "version": "5.1.1",
+      "name": "styled-jsx",
+      "eager": false,
+      "id": "home:styled-jsx",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "vendor-chunks/styled-jsx-5ee50c498471cfd2.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    }
+  ],
+  "remotes": [
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "BackdropLoader",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/BookEyeExamSteps.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    },
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "SideBar",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/steps/Steps.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    },
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "Breadcrumb",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/header/EyeExamHeader.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    },
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "IconSVG",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/steps/ModifyAppointmentConfirmation.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/AppointmentBookedConfirmModal.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/DuplicatePhoneModal.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/NoRelationConfirmation.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/RelatedPatientModal.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/SelectRelationshipModal.tsx",
+        "src/components/bookeyeexamsteps/steps/book-eye-exam-models/TimeSlotNotAvailableModal.tsx",
+        "src/components/bookeyeexamsteps/steps/user-exam-forms/ExistingUserForm.tsx",
+        "src/components/bookeyeexamsteps/steps/user-exam-forms/NewUserForm.tsx",
+        "src/components/bookeyeexamsteps/steps/user-exam-forms/ReservationForm.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    },
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "ConfirmationModal",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/steps/RightSideOfBEE.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    },
+    {
+      "alias": "Host",
+      "consumingFederationContainerName": "home",
+      "federationContainerName": "host",
+      "moduleName": "UserMarketingConsent",
+      "usedIn": [
+        "src/components/bookeyeexamsteps/steps/user-exam-forms/ExistingUserForm.tsx",
+        "src/components/bookeyeexamsteps/steps/user-exam-forms/NewUserForm.tsx"
+      ],
+      "entry": "http://localhost:3000/_next/static/ssr/remoteEntry.js"
+    }
+  ],
+  "exposes": [
+    {
+      "path": "./BookEyeExam",
+      "id": "home:BookEyeExam",
+      "name": "BookEyeExam",
+      "requires": [
+        "next/router",
+        "react/jsx-dev-runtime",
+        "next/dynamic"
+      ],
+      "file": "src/components/bookeyeexamsteps/BookEyeExamSteps.tsx",
+      "assets": {
+        "js": {
+          "sync": [
+            "vendor-chunks/@mui.js",
+            "vendor-chunks/@emotion.js",
+            "vendor-chunks/prop-types.js",
+            "vendor-chunks/react-transition-group.js",
+            "vendor-chunks/@babel.js",
+            "vendor-chunks/stylis.js",
+            "vendor-chunks/hoist-non-react-statics.js",
+            "vendor-chunks/react-is.js",
+            "vendor-chunks/object-assign.js",
+            "vendor-chunks/dom-helpers.js",
+            "vendor-chunks/clsx.js",
+            "vendor-chunks/imask-0868ba1f11a0486b.js",
+            "vendor-chunks/uuid-e871d84d964c267c.js",
+            "vendor-chunks/react-i18next-1348284fbfbaadc2.js",
+            "vendor-chunks/react-imask-1fa0d6af368fcd1a.js",
+            "vendor-chunks/next-auth-e427887490be9b5d.js",
+            "vendor-chunks/dayjs-afc6c20c4f08e118.js",
+            "vendor-chunks/use-sync-external-store-736df4e5c93e2fa9.js",
+            "vendor-chunks/react-redux-c40833b65471a199.js",
+            "vendor-chunks/js-cookie-6c5104e62ed7a3a9.js",
+            "vendor-chunks/i18next-738d7a1a1c6242b3.js",
+            "vendor-chunks/i18next-browser-languagedetector-50db9cfb807348ef.js",
+            "vendor-chunks/react-hook-form-f4e151e97978852a.js",
+            "vendor-chunks/void-elements-e84dbe396cb23ae3.js",
+            "vendor-chunks/html-parse-stringify-91d744e58515e6c9.js",
+            "vendor-chunks/cookie-e26766754bc64bc7.js",
+            "vendor-chunks/@popperjs-56ab39a427776045.js",
+            "__federation_expose_BookEyeExam-2e2b13cc50f041ee.js"
+          ],
+          "async": [
+            "vendor-chunks/mime-db-c7fc3cd98455b6a5.js",
+            "vendor-chunks/follow-redirects-aeb3948e335605ec.js",
+            "vendor-chunks/debug-d3de67b8f4a1e724.js",
+            "vendor-chunks/form-data-0a5ab0a82b7bb40b.js",
+            "vendor-chunks/get-intrinsic-e060168a9df23952.js",
+            "vendor-chunks/asynckit-7203f31614f649b2.js",
+            "vendor-chunks/combined-stream-e1f0fd3a839a2d23.js",
+            "vendor-chunks/mime-types-9beb6d7b779d9315.js",
+            "vendor-chunks/proxy-from-env-bd1b1c1fe15f9be7.js",
+            "vendor-chunks/ms-9ad5fc86b29a76aa.js",
+            "vendor-chunks/supports-color-ee5ebbf4383d4b07.js",
+            "vendor-chunks/has-symbols-b46d92cf64a25684.js",
+            "vendor-chunks/delayed-stream-4274e194ef78c576.js",
+            "vendor-chunks/function-bind-6edc70cec90caef6.js",
+            "vendor-chunks/es-set-tostringtag-5d1b49a34385ab8b.js",
+            "vendor-chunks/get-proto-12b196ee8bbec6ca.js",
+            "vendor-chunks/call-bind-apply-helpers-543539b7ab8a239a.js",
+            "vendor-chunks/dunder-proto-fc78ee77dd174482.js",
+            "vendor-chunks/math-intrinsics-199943000d197a66.js",
+            "vendor-chunks/es-errors-3c5caa8947314b16.js",
+            "vendor-chunks/has-flag-27e493a4e6a7ea16.js",
+            "vendor-chunks/gopd-6001abad3ada49e5.js",
+            "vendor-chunks/es-define-property-4c776c9ec7d4bbc7.js",
+            "vendor-chunks/hasown-2224423107b6336d.js",
+            "vendor-chunks/has-tostringtag-bdc92f868aa57a1b.js",
+            "vendor-chunks/es-object-atoms-c24c902cd5945d63.js"
+          ]
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      }
+    }
+  ]
+}

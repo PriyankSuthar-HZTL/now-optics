@@ -1,0 +1,180 @@
+@import "../../../../../assets/styles/mixin";
+@import "../../../../../assets//styles/variables";
+
+.modalWrapper {
+  max-width: 1200px;
+  background: $white;
+  border-radius: 5px;
+
+  .modalHeader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    .headingText {
+      @include fontFSWH($secondary-font, 20px, 400, 24px);
+      color: $primary-text;
+      margin-bottom: 15px;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 16px, 400, 20px);
+      }
+    }
+
+    .closeIconWrapper {
+      cursor: pointer;
+    }
+  }
+
+  .pageStyles {
+    & canvas {
+      width: 100% !important;
+      height: auto !important;
+      margin: auto !important;
+    }
+  }
+
+  .modalImage {
+    flex: 1 1 0;
+    min-height: 300px;
+    max-height: 300px;
+    border: 2px dashed;
+    box-sizing: content-box;
+    padding: 16px;
+    overflow: auto;
+  }
+
+  .paperModalContainer {
+    display: flex;
+    padding-top: 15px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding-right: 10px;
+
+    @media (max-width: $large) {
+      max-height: 70vh;
+    }
+
+    @media (max-width: $medium) {
+      flex-flow: row wrap;
+    }
+  }
+
+  .disabled {
+    background: $primary-border;
+    > div,
+    > input {
+      cursor: not-allowed;
+    }
+  }
+
+  .formInputPaperCapture {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+  }
+
+  .formInputCategory {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .fieldWrapper {
+    width: 100%;
+  }
+
+  .marginTop {
+    margin-top: 18px;
+  }
+
+  .marginLeft {
+    margin-left: 18px;
+  }
+
+  .viewButtonWrapper {
+    display: flex;
+    column-gap: 16px;
+    margin-bottom: 18px;
+  }
+
+  .editButtonWrapper {
+    display: flex;
+    column-gap: 16px;
+  }
+
+  .lineColor {
+    border-color: $tertiary-text;
+  }
+
+  .editButton,
+  .submitButton {
+    @include primary_button;
+  }
+
+  .submitButton {
+    margin-top: 25px;
+  }
+
+  .printButton {
+    @include primary_button;
+  }
+
+  .formInputGridItem {
+    border: 1px solid $grey;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin-top: 8px;
+    height: 45px;
+
+    @media (max-width: $extra-large) {
+      height: 36px;
+      font-size: 12px;
+    }
+  }
+
+  .label {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .textField {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      & div {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .dropdownField {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+
+      & div {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+  }
+
+  .image {
+    height: auto;
+    width: 100%;
+  }
+}
+
+@media print {
+  .pageStyles {
+    & canvas {
+      width: 100% !important;
+      height: 100vh !important;
+      margin: auto !important;
+    }
+  }
+}

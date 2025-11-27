@@ -1,0 +1,91 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.reorderAndSaveSectionContainer {
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  height: fit-content;
+  color: $secondary-text;
+  padding: 0 5px;
+  align-items: center;
+  width: 70%;
+  @media (max-width: $large) {
+    width: 100%;
+  }
+
+  .headingSection {
+    display: flex;
+
+    .checkboxWrapper {
+      display: flex;
+      align-items: baseline;
+
+      .checkboxDisabled {
+        color: $tertiary-text;
+        cursor: not-allowed;
+      }
+      .discountText {
+        padding: 2px 10px;
+        background-color: $primary-color;
+        color: $white;
+        @include fontFSWH($primary-font, 14px, 600, 19px);
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 12px, 600, 19px);
+        }
+      }
+    }
+  }
+
+  .frequencySection {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 15px;
+    button {
+      width: 148px;
+      @include fontFSWH($primary-font, 14px, 600, 19px);
+      @media (max-width: $large) {
+        width: 135px;
+        @include fontFSWH($primary-font, 12px, 600, 19px);
+      }
+      color: $primary-text;
+    }
+  }
+  .redirectTextSection {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 400, 17px);
+    @media (min-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+    text-align: center;
+    .redirectText {
+      display: flex;
+    }
+  }
+}
+
+.menuPaper {
+  min-width: 265px !important;
+  border-radius: 8px;
+  border: 1px solid $tertiary-text;
+  @media (max-width: $large) {
+    min-width: 245px !important;
+  }
+  ul {
+    padding: 0;
+    li {
+      @include fontFSWH($primary-font, 12px, 500, 19px);
+      color: $primary-text;
+      justify-content: center;
+      border-bottom: 1px solid rgba($tertiary-text, 0.2);
+      &:last-child {
+        border-bottom: none;
+      }
+      &.menuItemSelected {
+        background-color: $primary-bg;
+      }
+    }
+  }
+}

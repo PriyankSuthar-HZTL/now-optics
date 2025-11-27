@@ -1,0 +1,193 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/mixin";
+
+.cartPrescription {
+  margin: 20px 0;
+  transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+
+  .heading {
+    @include fontFSWH($primary-font, 18px, 400, 30px);
+    color: $secondary-text;
+    display: block;
+    margin: 10px 0;
+  }
+  .tableWrapper {
+    @media (max-width: $small) {
+      overflow-x: scroll;
+    }
+    .addDataContainer {
+      width: 100%;
+      max-width: 1000px;
+      border: 1px solid $primary-border;
+      border-radius: 5px;
+      @media (max-width: $small) {
+        min-width: 700px;
+      }
+
+      .headingContainer {
+        display: flex;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid $primary-border;
+        @media (max-width: $small) {
+          padding-left: 10px;
+        }
+
+        .headings {
+          width: 20%;
+          @include fontFSWH($primary-font, 14px, 400, 24px);
+          color: $secondary-text;
+          display: flex;
+          align-items: center;
+          column-gap: 5px;
+          padding-right: 10px;
+          &:first-child {
+            @media (max-width: $small) {
+              display: none;
+            }
+          }
+          @media (max-width: $small) {
+            width: 16%;
+            column-gap: 2px;
+            flex-wrap: wrap;
+            word-break: break-all;
+          }
+          img {
+            cursor: pointer;
+          }
+        }
+      }
+
+      .inputcontainer {
+        padding: 24px 0;
+
+        .inputInnerContainer {
+          display: flex;
+          align-items: center;
+          margin-bottom: 25px;
+          @media (max-width: $small) {
+            flex-wrap: wrap;
+          }
+
+          .headings {
+            box-sizing: border-box;
+            padding: 0 20px;
+            width: 20%;
+            @include fontFSWH($primary-font, 14px, 400, 24px);
+            color: $secondary-text;
+            display: flex;
+            align-items: center;
+            column-gap: 6px;
+            @media (max-width: $small) {
+              width: 100%;
+            }
+          }
+
+          .selectContainer {
+            width: 20%;
+            text-align: left;
+            @media (max-width: $small) {
+              width: 16%;
+              margin-bottom: 10px;
+              display: flex;
+              justify-content: center;
+            }
+          }
+
+          .customSelect {
+            width: 80%;
+            border: 1px solid $tertiary-text;
+            border-radius: 10px;
+            position: relative;
+
+            select:disabled {
+              background-color: $primary-border;
+            }
+          }
+
+          .selectArrow {
+            position: absolute;
+            right: 10px;
+            top: 30%;
+            transform: translate(-50%, -50%);
+            transform: rotate(90deg);
+          }
+
+          .selectInput {
+            border-radius: 10px;
+            width: 100%;
+            padding: 10px;
+            outline: none;
+            border: none;
+            -webkit-appearance: none; /* For Safari and Chrome */
+            -moz-appearance: none; /* For Firefox */
+            appearance: none;
+          }
+
+          .selectArrow {
+            margin-left: auto;
+          }
+
+          .input {
+            box-sizing: border-box;
+            width: 80%;
+            border: 1px solid $tertiary-text;
+            border-radius: 10px;
+            padding: 10px;
+          }
+
+          .input:disabled {
+            background-color: $primary-border;
+          }
+        }
+      }
+    }
+  }
+}
+
+.moreInfoPopoverContainer {
+  margin-top: 20px;
+  box-shadow: unset;
+
+  .moreInfoPopover {
+    position: relative;
+    max-width: 500px;
+    background-color: $primary-border;
+    border-radius: 4px;
+    padding: 24px 20px;
+    cursor: pointer;
+    z-index: 2;
+
+    .topTriangle {
+      position: fixed;
+      z-index: 1;
+      margin-top: -32px;
+      margin-left: 100px;
+      width: 0;
+      height: 0;
+      border-bottom: 10px solid $primary-border;
+      border-right: 10px solid transparent;
+      border-left: 10px solid transparent;
+    }
+
+    img {
+      position: absolute;
+      top: 24px;
+      right: 20px;
+    }
+
+    .popoverTitle {
+      display: block;
+      @include fontFSWH($primary-font, 16px, 400, 24px);
+      color: $secondary-text;
+      margin-bottom: 16px;
+    }
+
+    .popoverDescription {
+      @include fontFSWH($primary-font, 14px, 400, 24px);
+      color: $secondary-text;
+      display: block;
+      margin-bottom: 10px;
+    }
+  }
+}

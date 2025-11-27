@@ -1,0 +1,98 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.autoCompleteContainer {
+  width: 100%;
+
+  .autoCompleteInput {
+    max-height: 41px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border: 1px solid $tertiary-text;
+    border-radius: 10px;
+    & > div > div {
+      padding: 6px !important;
+    }
+
+    & > div > div > fieldset {
+      border: none !important;
+    }
+    & > div > div .MuiAutocomplete-endAdornment {
+      top: 20px !important;
+    }
+  }
+
+  p {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    margin-left: 2px;
+    margin-bottom: 5px;
+  }
+
+  .chips {
+    border: 1px solid $tertiary-text;
+    border-radius: 5px;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    color: $grey;
+    background-color: $white;
+    margin: 2px;
+    color: $black;
+  }
+
+  .textInput {
+    border: none;
+    @include iris_input_style;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    color: $black;
+
+    input {
+      height: 1.5rem !important;
+    }
+
+    & > div {
+      padding-right: 40px !important;
+    }
+  }
+
+  li {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    color: $black;
+  }
+
+  .error {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    color: $red;
+  }
+}
+
+.multiselectListItem {
+  @include fontFSWH($primary-font, 16px, 400, 20px);
+
+  @media (max-width: $extra-large) {
+    @include fontFSWH($primary-font, 13px, 400, 17px);
+  }
+}

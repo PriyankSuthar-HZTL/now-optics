@@ -1,0 +1,49 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.root {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
+}
+
+.dflex {
+  display: flex;
+}
+
+.textContainer {
+  margin-top: 28px;
+  max-width: 650px;
+
+  .subtitle {
+    @include fontFSWH($primary-font, 15px, 400, 19px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}
+
+.textLengthDiv {
+  position: relative;
+  .note {
+    position: absolute;
+    left: 5px;
+    top: -5px;
+    @include fontFSWH($primary-font, 11px, 400, 17px);
+    color: $secondary-text;
+  }
+  .noteScheduler {
+    position: absolute;
+    left: 5px;
+    top: 0px;
+    margin-bottom: 2px;
+    @include fontFSWH($primary-font, 11px, 400, 17px);
+    color: $secondary-text;
+  }
+}
+
+.line {
+  border: 1px solid $grey;
+}

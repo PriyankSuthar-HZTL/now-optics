@@ -1,0 +1,12 @@
+@import "../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.tableWrapper {
+  @include iris_container;
+  margin-top: 10px;
+  .tableHeader {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}

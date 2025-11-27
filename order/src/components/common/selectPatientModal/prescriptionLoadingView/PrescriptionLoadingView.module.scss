@@ -1,0 +1,123 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.selectPatientModalContainer {
+  background-color: $white;
+  padding: 30px 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  outline: none;
+  width: 100%;
+  max-width: 720px;
+  @media (max-width: $extra-large) {
+    max-width: 600px;
+  }
+
+  .crossIcon {
+    position: absolute;
+    cursor: pointer;
+    top: 28px;
+    right: 20px;
+    @media (max-width: $small) {
+      top: 16px;
+    }
+  }
+
+  .heading {
+    text-align: center;
+    @include fontFSWH($primary-font, 26px, 400, 30px);
+    color: $black;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 24px, 400, 28px);
+    }
+
+    @media (max-width: $small) {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+    }
+  }
+
+  .clubMember {
+    display: block;
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $black;
+  }
+
+  .prescriptionTable {
+    max-height: 50vh;
+
+    @media (max-width: $large) {
+      max-height: 40vh;
+    }
+
+    @media (max-width: $medium) {
+      max-height: 35vh;
+    }
+    .greyOut {
+      & > td {
+        background-color: $primary-border !important;
+      }
+    }
+  }
+
+  .searchTitle {
+    display: block;
+    color: $black;
+    text-align: center;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    margin: 25px 0 10px;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+
+  .circularProgressContainer {
+    margin: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .loadingCloseButton {
+    @include primary_button;
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+  }
+
+  .loadingCloseButtonDisabled {
+    cursor: not-allowed;
+  }
+
+  .modalButtons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+
+  .alignButtons {
+    display: flex;
+    justify-content: space-between;
+  }
+  .addPresButton {
+    @include secondary_button;
+    margin-left: 0;
+    margin-bottom: 0;
+
+    @media (max-width: $small) {
+      margin-right: 10px;
+    }
+  }
+
+  .bottomButton {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    column-gap: 5px;
+    @include fontFSWH($primary-font, 15px, 300, 19px);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}

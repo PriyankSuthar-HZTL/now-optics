@@ -1,0 +1,19 @@
+parameters:
+    - name: nodeVersion
+      default: '16.x'
+    - name: projectPath
+      default: 'host'
+    - name: stage
+      default: ''
+
+stages:
+- stage: '${{ parameters.projectPath }}_build_stage'
+  displayName: '${{ parameters.projectPath }} Build Stage'
+  pool: $(agent_pool_name)
+
+  jobs:
+     - template: job-test-nodejs.yml
+       parameters:
+          nodeVersion: '${{ parameters.nodeVersion }}'
+          projectPath: '${{ parameters.projectPath }}'
+          stage: '${{ parameters.stage }}'

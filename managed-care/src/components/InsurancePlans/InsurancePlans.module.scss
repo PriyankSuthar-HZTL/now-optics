@@ -1,0 +1,60 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.InsurancePlansWrapper {
+  padding: 0px 130px;
+  @media (max-width: 1700px) {
+    padding: 0 4px;
+  }
+  @media (max-width: 768px) {
+    padding: 0;
+  }
+  .InsurancePlansContainer {
+    @include iris_container;
+  }
+  .tableContainer {
+    .InsurancePlansHeader {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 13px;
+      .headerLeft {
+        display: flex;
+      }
+      .headerRight {
+        .addButton {
+          color: $black;
+          background: $tertiary-text;
+          border-radius: 14px;
+          padding: 11px 22px;
+        }
+        .viewDeactivatedRecordsCheckBoxLabel {
+          .viewDeactivatedRecordsCheckBoxLabelText {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $black;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+          @include marginTBLR(0, 0, 0, 40px);
+        }
+        .viewDeactivatedRecordsCheckBox {
+          color: $tertiary-text;
+        }
+      }
+    }
+  }
+}
+
+#actionContainer {
+  padding: 0 0 0 5px;
+}
+
+.customSwitchStyle {
+  width: 60px;
+  height: 38px;
+  .MuiSwitch-switchBase {
+    top: -2px;
+  }
+}

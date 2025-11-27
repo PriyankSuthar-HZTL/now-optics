@@ -1,0 +1,6 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.closingHistoryWrapper {
+  @include iris_container;
+}

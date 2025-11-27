@@ -1,0 +1,28 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.alertsContentWrapper {
+  max-height: 250px;
+  overflow-y: auto;
+  font-family: $primary-font;
+
+  p {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    .seeMoreLink {
+      @include fontFSWH($secondary-font, 18px, 400, 20px);
+      @include marginTBLR(auto, auto, 20px, 20px);
+      cursor: pointer;
+      text-transform: capitalize;
+      text-decoration: underline;
+      color: $black;
+    }
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 15px);
+      .seeMoreLink {
+        @include fontFSWH($secondary-font, 15px, 400, 15px);
+        @include marginTBLR(auto, auto, 16px, 16px);
+      }
+    }
+  }
+}

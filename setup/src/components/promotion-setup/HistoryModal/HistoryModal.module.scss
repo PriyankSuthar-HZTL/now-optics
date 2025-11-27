@@ -1,0 +1,30 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.mainBox {
+  .container {
+    overflow-y: auto;
+    max-height: 70vh;
+  }
+  .tableHeader {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    .headerLeft {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  .statusText {
+    color: $primary-text;
+    @include fontFSWH($primary-font, 16px, 400, normal);
+    font-style: normal;
+    border: none;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, normal);
+    }
+  }
+}

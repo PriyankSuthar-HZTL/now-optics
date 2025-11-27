@@ -1,0 +1,60 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.cardMethodContiner {
+  background-color: $white;
+
+  .topContainer {
+    padding: 10px 16px;
+  }
+
+  .hr {
+    width: 100%;
+    border-top: 1px solid rgba($secondary-text, 0.2);
+  }
+
+  .cardDetailsContainer {
+    padding: 10px 16px;
+  }
+
+  .detailsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 10px;
+  }
+
+  .paypalContainer {
+    padding: 10px 16px;
+  }
+}
+
+.creditText {
+  flex-grow: 2;
+  border-radius: 10px;
+  width: 100%;
+  margin: 14px 0 0;
+  input {
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    letter-spacing: 0em;
+    text-align: left;
+    height: auto;
+  }
+  label {
+    color: rgba($secondary-text, 0.5);
+    @include fontFSWH($primary-font, 15px, 400, 18px);
+    letter-spacing: 0em;
+    text-align: left;
+  }
+  fieldset {
+    border-radius: 10px;
+  }
+}
+
+.overrideDataSelect {
+  margin-top: 10px;
+
+  div {
+    border-radius: 10px;
+  }
+}

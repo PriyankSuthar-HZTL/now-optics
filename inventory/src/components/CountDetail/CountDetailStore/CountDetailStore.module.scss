@@ -1,0 +1,38 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.countDetailStoreWrapper {
+  @include iris_container;
+
+  .countDetailStoreContainer {
+    .countDetailStoreHeader {
+      display: flex;
+
+      button {
+        @include fontFSWH($secondary-font, 13px, 400, normal);
+        color: $black;
+        font-style: normal;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($secondary-font, 11px, 400, normal);
+        }
+      }
+    }
+    .countDetailStoreBody {
+      margin-top: 30px;
+      @media (max-width: $extra-large) {
+        margin-top: 10px;
+      }
+      .noDataFoundText {
+        padding: 7.5px;
+        color: $primary-text;
+        @include fontFSWH($primary-font, 16px, 400, normal);
+        font-style: normal;
+        border: none;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, normal);
+        }
+      }
+    }
+  }
+}

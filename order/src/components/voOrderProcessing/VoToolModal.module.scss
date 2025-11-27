@@ -1,0 +1,84 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.mainBox {
+  .tabName {
+    padding: 20px 0px;
+    h1 {
+      @include fontFSWH($secondary-font, 28px, 400, 38px);
+      text-transform: none;
+      @media screen and (max-width: $extra-large) {
+        @include fontFSWH($secondary-font, 24px, 400, 30px);
+      }
+    }
+  }
+  .tabBar {
+    background: $white;
+    border-radius: 10px;
+    @media (max-width: $extra-large) {
+    }
+
+    .tabScroller {
+      height: 45px;
+    }
+    .scrollButton {
+      padding-top: 10px;
+    }
+
+    .tabItems {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      font-style: normal;
+      text-transform: none;
+      color: $tertiary-text;
+      min-width: auto;
+      padding: 0;
+      margin: 5px 20px;
+
+      &:nth-child(1) {
+        margin-left: 0;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .activeColor {
+      color: $secondary-text;
+    }
+  }
+
+  .active {
+    background-color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      height: 1px;
+    }
+  }
+
+  .tabPanel {
+    position: relative;
+
+    .tabItem {
+      padding: 10px 0px;
+
+      @media (max-width: $extra-large) {
+        padding: 0px;
+      }
+    }
+  }
+
+  .buttonWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 16px;
+    margin-top: 10px;
+    .nextButton {
+      @include primary_button;
+    }
+    .doneButton {
+      @include primary_button;
+    }
+  }
+}

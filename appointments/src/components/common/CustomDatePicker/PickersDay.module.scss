@@ -1,0 +1,60 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.pickersDay {
+  display: inline-block;
+  border-radius: 50%;
+  cursor: pointer;
+
+  &.today {
+    background-color: transparent;
+    border: 1px solid $secondary-color;
+    font-weight: 400;
+  }
+
+  &.highlighted {
+    background-color: $secondary-color;
+    color: $white;
+    font-weight: 400;
+  }
+
+  &.selected {
+    background-color: $tertiary-text;
+    font-weight: 500;
+  }
+
+  &:hover {
+    background-color: $grey;
+    color: inherit;
+
+    &.highlighted {
+      background-color: $secondary-color;
+      color: $white;
+    }
+
+    &.today {
+      background-color: $grey;
+    }
+    &.selected {
+      background-color: $tertiary-text;
+    }
+  }
+
+  &:focus {
+    background-color: $grey;
+    color: inherit;
+
+    &.highlighted {
+      background-color: $secondary-color;
+      color: $white;
+    }
+
+    &.today {
+      background-color: $grey;
+    }
+
+    &.selected {
+      background-color: $tertiary-text;
+    }
+  }
+}

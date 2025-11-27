@@ -1,0 +1,50 @@
+name: Iris-UI-App-$(Date:yyyyMMdd)$(Rev:.r)
+
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - 'host/*'
+    exclude:
+      - 'pipelines/*'
+
+pr: none
+
+variables:
+ - group: iris-ui-uat-common-vg
+
+stages:
+ - template: ../shared/stage-build-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      buildConfiguration: '$(buildConfiguration)'
+      projectPath: 'host'
+      stage: uat
+      projectWorkingDirectory: '$(System.DefaultWorkingDirectory)/Iris-UI'
+      dependentProjects:
+            - host
+            - patient
+            - home
+            - intake
+            - appointments
+
+ - template: ../shared/stage-test-app.yml
+   parameters:
+      nodeVersion: '$(nodeVersion)'
+      projectPath: 'host'
+      stage: 'uat'
+     
+
+ - template: ../shared/stage-deploy-app.yml
+   parameters :
+        serviceConnection: 'no-iris-uat-sc'
+        agentName: 'no-iris-uat-pool'
+        resourceGroupName: 'no-iris-web-uat-sc-rg'
+        environmentName: 'no-iris-uat-sc-app-01'
+        stage: 'uat'
+        sourceSlotName: 'preview'
+        destSlotName: 'production'
+        moduleName: 'host'
+        notifyUsers: 'pnaik@nowoptics.com'

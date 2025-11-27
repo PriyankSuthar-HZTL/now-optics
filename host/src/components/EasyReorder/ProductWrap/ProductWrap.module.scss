@@ -1,0 +1,11 @@
+@import "../../../../../assets/styles/variables.scss";
+@import "../../../../../assets/styles/mixin.scss";
+
+.wrapper {
+  @include iris_container;
+  padding: 0;
+  .redirect {
+    min-width: 319px;
+    @include secondary_button;
+  }
+}

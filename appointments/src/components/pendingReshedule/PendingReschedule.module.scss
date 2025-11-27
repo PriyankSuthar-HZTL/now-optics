@@ -1,0 +1,10 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.pendingRescheduleWrapper {
+  @include marginTBLR(13px, 16px, 0px, 0px);
+  .pendingRescheduleButton {
+    @include tertiary_button;
+    width: 100%;
+  }
+}

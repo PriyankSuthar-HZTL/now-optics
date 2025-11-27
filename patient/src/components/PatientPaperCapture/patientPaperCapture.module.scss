@@ -1,0 +1,36 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.pageHeadingSection {
+  display: flex;
+  justify-content: space-between;
+  .pageHeadingItems {
+    align-items: center;
+    align-self: center;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .headingIcon {
+    margin-left: 20px;
+    cursor: pointer;
+  }
+
+  .uploadButton {
+    @include primary_button;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 16px);
+    }
+  }
+}
+
+.actionIcon {
+  display: flex;
+  justify-content: flex-start !important;
+  column-gap: 12px;
+}
+
+.iconStyle {
+  cursor: pointer;
+}

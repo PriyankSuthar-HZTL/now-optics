@@ -1,0 +1,63 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/_mixin.scss";
+
+.AvailableRebateWrapper {
+  @include iris_container;
+
+  .tableWrapper {
+    min-height: 40vh;
+    height: 100%;
+    .rebateNoteText {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .heading {
+        @include fontFSWH($primary-font, 17px, 400, 20px);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 400, 20px);
+        }
+      }
+
+      .exclusiveText {
+        @include fontFSWH($primary-font, 17px, 700, 20px);
+        color: var(--primary-color);
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 15px, 700, 20px);
+        }
+      }
+    }
+
+    .rebateCard {
+      margin: 30px 0px;
+      .rebateHeading {
+        padding-left: 10px;
+        .manufacturerDetails {
+          @include fontFSWH($secondary-font, 22px, 500, 24px);
+          color: $primary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 17px, 500, 20px);
+          }
+        }
+        .manufacturerUrlDetails {
+          @include fontFSWH($secondary-font, 22px, 500, 24px);
+          color: $primary-text;
+          cursor: pointer;
+          text-decoration: underline;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 17px, 500, 20px);
+          }
+        }
+      }
+    }
+
+    .orangeAsterik {
+      color: var(--primary-color);
+      @include fontFSWH($primary-font, 15px, 700, 20px);
+    }
+  }
+}

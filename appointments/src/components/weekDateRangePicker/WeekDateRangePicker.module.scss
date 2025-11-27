@@ -1,0 +1,120 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.weekDateRangeWrapper {
+  div {
+    @include displayFlex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+
+    .prevButtonWrapper {
+      @include displayFlex;
+      @include marginTBLR(0px, 0px, 0px, 80px);
+      align-items: center;
+      .hideButton {
+        visibility: hidden;
+      }
+    }
+
+    .dateTextWrapper {
+      @include displayFlex;
+      width: 100%;
+      max-width: 500px;
+      flex-direction: column;
+      justify-content: center;
+
+      .weekNumberWrapper {
+        @include paddingTBLR(0px, 12px, 0px, 0px);
+        width: 100%;
+        text-align: center;
+
+        p {
+          @include fontFSWH($secondary-font, 24px, 400px, 32px);
+          width: 100%;
+          color: $secondary-text;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 20px, 400, 25px);
+          }
+        }
+
+        .weekRangePickerStyle {
+          input {
+            display: none;
+          }
+          fieldset {
+            display: none;
+          }
+        }
+      }
+
+      .dateWrapper {
+        @include displayFlex;
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        .weekStartDateWrapper {
+          @include displayFlex;
+          flex-direction: row;
+          justify-content: center;
+          align-items: center;
+
+          p {
+            @include fontFSWH($primary-font, 20px, 400, 24px);
+            color: $primary-text;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+            }
+          }
+
+          img {
+            @include marginTBLR(0px, 0px, 5px, 0px);
+          }
+        }
+
+        .dateSeprator {
+          @include marginTBLR(0px, 0px, 16px, 16px);
+          color: $primary-text;
+        }
+
+        .weekEndDateWrapper {
+          @include displayFlex;
+          flex-direction: row;
+          justify-content: center;
+          align-items: center;
+
+          p {
+            @include fontFSWH($primary-font, 20px, 400, 24px);
+            color: $primary-text;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 16px, 400, 20px);
+            }
+          }
+
+          img {
+            @include marginTBLR(0px, 0px, 5px, 0px);
+          }
+        }
+      }
+    }
+
+    .nextButtonWrapper {
+      @include displayFlex;
+      @include marginTBLR(0px, 0px, 80px, 0px);
+
+      align-items: center;
+      .hideButton {
+        display: hidden;
+      }
+    }
+
+    .hideButton {
+      visibility: hidden;
+    }
+  }
+}

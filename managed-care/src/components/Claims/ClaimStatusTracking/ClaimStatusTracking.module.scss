@@ -1,0 +1,58 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $primary-border;
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+    .crossBtn {
+      min-width: 40px;
+    }
+  }
+  .claimStatusTrackingWrapper {
+    .claimStatusTrackingContainer {
+      @include iris_container;
+      padding: 0px;
+      .tableContainer {
+        background: $white;
+        border: 1px solid $white;
+        border-radius: 10px;
+        color: $secondary-text;
+        @media (max-width: $extra-large) {
+          padding: 20px;
+        }
+        padding: 30px;
+        .claimStatusTrackingHeader {
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          .headerRight {
+            .addRemarkButton {
+              @include primary_button;
+            }
+          }
+        }
+      }
+    }
+    .claimStatusTrackingTableTextIconWrapper {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      align-items: center;
+
+      .claimStatusTrackingTableHeadIcon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+  }
+}

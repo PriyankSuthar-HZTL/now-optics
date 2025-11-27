@@ -1,0 +1,44 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.customTabsContainer {
+  .customTab {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    min-height: 30px;
+    min-width: auto;
+    margin-right: 20px;
+    padding: 0;
+  }
+
+  .customTabSelected {
+    color: $primary-text;
+  }
+
+  span[class^="MuiTabs-indicator"] {
+    background-color: $black;
+  }
+
+  .claimDetailsTabs {
+    .customTab {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      text-transform: none;
+      color: $secondary-text;
+      align-items: flex-start;
+    }
+
+    .customTabSelected {
+      color: $primary-text;
+      border-bottom: 1px solid $black;
+    }
+
+    .customTabsIndicator {
+      display: none;
+    }
+  }
+}

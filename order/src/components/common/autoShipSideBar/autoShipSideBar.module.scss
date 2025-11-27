@@ -1,0 +1,202 @@
+@import "../../../../../assets/styles/_variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.autoShipSectionWrapper {
+  width: 500px;
+  @media (max-width: $medium) {
+    width: 100%;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $secondary-color;
+    padding: 10px;
+    .headingText {
+      @include fontFSWH($primary-font, 20px, 500, 24px);
+      color: $white;
+    }
+    .closeIcon {
+      cursor: pointer;
+    }
+  }
+  .autoShipBody {
+    padding: 0px 20px;
+    .productDetails {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      .product {
+        display: flex;
+        flex-direction: column;
+        .productWrapper {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          @media (max-width: $medium) {
+            gap: 5px;
+          }
+          .productName {
+            @include fontFSWH($primary-font, 16px, 500, 20px);
+            color: $secondary-text;
+            @media (max-width: $medium) {
+              @include fontFSWH($primary-font, 14px, 400, 20px);
+            }
+          }
+        }
+      }
+      .price {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        .strikedPrice {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $secondary-text;
+          text-decoration: line-through;
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 14px, 400, 20px);
+          }
+        }
+        .discountedPrice {
+          @include fontFSWH($primary-font, 16px, 500, 20px);
+          color: $black;
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 14px, 500, 20px);
+          }
+        }
+      }
+    }
+    .qtyDetails {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 10px;
+      .qtyDetailsWrapper {
+        width: fit-content;
+        border: 1px solid $primary-border;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        .qtyUpdateWrapper {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 30px;
+          .eyeLabel {
+            @include fontFSWH($primary-font, 13px, 500, 20px);
+          }
+          .qtyUpdate {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            .box {
+              width: 100%;
+            }
+
+            .updateImage {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+    .frequencyOptions {
+      display: flex;
+      flex-direction: row;
+      margin-top: 15px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      .frequencyOption {
+        @include secondary_button;
+        margin: 0;
+        &:hover {
+          background: transparent;
+          color: $secondary-text;
+          svg > path {
+            fill: none;
+          }
+        }
+        svg > path {
+          stroke: $secondary-text;
+          fill: none;
+        }
+        border: 1px solid $primary-border;
+        min-width: 90px;
+        gap: 10px;
+        @media (max-width: $medium) {
+          padding: 20px 15px;
+        }
+        @media (max-width: $small) {
+          padding: 20px 10px;
+          gap: 5px;
+        }
+        .frequencyLabel {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $secondary-text;
+
+          @media (max-width: $medium) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+      }
+      .selectedFrequency {
+        @include secondary_button;
+        min-width: 90px;
+        margin: 0;
+        @media (max-width: $medium) {
+          padding: 20px 15px;
+        }
+        @media (max-width: $small) {
+          padding: 20px 10px;
+          gap: 5px;
+        }
+        &:hover svg > path {
+          stroke: $white;
+          fill: none;
+        }
+        &:hover .frequencyLabel {
+          color: $white;
+          transition: all 0.5s ease;
+        }
+        svg > path {
+          stroke: $primary-color;
+          fill: none;
+        }
+        .frequencyLabel {
+          color: $primary-color;
+        }
+      }
+      .frequencyOption:hover {
+        cursor: pointer;
+      }
+    }
+
+    .selectText {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+      color: $primary-text;
+      margin-top: 15px;
+    }
+    .footer {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      row-gap: 20px;
+      .confirmButton {
+        @include primary_button;
+        justify-content: center;
+        width: 150px;
+        cursor: pointer;
+      }
+      .removeLink {
+        color: $secondary-text;
+        border-bottom: 1px solid $tertiary-text;
+        @include fontFSWH($primary-font, 13px, 400, 16px);
+        cursor: pointer;
+      }
+    }
+  }
+}

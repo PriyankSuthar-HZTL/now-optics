@@ -1,0 +1,32 @@
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/mixin";
+
+.productWrapper {
+  display: flex;
+  flex-direction: row;
+  @media (max-width: $medium) {
+    flex-direction: column;
+  }
+  .leftSection {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    height: 100%;
+    padding-right: 35px;
+    @media (max-width: $medium) {
+      width: 100%;
+      padding: 0;
+    }
+  }
+  .rightSection {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    padding-left: 35px;
+    @media (max-width: $medium) {
+      width: 100%;
+      padding: 0 24px;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+@import "../../../../.././assets/styles/_variables.scss";
+@import "../../../../.././assets/styles/_mixin.scss";
+
+
+
+.openingScript {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contentHeading {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: $black;
+    @include fontFSWH($primary-font, 1.2rem, 600, 19px);
+}
+
+.contentCopy {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.icon20 {
+    color: $primary-color !important;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.copiedIcon {
+    color: $green;
+    font-size: 20px;
+    margin-left: 0.5em;
+}
+
+.contentCard {
+    min-height: 80px;
+    height: auto;
+    resize: none;
+    background: $grey;
+    border-radius: 5px;
+    padding: 1rem;
+    border: 1px solid $grey;
+    color: $black;
+    @include fontFSWH($primary-font, 1rem, 400, 20px);
+}

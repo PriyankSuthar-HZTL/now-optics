@@ -1,0 +1,26 @@
+@import "../../../../../assets/styles/variables";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.allJobSheetWrapper {
+  .closeIcon {
+    display: flex;
+    justify-content: flex-end;
+    .crossIcon {
+      cursor: pointer;
+    }
+    margin-bottom: 20px;
+  }
+  .jobSheetHeader {
+    display: flex;
+    justify-content: flex-end;
+    .printButton {
+      @include primary_button;
+    }
+  }
+
+  @media print {
+    .jobSheetBody {
+      page-break-after: always;
+    }
+  }
+}

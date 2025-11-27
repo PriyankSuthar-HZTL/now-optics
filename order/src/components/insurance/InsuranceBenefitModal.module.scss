@@ -1,0 +1,89 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixin";
+
+.insuranceModalContainer {
+  .borderBtm {
+    padding-bottom: 10px;
+    border-bottom: 1px solid $secondary-text;
+  }
+
+  .modalHeading {
+    @include fontFSWH($primary-font, 20px, 400, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+    }
+  }
+  .modalInner {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  .addInsuranceGrid {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    @media (max-width: $small) {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 10px;
+    }
+    .orderGroupId {
+      @include fontFSWH($primary-font, 16px, 400, normal);
+    }
+    .addInsuranceBtn {
+      @include primary_button;
+      width: 180px;
+    }
+  }
+  .endButtonGrid {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+    .paperCaptureBtn {
+      @include primary_button;
+      width: 180px;
+      margin-right: 8px;
+    }
+    .applyInsuranceBtn {
+      @include primary_button;
+      width: 180px;
+    }
+  }
+  .collapsableCell {
+    display: flex;
+    justify-content: space-between;
+    span {
+      margin-top: 2px;
+      margin-right: 5px;
+      display: inline-block;
+    }
+  }
+  .selectInput {
+    width: 100%;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+
+    fieldset {
+      border-radius: 10px;
+    }
+  }
+
+  .disabledRow {
+    opacity: 0.8;
+    background-color: $primary-border;
+  }
+
+  .copayInput {
+    background-color: $primary-border;
+    cursor: none;
+    min-width: 100px;
+  }
+
+  .cursorPointer {
+    cursor: pointer;
+    min-width: 100px;
+  }
+}

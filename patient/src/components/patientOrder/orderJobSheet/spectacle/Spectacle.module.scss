@@ -1,0 +1,318 @@
+// All common styles for job sheet component
+@import "../../../../../../assets/styles/variables";
+@import "../../../../../../assets/styles/_mixin.scss";
+
+.rootContainer {
+  overflow-y: auto;
+  padding: 10px;
+  max-height: 82vh;
+  position: relative;
+  @media print {
+    overflow-y: visible;
+    width: 11in;
+    height: 8.3in;
+  }
+}
+
+.headingOne {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 28px, 500, normal);
+}
+
+.headingTwo {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 20px, 400, normal);
+}
+
+.mr20 {
+  margin-right: 20px;
+}
+
+.mt5 {
+  margin-top: 16px;
+}
+
+.ml60 {
+  margin-left: 110px;
+}
+
+.ml30 {
+  margin-left: 25px;
+}
+
+.orderNumberBarcodeContainer {
+  display: inline-flex;
+  align-items: center;
+  svg {
+    height: 50px;
+  }
+}
+
+.bphTable {
+  margin-top: 10px;
+  .commonTable {
+    width: 100%;
+    td {
+      padding: 5px;
+    }
+    th {
+      padding: 5px;
+    }
+  }
+}
+.prismTable {
+  margin-top: 10px;
+  .commonTable {
+    width: 100%;
+    td {
+      padding: 5px;
+    }
+    th {
+      padding: 5px;
+    }
+  }
+}
+
+.listLabel {
+  color: $black;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+}
+
+.listLabelValue {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 10px, 400, normal);
+  padding-left: 10px;
+}
+
+.positionStamp {
+  position: absolute;
+  top: 70px;
+  left: 100px;
+}
+
+.listlabelContainer {
+  margin-top: 15px;
+}
+
+.listLabelRow {
+  margin: 8px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.commonTable {
+  border-collapse: collapse;
+  td {
+    border: 1px solid $black;
+    text-align: center;
+    @include fontFSWH($primary-font, 12px, 400, 14px);
+    padding: 2px 10px;
+  }
+  th {
+    border: 1px solid $black;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 12px, 500, 14px);
+    padding: 2px 10px;
+  }
+  .noBorder {
+    border: none;
+  }
+}
+
+.barcodeContainer {
+  position: relative;
+  height: 430px;
+
+  .alignEndOrder {
+    position: absolute;
+    transform: scale(0.6);
+    width: 240px;
+    right: -35px;
+    top: -30px;
+  }
+
+  .alignEndReveived {
+    position: absolute;
+    transform: scale(0.6);
+    width: 240px;
+    right: -35px;
+    top: 68px;
+  }
+
+  .alignEndNotify {
+    position: absolute;
+    transform: scale(0.6);
+    width: 240px;
+    right: -35px;
+    top: 165px;
+  }
+
+  .dispensedBarcode {
+    position: absolute;
+    transform: scale(0.6);
+    width: 240px;
+    right: -35px;
+    top: 263px;
+  }
+
+  .barcodeText {
+    @include fontFSWH($primary-font, 14px, 400, normal);
+    color: $secondary-text;
+    text-align: center;
+  }
+
+  .centerGrid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.balanceDueContainer {
+  padding: 10px;
+  .textStyle {
+    padding: 10px;
+    margin-top: 20px;
+    border: 3px solid $secondary-text;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+.dateContainer {
+  .textStyle {
+    padding: 10px;
+    margin-top: 20px;
+    text-align: center;
+    text-transform: none;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+  }
+}
+.julianDateContainer {
+  color: $secondary-text;
+  @include fontFSWH($primary-font, 28px, 500, normal);
+  margin-left: 210px;
+  margin-top: 10px;
+}
+
+.modalHeader {
+  .closeIcon {
+    padding: 10px;
+    cursor: pointer;
+  }
+}
+
+.btnWrapper {
+  .printButton {
+    @include primary_button;
+    max-width: fit-content;
+    width: fit-content;
+  }
+}
+
+.rthContainer {
+  .commonTableRth {
+    border-collapse: collapse;
+    width: 100%;
+    td {
+      border: 1px solid $black;
+      text-align: center;
+      @include fontFSWH($primary-font, 12px, 400, 12px);
+      padding: 5px;
+    }
+    th {
+      border: 1px solid $black;
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 12px, 500, 12px);
+      padding: 5px;
+    }
+    .noBorder {
+      border: none;
+    }
+  }
+}
+
+.serviceTable {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  .commonTableSingleRow {
+    border-collapse: collapse;
+    td {
+      border: 1px solid $black;
+      text-align: center;
+      @include fontFSWH($primary-font, 12px, 400, 12px);
+      padding: 2px 38px;
+    }
+    th {
+      border: 1px solid $black;
+      color: $secondary-text;
+      @include fontFSWH($primary-font, 12px, 500, 12px);
+      padding: 2px 66px;
+    }
+    .noBorder {
+      border: none;
+    }
+  }
+}
+
+.storeCodeStyle {
+  position: absolute;
+  margin-top: 160px;
+  margin-left: 6px;
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 32px, 500, normal);
+  }
+}
+
+.patientNameContainer {
+  span {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 14px, 500, normal);
+  }
+}
+
+.orderBarcodeVertical {
+  transform: rotate(270deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .barcodeText {
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 32px, 500, normal);
+    text-align: center;
+  }
+}
+
+.shipToPatientContainer {
+  margin-top: 20px;
+  .textStyle {
+    border: 3px solid $secondary-text;
+    text-align: center;
+    color: $secondary-text;
+    @include fontFSWH($primary-font, 28px, 500, normal);
+    padding: 10px;
+  }
+}
+
+.productBarcode {
+  width: 80px;
+  svg {
+    width: 100%;
+    height: 50px;
+  }
+}
+
+@media print {
+  .btnWrapper {
+    display: none;
+  }
+  .closeIcon {
+    display: none;
+  }
+}

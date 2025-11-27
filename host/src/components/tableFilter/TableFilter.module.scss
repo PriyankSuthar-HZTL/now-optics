@@ -1,0 +1,144 @@
+@import "../../../../assets/styles/_variables.scss";
+@import "../../../../assets/styles/_mixin.scss";
+
+.filterContainer {
+  top: 5px;
+  left: -30px;
+
+  .filterWrapper {
+    background: $white;
+    border: 1px solid $tertiary-text;
+    border-radius: 10px;
+    width: 436px;
+    height: fit-content;
+    padding: 20px;
+
+    @media (max-width: $extra-large) {
+      padding: 15px;
+      width: 360px;
+    }
+    @media (max-width: $small) {
+      width: 200px;
+    }
+
+    .headingStyle {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      font-style: normal;
+      color: $black;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+    .dropdownStyle {
+      background: $white;
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      margin-top: 20px;
+      @media (max-width: $small) {
+        margin-top: 10px;
+        height: 36px;
+      }
+
+      @media (max-width: $extra-large) {
+        padding: 7.5px 15px;
+        height: 36px;
+      }
+
+      & > fieldset {
+        border-color: transparent !important;
+      }
+      & > div {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        font-style: normal;
+        color: $secondary-text;
+        padding: 15px;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+          padding: 6.5px;
+        }
+      }
+    }
+
+    .textInput {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      background: $white;
+      border: 1px solid $tertiary-text;
+      border-radius: 10px;
+      margin-top: 20px;
+      font-style: normal;
+      color: $secondary-text;
+
+      & > input {
+        padding: 14px 15px;
+      }
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+      @media (max-width: $small) {
+        margin-top: 10px;
+        height: 36px;
+      }
+
+      & > fieldset {
+        border-color: transparent !important;
+      }
+    }
+    .inputError {
+      border: 1px solid $red;
+    }
+
+    .errorText {
+      @include fontFSWH($primary-font, 16px, 400, 20px);
+      color: $red;
+      margin-left: 10px;
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 17px);
+      }
+    }
+
+    .errorContainer {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      margin-top: 8px;
+      & > span {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        margin-left: 8px;
+        color: $red;
+
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 13px, 400, 17px);
+        }
+      }
+    }
+
+    .actionWrapper {
+      display: flex;
+      margin: 30px 0px;
+      .filterButton {
+        @include primary_button;
+      }
+      .clearButton {
+        @include tertiary_button;
+        margin-left: 20px;
+      }
+      @media (max-width: $small) {
+        margin: 15px 0px;
+      }
+    }
+  }
+}
+.menuItemStyle {
+  & > li {
+    @include fontFSWH($primary-font, 16px, 400, 20px);
+    font-style: normal;
+    color: $secondary-text;
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 13px, 400, 17px);
+    }
+  }
+}

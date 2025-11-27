@@ -1,0 +1,295 @@
+@import "../../../../../assets/styles/_variables.scss";
+@import "../../../../../assets/styles/_mixin.scss";
+
+.modalWrapper {
+  .formBtnContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+
+    .addBtn {
+      @include primary_button;
+      margin-top: 20px;
+    }
+  }
+
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid $primary-border;
+    padding-bottom: 10px;
+
+    .modalHeading {
+      @include fontFSWH($primary-font, 20px, 400, 24px);
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+      }
+    }
+  }
+
+  .tabPanel {
+    &div {
+      padding: 0;
+      margin-top: 20px;
+    }
+  }
+
+  .checkBoxContainer {
+    margin-top: 28px;
+    height: 3rem;
+  }
+
+  .multiselectContainer {
+    padding-top: 10px !important;
+  }
+
+  .doctorInfoHeading {
+    @include fontFSWH($primary-font, 20px, 500, 24px);
+
+    @media (max-width: $extra-large) {
+      @include fontFSWH($primary-font, 16px, 500, 20px);
+    }
+  }
+
+  .addNewWrapper {
+    overflow-y: auto;
+    max-height: 70vh;
+    padding-right: 5px;
+
+    .addNewContainer {
+      .addNewHeadingCard {
+        box-shadow: none;
+        font: $primary-font;
+      }
+
+      .addNewHeadingCardHeader {
+        cursor: pointer;
+        border-radius: 5px;
+        border: 1px solid $primary-border;
+        background: $white;
+        padding: 20px 15px;
+        margin-top: 10px;
+
+        @media (max-width: $extra-large) {
+          padding: 10px 15px;
+        }
+
+        .addNewHeaderAction {
+          align-self: center;
+        }
+
+        h6 {
+          @include fontFSWH($primary-font, 20px, 400, 24px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+        }
+      }
+
+      .addNewHeaderItemContainer {
+        margin-bottom: 20px;
+
+        .addNewHeaderItemHeading {
+          color: $secondary-text;
+          font-size: 15px;
+          font: $primary-font;
+        }
+
+        .addNewHeaderItemContent {
+          color: $tertiary-text;
+          font-size: 15px;
+          margin-top: 0px;
+          font: $primary-font;
+        }
+      }
+
+      .claimPaymentsAddCheckOrPaymentInfoCard {
+        box-shadow: none;
+        font: $primary-font;
+        padding: 0px;
+
+        .claimPaymentsAddCheckOrPaymentInfoCardContent {
+          padding: 0px 0px 16px 0px;
+        }
+      }
+
+      .claimPaymentsAddCheckOrPaymentInfoCardHeader {
+        cursor: pointer;
+        border-radius: 5px;
+        border: 1px solid $primary-border;
+        background: $white;
+        padding: 20px 15px;
+        margin-top: 10px;
+
+        @media (max-width: $extra-large) {
+          padding: 10px 15px;
+        }
+
+        .claimPaymentsAddCheckOrPaymentInfoAction {
+          align-self: center;
+        }
+
+        h6 {
+          @include fontFSWH($primary-font, 20px, 400, 24px);
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+          }
+        }
+      }
+
+      .claimPaymentsAddCheckOrPaymentInfoContainer {
+        overflow-y: auto;
+        padding: 0;
+
+        .ClaimPaymentsTableHeadCell {
+          padding: 16px 10px 16px 10px;
+        }
+
+        .ClaimPaymentsTableBodyCell {
+          padding: 16px 10px 16px 10px;
+          height: 20px;
+        }
+
+        .claimPaymentsAddCheckOrPaymentInfoTable {
+          width: 100%;
+          padding-left: 20px;
+        }
+
+        .formGroup {
+          margin-top: 10px;
+          width: 100%;
+          height: 100%;
+
+          .inputLabel {
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            padding-top: 10px;
+            color: $black;
+            padding-bottom: 10px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+          }
+
+          .autoCompleteInput {
+            margin: auto;
+            width: 100%;
+
+            input {
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+            }
+            fieldset {
+              border-radius: 10px;
+            }
+          }
+
+          .textInput {
+            margin: auto;
+            width: 100%;
+
+            input {
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 16px);
+                padding: 10px 15px;
+              }
+            }
+
+            label {
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+            }
+
+            fieldset {
+              border-radius: 10px;
+            }
+          }
+
+          .selectInput {
+            width: 100%;
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            padding-top: 2px;
+            color: $black;
+            padding-bottom: 2px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+
+            .menuItem {
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+              color: $black;
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 16px);
+              }
+            }
+
+            fieldset {
+              border-radius: 10px;
+            }
+          }
+
+          .isCorrectionheckBoxGrid {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+          }
+
+          .checkBoxLabel {
+            width: fit-content;
+            @include fontFSWH($primary-font, 15px, 400, 18px);
+            padding-top: 10px;
+            color: $black;
+            padding-bottom: 10px;
+
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 16px);
+            }
+
+            .checkBoxLabelText {
+              @include fontFSWH($primary-font, 15px, 400, 18px);
+
+              @media (max-width: $extra-large) {
+                @include fontFSWH($primary-font, 13px, 400, 16px);
+              }
+            }
+          }
+        }
+
+        .addBtn {
+          @include primary_button;
+          margin-top: 20px;
+        }
+
+        .btnMargin {
+          margin-right: 10px;
+          margin-top: 0;
+        }
+
+        .clearBtn {
+          @include secondary_button;
+          margin-top: 20px;
+          margin-bottom: 0px;
+        }
+
+        .errorHelperText {
+          color: $red;
+          margin-left: 14px;
+        }
+
+        .formBtnContainer {
+          display: flex;
+          flex-direction: row;
+          justify-content: flex-end;
+          align-items: center;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,220 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`testing  renders the component correctly 1`] = `
+<div
+  class="iris_table orderTableContainer"
+  data-testid="order-history"
+>
+  <div
+    class="MuiTableContainer-root orderHistoryTable css-rorn0c-MuiTableContainer-root"
+  >
+    <table
+      aria-label="a dense table"
+      class="MuiTable-root css-rqglhn-MuiTable-root"
+    >
+      <thead
+        class="MuiTableHead-root css-15wwp11-MuiTableHead-root"
+      >
+        <tr
+          class="MuiTableRow-root MuiTableRow-head css-1q1u3t4-MuiTableRow-root"
+        >
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Order #
+              </span>
+              <div
+                class="tableHeadIcons"
+              >
+                <div
+                  data-testid="sort-click-Id"
+                />
+              </div>
+            </div>
+          </th>
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Qty
+              </span>
+              <div
+                class="tableHeadIcons"
+              >
+                <div
+                  data-testid="sort-click-Quantities"
+                />
+              </div>
+            </div>
+          </th>
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Ordered
+              </span>
+              <div
+                class="tableHeadIcons"
+              >
+                <div
+                  data-testid="sort-click-OrderDate"
+                />
+              </div>
+            </div>
+          </th>
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Status
+              </span>
+              <div
+                class="tableHeadIcons"
+              >
+                <div
+                  data-testid="sort-click-Status"
+                />
+              </div>
+            </div>
+          </th>
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Total
+              </span>
+              <div
+                class="tableHeadIcons"
+              >
+                <div
+                  data-testid="sort-click-Total"
+                />
+              </div>
+            </div>
+          </th>
+          <th
+            class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeMedium tableHeadContent css-1ygcj2i-MuiTableCell-root"
+            scope="col"
+          >
+            <div
+              class="textIconWrapper"
+            >
+              <span
+                class="tableHeadText"
+              >
+                Action
+              </span>
+              <div
+                class="tableHeadIcons"
+              />
+            </div>
+          </th>
+        </tr>
+      </thead>
+      <tbody
+        class="MuiTableBody-root css-apqrd9-MuiTableBody-root"
+      >
+        <tr
+          class="MuiTableRow-root css-1q1u3t4-MuiTableRow-root"
+        >
+          <th
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root"
+            scope="row"
+          >
+            5
+          </th>
+          <td
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root"
+            data-testid="quantity-0"
+          >
+            1
+             items
+          </td>
+          <td
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root"
+          >
+            05/24/2023 02:46 AM
+          </td>
+          <td
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root"
+          >
+            Cancelled
+          </td>
+          <td
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeMedium tableRowContent css-1ex1afd-MuiTableCell-root"
+          >
+            $
+            -26.00
+          </td>
+          <td
+            class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignLeft MuiTableCell-sizeMedium tableRowContent actions css-1ex1afd-MuiTableCell-root"
+          >
+            <div
+              class="MuiBox-root css-0"
+            >
+              <Image
+                alt="print"
+                class="printIcon"
+                data-nimg="1"
+                decoding="async"
+                height="24"
+                src=""
+                style="color: transparent;"
+                width="25"
+              />
+            </div>
+            <div
+              class="MuiBox-root css-0"
+            >
+              <Image
+                alt="reorder"
+                class="reorderIcon"
+                data-nimg="1"
+                decoding="async"
+                height="24"
+                src=""
+                style="color: transparent;"
+                width="25"
+              />
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div
+    class="paginationStyle MuiBox-root css-0"
+  />
+</div>
+`;

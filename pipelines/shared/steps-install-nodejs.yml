@@ -1,0 +1,41 @@
+
+parameters:
+    - name: nodeVersion
+      default: '16.x'
+    - name: projectPath
+      default: 'host'
+
+steps:
+
+   - task: CmdLine@2
+     inputs:
+      script: |
+        echo  '$(System.DefaultWorkingDirectory)'
+              
+   - task: NodeTool@0
+     displayName: 'Install Node.js - ${{ parameters.nodeVersion }}'
+     continueOnError: true
+     inputs:
+        versionSpec:  '${{ parameters.nodeVersion }}'
+
+   - task: Cache@2
+     enabled: true
+     continueOnError: true
+     inputs:
+        key: 'npm | "$(Agent.OS)" | ${{ parameters.projectPath }}/package-lock.json'
+        restoreKeys: |
+          npm | "$(Agent.OS)"
+        path: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}/node_modules'
+     displayName: 'Cache ${{ parameters.projectPath }} Dependencies'        
+  
+   - task: Npm@1
+     enabled: true
+     displayName: 'Installing packages for ${{ parameters.projectPath }} '
+     continueOnError: true
+     inputs:
+        command: 'install'
+        verbose: true
+        workingDir: '$(System.DefaultWorkingDirectory)/${{ parameters.projectPath }}'
+  
+
+   

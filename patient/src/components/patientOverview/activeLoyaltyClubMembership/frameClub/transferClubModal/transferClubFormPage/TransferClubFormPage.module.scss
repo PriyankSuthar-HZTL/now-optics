@@ -1,0 +1,152 @@
+@import "../../../../../../../../assets/styles/_variables.scss";
+@import "../../../../../../../../assets/styles/_mixin.scss";
+
+.transferClubFormPageContainer {
+  .dataWrapper {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0px;
+    .profileDataSection {
+      display: flex;
+      margin: 0 16px;
+      column-gap: 50px;
+      @media (max-width: $extra-large) {
+        column-gap: 30px;
+      }
+
+      .circleWrapper {
+        .circle {
+          display: flex;
+          flex-direction: column;
+          margin: 20px 0px;
+          border-radius: 50%;
+          text-align: center;
+          @include fontFSWH($secondary-font, 42px, 400, 114px);
+          font-style: normal;
+          color: $black;
+          justify-content: center;
+          background: $primary-bg;
+          height: 90px;
+          width: 90px;
+          outline: 1px solid #acabab;
+          outline-offset: 5px;
+          z-index: 99;
+        }
+        .nameSpan {
+          text-transform: capitalize;
+          @include fontFSWH($secondary-font, 16px, 400, 20px);
+          color: $primary-text;
+          text-align: center;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($secondary-font, 13px, 400, 17px);
+            padding-left: 5px;
+          }
+        }
+      }
+      .contentSection {
+        overflow-wrap: break-word;
+        flex: 1 1 40%;
+
+        .labelStyle {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $primary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        .profileDataStyle {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+          color: $secondary-text;
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, 17px);
+          }
+        }
+        .captitalize {
+          text-transform: capitalize;
+        }
+      }
+    }
+    .frameClubDataSection {
+      flex: 1 1 40%;
+
+      .frameClubStyle {
+        @include fontFSWH($primary-font, 18px, 400, 24px);
+        color: $primary-text;
+        @media (max-width: $extra-large) {
+          @include fontFSWH($primary-font, 16px, 400, 20px);
+        }
+      }
+      .frameClubContent {
+        margin-bottom: 8px;
+        .frameClubDetailText {
+          .frameClubStyle {
+            @include fontFSWH($primary-font, 16px, 400, 20px);
+            color: $secondary-text;
+            @media (max-width: $extra-large) {
+              @include fontFSWH($primary-font, 13px, 400, 17px);
+            }
+          }
+        }
+      }
+    }
+  }
+  .formWrapper {
+    display: flex;
+    flex-direction: column;
+    .formFieldsWrapper {
+      display: flex;
+      margin-bottom: 20px;
+      .labelFieldSection {
+        display: flex;
+        flex-direction: column;
+        max-width: 340px;
+        width: 100%;
+        margin-right: 20px;
+        @media (max-width: $extra-large) {
+          max-width: 280px;
+        }
+        .formLabel {
+          color: $primary-text;
+          @include fontFSWH($primary-font, 16px, 400, normal);
+          font-style: normal;
+          margin-top: 20px;
+
+          @media (max-width: $extra-large) {
+            @include fontFSWH($primary-font, 13px, 400, normal);
+          }
+        }
+      }
+    }
+    .transferBtn {
+      @include primary_button;
+    }
+  }
+  .textInput {
+    margin: 0px;
+
+    > div {
+      margin-top: 9px;
+      margin-bottom: 0px;
+      border-radius: 10px;
+
+      @media (max-width: $extra-large) {
+        height: 36px;
+      }
+    }
+
+    input {
+      @include fontFSWH($primary-font, 16px, 400, 18px);
+      text-align: left;
+      height: auto;
+
+      @media (max-width: $extra-large) {
+        @include fontFSWH($primary-font, 13px, 400, 15px);
+      }
+    }
+
+    fieldset {
+      border-radius: 10px;
+      border: 1px solid $secondary-text;
+    }
+  }
+}

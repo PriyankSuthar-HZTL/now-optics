@@ -1,0 +1,286 @@
+@import "../../../../../../../assets/styles/variables";
+@import "../../../../../../../assets/styles/mixin";
+
+.overviewWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: 24px;
+  @media (max-width: $medium) {
+    padding: 0 24px;
+    row-gap: 20px;
+  }
+  @media (max-width: $small) {
+    row-gap: 16px;
+  }
+  .name {
+    @include fontFSWH($secondary-font, 28px, 500, 35px);
+    color: $primary-text;
+    display: block;
+
+    @media (max-width: $small) {
+      @include fontFSWH($secondary-font, 24px, 500, 28px);
+    }
+  }
+  .middleContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+  }
+  .priceTagContainer {
+    display: flex;
+    align-items: center;
+    column-gap: 11px;
+    .lineThroughPrice {
+      @include fontFSWH($primary-font, 21px, 500, 25px);
+      color: $tertiary-text;
+      text-decoration: line-through;
+    }
+    .price {
+      @include fontFSWH($primary-font, 21px, 500, 25px);
+      color: $primary-text;
+    }
+  }
+  .highlightedTag {
+    display: flex;
+    column-gap: 8px;
+    .tagWrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 4px 12px;
+      background-color: color-mix(
+        in srgb,
+        var(--primary-color) 20%,
+        transparent
+      );
+      border-radius: 8px;
+      .tagText {
+        @include fontFSWH($primary-font, 12px, 500, 25px);
+        color: $primary-text;
+      }
+    }
+  }
+  .buttonSection {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+    @media (max-width: $medium) {
+      row-gap: 6px;
+    }
+    .disableForStockZero {
+      cursor: not-allowed !important;
+      pointer-events: unset !important;
+    }
+
+    .addToCartButton {
+      @include secondary_button;
+      padding: 12px 18px;
+      column-gap: 12px;
+      height: 43px;
+      width: 60%;
+      @include fontFSWH($primary-font, 14px, 600, 18px);
+      text-transform: uppercase;
+      margin: 0;
+      @media (max-width: $extra-large) {
+        width: 70%;
+      }
+      @media (max-width: $large) {
+        width: 100%;
+      }
+      &.disableForStockZero {
+        background-color: $primary-bg;
+        border: 1px solid $tertiary-text;
+        color: $tertiary-text;
+      }
+    }
+  }
+  .packsContainer {
+    display: flex;
+    row-gap: 4px;
+    column-gap: 8px;
+    @media (max-width: $large) {
+      width: 100%;
+    }
+    .pack {
+      @include fontFSWH($primary-font, 12px, 500, 18px);
+      width: 135px;
+      border: 1px solid $tertiary-text;
+      border-radius: 8px;
+      background-color: transparent;
+      height: 54px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      flex-direction: column;
+      &.active {
+        background-color: $primary-bg;
+      }
+      .packName {
+        @include fontFSWH($primary-font, 12px, 500, 19px);
+        color: $primary-text;
+        text-transform: uppercase;
+      }
+      .supply {
+        @include fontFSWH($primary-font, 12px, 400, 19px);
+        color: $secondary-text;
+        text-transform: uppercase;
+      }
+    }
+  }
+  .boxSelectorContainer {
+    .contactQuantity {
+      width: 60%;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      @media (max-width: $extra-large) {
+        width: 70%;
+      }
+      @media (max-width: $large) {
+        width: 100%;
+      }
+      .quantityLabel {
+        @include fontFSWH($primary-font, 16px, 400, 20px);
+        color: $primary-text;
+        display: flex;
+        align-items: center;
+        @media (max-width: $large) {
+          @include fontFSWH($primary-font, 14px, 400, 18px);
+        }
+      }
+      .quantityIncrement {
+        display: flex;
+        align-items: center;
+        column-gap: 14px;
+        max-width: 75%;
+        span {
+          @include fontFSWH($primary-font, 16px, 400, 25px);
+          color: $primary-text;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 72px;
+          @media (max-width: $large) {
+            width: 65px;
+            @include fontFSWH($primary-font, 14px, 400, 25px);
+          }
+        }
+        .lensBoxContainer {
+          display: flex;
+          align-items: center;
+          column-gap: 5px;
+        }
+        .lensBoxProductName {
+          @include fontFSWH($primary-font, 16px, 400, 25px);
+          color: $primary-text;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          @media (max-width: $large) {
+            @include fontFSWH($primary-font, 14px, 400, 25px);
+          }
+        }
+        button {
+          border: none;
+          background: none;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+  .rebatePriceContainer {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    .rebatePrice {
+      @include fontFSWH($primary-font, 21px, 500, 25px);
+      color: $primary-text;
+      margin-right: 11px;
+    }
+    .rebatePriceText {
+      @include fontFSWH($primary-font, 16px, 500, 25px);
+      color: $primary-text;
+      @media (max-width: $large) {
+        @include fontFSWH($primary-font, 12px, 600, 25px);
+      }
+    }
+  }
+  .rebateMessageDesc {
+    @include fontFSWH($primary-font, 12px, 400, 16px);
+    color: $secondary-text;
+    margin-top: 36px;
+    width: 60%;
+    @media (max-width: $extra-large) {
+      width: 70%;
+    }
+    @media (max-width: $large) {
+      width: 100%;
+    }
+    @media (max-width: $medium) {
+      margin-top: 0;
+    }
+
+    .rebateLink {
+      text-decoration: underline;
+    }
+  }
+  .colors {
+    width: 60%;
+    @media (max-width: $extra-large) {
+      width: 70%;
+    }
+    @media (max-width: $large) {
+      width: 100%;
+    }
+    .colorSelect {
+      border-radius: 20px;
+      @include fontFSWH($primary-font, 14px, 600, 19px);
+      height: 43px;
+      & > div {
+        color: $primary-text;
+        display: flex;
+        align-items: center;
+        text-transform: uppercase;
+      }
+      & > fieldset {
+        border: 1px solid $tertiary-text;
+      }
+      .placeholder {
+        color: $tertiary-text;
+      }
+    }
+  }
+  .warningAlert {
+    @include fontFSWH($primary-font, 14px, 400, 19px);
+    width: 60%;
+    @media (max-width: $extra-large) {
+      width: 70%;
+    }
+    @media (max-width: $large) {
+      width: 100%;
+    }
+  }
+}
+
+.menuPaper {
+  border-radius: 8px;
+  border: 1px solid $tertiary-text;
+  margin-top: 10px;
+  ul {
+    padding: 0;
+    li {
+      @include fontFSWH($primary-font, 12px, 500, 19px);
+      color: $primary-text;
+      justify-content: center;
+      border-bottom: 1px solid rgba($tertiary-text, 0.2);
+      &:last-child {
+        border-bottom: none;
+      }
+      &.menuItemSelected {
+        background-color: $primary-bg;
+      }
+    }
+  }
+}

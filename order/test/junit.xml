@@ -1,0 +1,2437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="137" failures="34" errors="0" time="66.31">
+  <testsuite name="undefined" errors="0" failures="1" skipped="0" timestamp="2023-09-03T23:14:58" time="10.332" tests="5">
+    <testcase classname=" renders OverrideTerminal component without errors" name=" renders OverrideTerminal component without errors" time="0.299">
+    </testcase>
+    <testcase classname=" adds a new row when the add button is clicked" name=" adds a new row when the add button is clicked" time="0.117">
+    </testcase>
+    <testcase classname=" updates the payment type input value" name=" updates the payment type input value" time="0.058">
+      <failure>TestingLibraryElementError: Found a label with the text of: Select, however no form control was found associated to that label. Make sure you&apos;re using the &quot;for&quot; attribute or &quot;aria-labelledby&quot; attribute correctly.
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;overrideTerminalContainer&quot;
+      data-testid=&quot;overrideTerminalContainer&quot;
+    &gt;
+      &lt;div
+        class=&quot;overrideDataRow&quot;
+        data-testid=&quot;overrideDataRow&quot;
+      &gt;
+        &lt;div
+          class=&quot;overrideDataColumn&quot;
+        &gt;
+          &lt;span&gt;
+            Select Payment
+          &lt;/span&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiFormControl-fullWidth overrideDataSelect css-q8hpuo-MuiFormControl-root&quot;
+          &gt;
+            &lt;label
+              class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1pysi21-MuiFormLabel-root-MuiInputLabel-root&quot;
+              data-shrink=&quot;false&quot;
+              id=&quot;demo-simple-select-label&quot;
+            &gt;
+              Select
+            &lt;/label&gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-sizeSmall  css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root&quot;
+            &gt;
+              &lt;div
+                aria-expanded=&quot;false&quot;
+                aria-haspopup=&quot;listbox&quot;
+                class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputSizeSmall css-jedpe8-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                role=&quot;button&quot;
+                tabindex=&quot;0&quot;
+              &gt;
+                &lt;span
+                  class=&quot;notranslate&quot;
+                &gt;
+                  ​
+                &lt;/span&gt;
+              &lt;/div&gt;
+              &lt;input
+                aria-hidden=&quot;true&quot;
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiSelect-nativeInput css-yf8vq0-MuiSelect-nativeInput&quot;
+                tabindex=&quot;-1&quot;
+                value=&quot;&quot;
+              /&gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiSelect-icon MuiSelect-iconOutlined css-hfutr2-MuiSvgIcon-root-MuiSelect-icon&quot;
+                data-testid=&quot;ArrowDropDownIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M7 10l5 5 5-5z&quot;
+                /&gt;
+              &lt;/svg&gt;
+              &lt;fieldset
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+              &gt;
+                &lt;legend
+                  class=&quot;css-yjsfm1&quot;
+                &gt;
+                  &lt;span&gt;
+                    Select
+                  &lt;/span&gt;
+                &lt;/legend&gt;
+              &lt;/fieldset&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;overrideDataColumn&quot;
+        &gt;
+          &lt;span&gt;
+            Amount
+          &lt;/span&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiFormControl-fullWidth css-q8hpuo-MuiFormControl-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root addAmount css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;demo-simple-select&quot;
+                  placeholder=&quot;Amount&quot;
+                  type=&quot;number&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-ihdtdm&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;notranslate&quot;
+                    &gt;
+                      ​
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+         
+        &lt;div
+          class=&quot;overrideDataColumn&quot;
+        &gt;
+          &lt;span&gt;
+            Select Payment
+          &lt;/span&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiFormControl-fullWidth css-q8hpuo-MuiFormControl-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root addAmount css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;demo-simple-select&quot;
+                  placeholder=&quot;Remark&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-ihdtdm&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;notranslate&quot;
+                    &gt;
+                      ​
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;img
+          alt=&quot;plus-icon&quot;
+          class=&quot;addIcon&quot;
+          data-nimg=&quot;1&quot;
+          decoding=&quot;async&quot;
+          height=&quot;20&quot;
+          src=&quot;&quot;
+          style=&quot;color: transparent;&quot;
+          width=&quot;20&quot;
+        /&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at getAllByLabelText (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\queries\label-text.js:108:40)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByLabelText (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\OverrideTerminal.test.tsx:19:35)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname=" updates the amount input value" name=" updates the amount input value" time="0.059">
+    </testcase>
+    <testcase classname=" updates the remark input value" name=" updates the remark input value" time="0.066">
+    </testcase>
+  </testsuite>
+  <testsuite name="ImageWrapper" errors="0" failures="4" skipped="0" timestamp="2023-09-03T23:14:57" time="12.087" tests="5">
+    <testcase classname="ImageWrapper renders the component with the selected image" name="ImageWrapper renders the component with the selected image" time="0.15">
+      <failure>Error: expect(element).toHaveAttribute(&quot;src&quot;, &quot;selected-image.jpg&quot;) // element.getAttribute(&quot;src&quot;) === &quot;selected-image.jpg&quot;
+
+Expected the element to have attribute:
+  src=&quot;selected-image.jpg&quot;
+Received:
+  src=&quot;&quot;
+    at Object.toHaveAttribute (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\imageWrapper\__tests__\ImageWrapper.test.tsx:20:26)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ImageWrapper renders the component with thumbnail images" name="ImageWrapper renders the component with thumbnail images" time="0.017">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;imagewrpper-thumbnail-image&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;imageWrapper&quot;
+    &gt;
+      &lt;img
+        alt=&quot;product-image&quot;
+        class=&quot;image&quot;
+        data-nimg=&quot;1&quot;
+        decoding=&quot;async&quot;
+        height=&quot;100&quot;
+        src=&quot;&quot;
+        style=&quot;color: transparent; height: 100%; width: 100%;&quot;
+        width=&quot;100&quot;
+      /&gt;
+      &lt;div
+        class=&quot;imagesContainer&quot;
+      &gt;
+        &lt;img
+          alt=&quot;three-sixty-view-icon&quot;
+          class=&quot;threeSixtyOpenImage&quot;
+          data-nimg=&quot;1&quot;
+          decoding=&quot;async&quot;
+          height=&quot;108&quot;
+          src=&quot;&quot;
+          style=&quot;color: transparent;&quot;
+          width=&quot;100&quot;
+        /&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:109:15
+    at Object.getAllByTestId (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\imageWrapper\__tests__\ImageWrapper.test.tsx:25:36)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ImageWrapper calls updateSelectedImage when a thumbnail image is clicked" name="ImageWrapper calls updateSelectedImage when a thumbnail image is clicked" time="0.013">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;imagewrpper-thumbnail-image&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;imageWrapper&quot;
+    &gt;
+      &lt;img
+        alt=&quot;product-image&quot;
+        class=&quot;image&quot;
+        data-nimg=&quot;1&quot;
+        decoding=&quot;async&quot;
+        height=&quot;100&quot;
+        src=&quot;&quot;
+        style=&quot;color: transparent; height: 100%; width: 100%;&quot;
+        width=&quot;100&quot;
+      /&gt;
+      &lt;div
+        class=&quot;imagesContainer&quot;
+      &gt;
+        &lt;img
+          alt=&quot;three-sixty-view-icon&quot;
+          class=&quot;threeSixtyOpenImage&quot;
+          data-nimg=&quot;1&quot;
+          decoding=&quot;async&quot;
+          height=&quot;108&quot;
+          src=&quot;&quot;
+          style=&quot;color: transparent;&quot;
+          width=&quot;100&quot;
+        /&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:109:15
+    at Object.getAllByTestId (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\imageWrapper\__tests__\ImageWrapper.test.tsx:36:36)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ImageWrapper opens the View360 component when the three-sixty-view-icon is clicked" name="ImageWrapper opens the View360 component when the three-sixty-view-icon is clicked" time="0.219">
+      <failure>Error: Failed to parse src &quot;360-image.jpg/123-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at Object.eventWrapper (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:92:28)
+    at fireEvent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\events.js:12:35)
+    at Function.fireEvent.&lt;computed&gt; [as click] (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\events.js:110:36)
+    at Function.fireEvent.&lt;computed&gt; [as click] (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\fire-event.js:15:52)
+    at Object.click (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\imageWrapper\__tests__\ImageWrapper.test.tsx:50:15)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ImageWrapper render for empty 360 url and sku" name="ImageWrapper render for empty 360 url and sku" time="0.006">
+    </testcase>
+  </testsuite>
+  <testsuite name="Checkout" errors="0" failures="2" skipped="0" timestamp="2023-09-03T23:14:57" time="12.492" tests="2">
+    <testcase classname="Checkout should fetch and display user type after rendering" name="Checkout should fetch and display user type after rendering" time="0.236">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Checkout (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\Checkout.tsx:29:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\Checkout.test.tsx:24:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Checkout should display a back button to cart" name="Checkout should display a back button to cart" time="0.01">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Checkout (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\Checkout.tsx:29:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\Checkout.test.tsx:42:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="View360" errors="0" failures="6" skipped="0" timestamp="2023-09-03T23:14:57" time="12.508" tests="6">
+    <testcase classname="View360 should render the component" name="View360 should render the component" time="0.381">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:16:33)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="View360 should move to the previous image when moveLeft is called" name="View360 should move to the previous image when moveLeft is called" time="0.053">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:29:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="View360 should move to the next image when moveRight is called" name="View360 should move to the next image when moveRight is called" time="0.048">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:45:49)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="View360 Zoom in and zoom out working" name="View360 Zoom in and zoom out working" time="0.105">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:60:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="View360 opens modal in full screen" name="View360 opens modal in full screen" time="0.063">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:77:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="View360 toggles the modal on cross icon click" name="View360 toggles the modal on cross icon click" time="0.046">
+      <failure>Error: Failed to parse src &quot;path/to/image/123456-360-00.jpg&quot; on `next/image`, if using relative image it must start with a leading slash &quot;/&quot; or be an absolute URL (http:// or https://)
+    at defaultLoader (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\shared\lib\image-loader.ts:38:15)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29
+    at Array.map (&lt;anonymous&gt;)
+    at generateImgAttrs (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:241:29)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\image.tsx:897:13
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at updateForwardRef (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:19226:20)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21636:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performSyncWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26096:20)
+    at flushSyncCallbacks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:12042:22)
+    at commitRootImpl (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26959:3)
+    at commitRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26682:5)
+    at finishConcurrentRender (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25981:9)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25809:7)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\view360\__tests__\View360.test.tsx:96:35)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="ProductSection Component" errors="0" failures="5" skipped="0" timestamp="2023-09-03T23:14:57" time="12.619" tests="5">
+    <testcase classname="ProductSection Component renders the ProductSection component" name="ProductSection Component renders the ProductSection component" time="0.19">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at ProductSection (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\ProductSection.tsx:35:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\__tests__\ProductSection.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ProductSection Component renders loyalty benefit block with correct text" name="ProductSection Component renders loyalty benefit block with correct text" time="0.009">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at ProductSection (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\ProductSection.tsx:35:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\__tests__\ProductSection.test.tsx:19:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ProductSection Component displays add insurance benefits button" name="ProductSection Component displays add insurance benefits button" time="0.01">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at ProductSection (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\ProductSection.tsx:35:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\__tests__\ProductSection.test.tsx:29:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ProductSection Component enters a value in the input field" name="ProductSection Component enters a value in the input field" time="0.017">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at ProductSection (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\ProductSection.tsx:35:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\__tests__\ProductSection.test.tsx:40:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="ProductSection Component cart length" name="ProductSection Component cart length" time="0.008">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at ProductSection (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\ProductSection.tsx:35:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\productSection\__tests__\ProductSection.test.tsx:51:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="AddressForm" errors="0" failures="3" skipped="0" timestamp="2023-09-03T23:14:57" time="12.826" tests="5">
+    <testcase classname="AddressForm should render the form fields correctly" name="AddressForm should render the form fields correctly" time="0.378">
+      <failure>TestingLibraryElementError: Unable to find an element with the placeholder text of: Name
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;addressFormContainer&quot;
+    &gt;
+      &lt;form
+        class=&quot;form MuiBox-root css-0&quot;
+      &gt;
+        &lt;h3&gt;
+          Shipping Address
+        &lt;/h3&gt;
+        &lt;div
+          class=&quot;inputsContainer&quot;
+        &gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:r0:&quot;
+                id=&quot;:r0:-label&quot;
+              &gt;
+                Name
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r0:&quot;
+                  name=&quot;Name&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Name
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;dobInputConainer inputConainer&quot;
+          &gt;
+            &lt;span&gt;
+              Date of Birth *
+            &lt;/span&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r1:&quot;
+                  max=&quot;2023-09-04&quot;
+                  min=&quot;1923-09-04&quot;
+                  placeholder=&quot;Date of birth&quot;
+                  type=&quot;date&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-ihdtdm&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;notranslate&quot;
+                    &gt;
+                      ​
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:r2:&quot;
+                id=&quot;:r2:-label&quot;
+              &gt;
+                Address1
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r2:&quot;
+                  name=&quot;Address1&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Address1
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormCo...
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByPlaceholderText (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\AddressForm.test.tsx:11:19)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="AddressForm should handle input changes correctly" name="AddressForm should handle input changes correctly" time="0.105">
+      <failure>TestingLibraryElementError: Unable to find an element with the placeholder text of: Name
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;addressFormContainer&quot;
+    &gt;
+      &lt;form
+        class=&quot;form MuiBox-root css-0&quot;
+      &gt;
+        &lt;h3&gt;
+          Shipping Address
+        &lt;/h3&gt;
+        &lt;div
+          class=&quot;inputsContainer&quot;
+        &gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:r8:&quot;
+                id=&quot;:r8:-label&quot;
+              &gt;
+                Name
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r8:&quot;
+                  name=&quot;Name&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Name
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;dobInputConainer inputConainer&quot;
+          &gt;
+            &lt;span&gt;
+              Date of Birth *
+            &lt;/span&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r9:&quot;
+                  max=&quot;2023-09-04&quot;
+                  min=&quot;1923-09-04&quot;
+                  placeholder=&quot;Date of birth&quot;
+                  type=&quot;date&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-ihdtdm&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;notranslate&quot;
+                    &gt;
+                      ​
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:ra:&quot;
+                id=&quot;:ra:-label&quot;
+              &gt;
+                Address1
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:ra:&quot;
+                  name=&quot;Address1&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Address1
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormCo...
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByPlaceholderText (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\AddressForm.test.tsx:24:30)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="AddressForm should handle gender selection correctly" name="AddressForm should handle gender selection correctly" time="0.191">
+    </testcase>
+    <testcase classname="AddressForm should toggle billing address correctly" name="AddressForm should toggle billing address correctly" time="0.267">
+    </testcase>
+    <testcase classname="AddressForm should render associate view with top toggle option" name="AddressForm should render associate view with top toggle option" time="0.142">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;associate-address-toggle&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;addressFormContainer&quot;
+    &gt;
+      &lt;form
+        class=&quot;form MuiBox-root css-0&quot;
+      &gt;
+        &lt;h3&gt;
+          Shipping Address
+        &lt;/h3&gt;
+        &lt;div
+          class=&quot;inputsContainer&quot;
+        &gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:r15:&quot;
+                id=&quot;:r15:-label&quot;
+              &gt;
+                Name
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r15:&quot;
+                  name=&quot;Name&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Name
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;dobInputConainer inputConainer&quot;
+          &gt;
+            &lt;span&gt;
+              Date of Birth *
+            &lt;/span&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r16:&quot;
+                  max=&quot;2023-09-04&quot;
+                  min=&quot;1923-09-04&quot;
+                  placeholder=&quot;Date of birth&quot;
+                  type=&quot;date&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-ihdtdm&quot;
+                  &gt;
+                    &lt;span
+                      class=&quot;notranslate&quot;
+                    &gt;
+                      ​
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root textInput css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+            &gt;
+              &lt;label
+                class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+                data-shrink=&quot;false&quot;
+                for=&quot;:r17:&quot;
+                id=&quot;:r17:-label&quot;
+              &gt;
+                Address1
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                  id=&quot;:r17:&quot;
+                  name=&quot;Address1&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+                &lt;fieldset
+                  aria-hidden=&quot;true&quot;
+                  class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+                &gt;
+                  &lt;legend
+                    class=&quot;css-yjsfm1&quot;
+                  &gt;
+                    &lt;span&gt;
+                      Address1
+                    &lt;/span&gt;
+                  &lt;/legend&gt;
+                &lt;/fieldset&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;inputConainer&quot;
+          &gt;
+            &lt;div
+              class=&quot;Mu...
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:52:17
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByTestId (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\AddressForm.test.tsx:91:19)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="order Service" errors="0" failures="1" skipped="0" timestamp="2023-09-03T23:15:11" time="1.135" tests="3">
+    <testcase classname="order Service get payment token Should make a GET request to get payment token for patient" name="order Service get payment token Should make a GET request to get payment token for patient" time="0.015">
+    </testcase>
+    <testcase classname="order Service get product detail Should make a GET request to get the product detail" name="order Service get product detail Should make a GET request to get the product detail" time="0.001">
+    </testcase>
+    <testcase classname="order Service submit order Should make a POST request to submit order" name="order Service submit order Should make a POST request to submit order" time="0.05">
+      <failure>ReferenceError: fetch is not defined
+    at Object.clientLogger.&lt;computed&gt; [as error] (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\utils\logger.js:99:9)
+    at _callee$ (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\client\_utils.js:84:20)
+    at tryCatch (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:45:16)
+    at Generator.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:133:17)
+    at Generator.next (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:74:21)
+    at asyncGeneratorStep (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:3:24)
+    at _next (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:22:9)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:27:7
+    at new Promise (&lt;anonymous&gt;)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:19:12
+    at _fetchData (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\client\_utils.js:97:21)
+    at fetchData (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\client\_utils.js:24:21)
+    at _callee3$ (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\react\index.js:162:41)
+    at tryCatch (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:45:16)
+    at Generator.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:133:17)
+    at Generator.next (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\regeneratorRuntime.js:74:21)
+    at asyncGeneratorStep (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:3:24)
+    at _next (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:22:9)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:27:7
+    at new Promise (&lt;anonymous&gt;)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\@babel\runtime\helpers\asyncToGenerator.js:19:12
+    at _getSession2 (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\react\index.js:185:23)
+    at getSession (C:\Users\Neelam\Desktop\iris\Iris-UI\host\node_modules\next-auth\react\index.js:149:23)
+    at getDetails (C:\Users\Neelam\Desktop\iris\Iris-UI\host\src\utils\getSessionData.ts:5:37)
+    at getData (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\service\order.service.ts:8:32)
+    at getData (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\service\order.service.ts:29:26)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\service\__tests__\order.test.tsx:36:24)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Cart" errors="0" failures="5" skipped="0" timestamp="2023-09-03T23:15:08" time="5.513" tests="5">
+    <testcase classname="Cart renders the cart heading" name="Cart renders the cart heading" time="0.122">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Cart (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\Cart.tsx:31:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\__tests__\Cart.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusHook (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:281:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:246:5)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Cart renders the &apos;Continue shopping&apos; link" name="Cart renders the &apos;Continue shopping&apos; link" time="0.011">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Cart (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\Cart.tsx:31:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\__tests__\Cart.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusHook (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:281:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:246:5)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Cart renders the estimated deliery section" name="Cart renders the estimated deliery section" time="0.021">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Cart (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\Cart.tsx:31:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\__tests__\Cart.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusHook (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:281:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:246:5)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Cart renders the order summary section" name="Cart renders the order summary section" time="0.013">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Cart (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\Cart.tsx:31:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\__tests__\Cart.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusHook (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:281:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:246:5)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Cart click checkout button" name="Cart click checkout button" time="0.011">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Cart (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\Cart.tsx:31:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\cart\__tests__\Cart.test.tsx:11:11)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusHook (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:281:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:246:5)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="RightDetails component" errors="0" failures="1" skipped="0" timestamp="2023-09-03T23:15:10" time="3.956" tests="3">
+    <testcase classname="RightDetails component renders patient glass view correctly" name="RightDetails component renders patient glass view correctly" time="0.198">
+      <failure>TestingLibraryElementError: Unable to find an element by: [data-testid=&quot;color-item&quot;]
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;rightDescription&quot;
+    &gt;
+      &lt;span
+        class=&quot;brand&quot;
+      /&gt;
+      &lt;span
+        class=&quot;name&quot;
+        data-testid=&quot;product-heading&quot;
+      /&gt;
+      &lt;span
+        class=&quot;lensPerPack&quot;
+      &gt;
+         Lenses per box
+      &lt;/span&gt;
+      &lt;span
+        class=&quot;oldPrice&quot;
+      &gt;
+        $
+      &lt;/span&gt;
+      &lt;span
+        class=&quot;price&quot;
+        data-testid=&quot;product-price&quot;
+      &gt;
+        $
+      &lt;/span&gt;
+      &lt;span
+        class=&quot;priceDescription&quot;
+      &gt;
+        per box when you buy 3 boxes or more
+      &lt;/span&gt;
+      &lt;div
+        class=&quot;packsContainer&quot;
+      /&gt;
+      &lt;span
+        class=&quot;supply&quot;
+      &gt;
+         days supply
+      &lt;/span&gt;
+      &lt;div
+        class=&quot;boxSelectorContainer&quot;
+      &gt;
+        &lt;div
+          class=&quot;boxSelector&quot;
+        &gt;
+          &lt;div
+            class=&quot;nameContainer&quot;
+          &gt;
+            &lt;span
+              class=&quot;MuiButtonBase-root MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium PrivateSwitchBase-root MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium Mui-checked MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium css-dk24d0-MuiButtonBase-root-MuiCheckbox-root&quot;
+            &gt;
+              &lt;input
+                checked=&quot;&quot;
+                class=&quot;PrivateSwitchBase-input css-1m9pwf3&quot;
+                data-indeterminate=&quot;false&quot;
+                name=&quot;right&quot;
+                type=&quot;checkbox&quot;
+              /&gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-i4bv87-MuiSvgIcon-root&quot;
+                data-testid=&quot;CheckBoxIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V5c0-1.1-.89-2-2-2zm-9 14l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z&quot;
+                /&gt;
+              &lt;/svg&gt;
+              &lt;span
+                class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+              /&gt;
+            &lt;/span&gt;
+             
+            Right Eye (OD)
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;customSelect&quot;
+          &gt;
+            &lt;select
+              name=&quot;right&quot;
+            &gt;
+              &lt;option&gt;
+                0
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                1
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                2
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                3
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                4
+                 box
+              &lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;boxSelector&quot;
+        &gt;
+          &lt;div
+            class=&quot;nameContainer&quot;
+          &gt;
+            &lt;span
+              class=&quot;MuiButtonBase-root MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium PrivateSwitchBase-root MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium Mui-checked MuiCheckbox-root MuiCheckbox-colorDefault MuiCheckbox-sizeMedium css-dk24d0-MuiButtonBase-root-MuiCheckbox-root&quot;
+            &gt;
+              &lt;input
+                checked=&quot;&quot;
+                class=&quot;PrivateSwitchBase-input css-1m9pwf3&quot;
+                data-indeterminate=&quot;false&quot;
+                name=&quot;left&quot;
+                type=&quot;checkbox&quot;
+              /&gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-i4bv87-MuiSvgIcon-root&quot;
+                data-testid=&quot;CheckBoxIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V5c0-1.1-.89-2-2-2zm-9 14l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z&quot;
+                /&gt;
+              &lt;/svg&gt;
+              &lt;span
+                class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+              /&gt;
+            &lt;/span&gt;
+             
+            Left Eye (OS)
+          &lt;/div&gt;
+          &lt;div
+            class=&quot;customSelect&quot;
+          &gt;
+            &lt;select
+              name=&quot;left&quot;
+            &gt;
+              &lt;option&gt;
+                0
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                1
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                2
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                3
+                 box
+              &lt;/option&gt;
+              &lt;option&gt;
+                4
+                 box
+              &lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;selectContacts&quot;
+      &gt;
+        &lt;span&gt;
+          SELECT CONTACTS
+        &lt;/span&gt;
+         
+        &lt;img
+          alt=&quot;arrow&quot;
+          data-nimg=&quot;1&quot;
+          decoding=&quot;async&quot;
+          height=&quot;12&quot;
+          src=&quot;&quot;
+          style=&quot;color: transparent;&quot;
+          width=&quot;12&quot;
+        /&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;button&quot;
+      &gt;
+        &lt;img
+          alt=&quot;location-icon&quot;
+          data-nimg=&quot;1&quot;
+          decoding=&quot;async&quot;
+          height=&quot;18&quot;
+          src=&quot;&quot;
+          style=&quot;color: transparent;&quot;
+          width=&quot;14&quot;
+        /&gt;
+         
+        Find A Store
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:76:38
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:109:15
+    at Object.getAllByTestId (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\productDetail\rightDetails\__tests__\RightDetails.test.tsx:37:31)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="RightDetails component renders FA view correctly" name="RightDetails component renders FA view correctly" time="0.032">
+    </testcase>
+    <testcase classname="RightDetails component renders patient lens view correctly" name="RightDetails component renders patient lens view correctly" time="0.039">
+    </testcase>
+  </testsuite>
+  <testsuite name="undefined" errors="0" failures="1" skipped="0" timestamp="2023-09-03T23:15:10" time="3.822" tests="4">
+    <testcase classname=" renders PatientPaymentMethod component without errors" name=" renders PatientPaymentMethod component without errors" time="0.364">
+    </testcase>
+    <testcase classname=" selects credit/debit card payment method" name=" selects credit/debit card payment method" time="0.047">
+    </testcase>
+    <testcase classname=" selects Paypal payment method" name=" selects Paypal payment method" time="0.113">
+    </testcase>
+    <testcase classname=" updates selected month value" name=" updates selected month value" time="0.11">
+      <failure>TestingLibraryElementError: Found multiple elements with the text of: Month
+
+Here are the matching elements:
+
+Ignored nodes: comments, script, style
+&lt;div
+  aria-expanded=&quot;false&quot;
+  aria-haspopup=&quot;listbox&quot;
+  aria-labelledby=&quot;demo-simple-select-label demo-simple-select&quot;
+  class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+  id=&quot;demo-simple-select&quot;
+  role=&quot;button&quot;
+  tabindex=&quot;0&quot;
+&gt;
+  &lt;span
+    class=&quot;notranslate&quot;
+  &gt;
+    ​
+  &lt;/span&gt;
+&lt;/div&gt;
+
+Ignored nodes: comments, script, style
+&lt;div
+  aria-expanded=&quot;false&quot;
+  aria-haspopup=&quot;listbox&quot;
+  aria-labelledby=&quot;demo-simple-select-label demo-simple-select&quot;
+  class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+  id=&quot;demo-simple-select&quot;
+  role=&quot;button&quot;
+  tabindex=&quot;0&quot;
+&gt;
+  &lt;span
+    class=&quot;notranslate&quot;
+  &gt;
+    ​
+  &lt;/span&gt;
+&lt;/div&gt;
+
+(If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+Ignored nodes: comments, script, style
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;div
+      class=&quot;cardMethodContiner&quot;
+    &gt;
+      &lt;div
+        class=&quot;topContainer&quot;
+      &gt;
+        &lt;label
+          class=&quot;MuiFormControlLabel-root MuiFormControlLabel-labelPlacementEnd css-j204z7-MuiFormControlLabel-root&quot;
+        &gt;
+          &lt;span
+            class=&quot;MuiButtonBase-root MuiRadio-root MuiRadio-colorDefault PrivateSwitchBase-root MuiRadio-root MuiRadio-colorDefault Mui-checked MuiRadio-root MuiRadio-colorDefault css-1gu2tss-MuiButtonBase-root-MuiRadio-root&quot;
+          &gt;
+            &lt;input
+              checked=&quot;&quot;
+              class=&quot;PrivateSwitchBase-input css-1m9pwf3&quot;
+              type=&quot;radio&quot;
+              value=&quot;&quot;
+            /&gt;
+            &lt;span
+              class=&quot;css-hyxlzm&quot;
+            &gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1hbvpl3-MuiSvgIcon-root&quot;
+                data-testid=&quot;RadioButtonUncheckedIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z&quot;
+                /&gt;
+              &lt;/svg&gt;
+              &lt;svg
+                aria-hidden=&quot;true&quot;
+                class=&quot;MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-11zohuh-MuiSvgIcon-root&quot;
+                data-testid=&quot;RadioButtonCheckedIcon&quot;
+                focusable=&quot;false&quot;
+                viewBox=&quot;0 0 24 24&quot;
+              &gt;
+                &lt;path
+                  d=&quot;M8.465 8.465C9.37 7.56 10.62 7 12 7C14.76 7 17 9.24 17 12C17 13.38 16.44 14.63 15.535 15.535C14.63 16.44 13.38 17 12 17C9.24 17 7 14.76 7 12C7 10.62 7.56 9.37 8.465 8.465Z&quot;
+                /&gt;
+              &lt;/svg&gt;
+            &lt;/span&gt;
+            &lt;span
+              class=&quot;MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root&quot;
+            /&gt;
+          &lt;/span&gt;
+          &lt;span
+            class=&quot;MuiTypography-root MuiTypography-body1 MuiFormControlLabel-label css-ahj2mt-MuiTypography-root&quot;
+          &gt;
+            Credit/Debit Card
+          &lt;/span&gt;
+        &lt;/label&gt;
+      &lt;/div&gt;
+      &lt;div
+        class=&quot;cardDetailsContainer&quot;
+      &gt;
+        &lt;div
+          class=&quot;MuiFormControl-root MuiTextField-root creditText css-1u3bzj6-MuiFormControl-root-MuiTextField-root&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root&quot;
+          &gt;
+            &lt;input
+              aria-invalid=&quot;false&quot;
+              class=&quot;MuiInputBase-input MuiOutlinedInput-input css-1t8l2tu-MuiInputBase-input-MuiOutlinedInput-input&quot;
+              id=&quot;:r4:&quot;
+              name=&quot;number&quot;
+              placeholder=&quot;4111 1111 1111 1111&quot;
+              type=&quot;number&quot;
+              value=&quot;&quot;
+            /&gt;
+            &lt;fieldset
+              aria-hidden=&quot;true&quot;
+              class=&quot;MuiOutlinedInput-notchedOutline css-1d3z3hw-MuiOutlinedInput-notchedOutline&quot;
+            &gt;
+              &lt;legend
+                class=&quot;css-ihdtdm&quot;
+              &gt;
+                &lt;span
+                  class=&quot;notranslate&quot;
+                &gt;
+                  ​
+                &lt;/span&gt;
+              &lt;/legend&gt;
+            &lt;/fieldset&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div
+          class=&quot;detailsContainer&quot;
+        &gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiFormControl-fullWidth overrideDataSelect css-q8hpuo-MuiFormControl-root&quot;
+          &gt;
+            &lt;label
+              class=&quot;MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-outlined css-14s5rfu-MuiFormLabel-root-MuiInputLabel-root&quot;
+              data-shrink=&quot;false&quot;
+              id=&quot;demo-simple-select-label&quot;
+            &gt;
+              Month
+            &lt;/label&gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl  css-1yk1gt9-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root&quot;
+            &gt;
+              &lt;div
+                aria-expanded=&quot;false&quot;
+                aria-haspopup=&quot;listbox&quot;
+                aria-labelledby=&quot;demo-simple-select-label demo-simple-select&quot;
+                class=&quot;MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input&quot;
+                id=&quot;demo-simple-select&quot;
+                role=&quot;button&quot;
+                tabindex=&quot;0&quot;
+              &gt;
+                &lt;span
+                  class=&quot;notranslate&quot;
+                &gt;
+                  ​
+                &lt;/span&gt;
+              &lt;/div&gt;
+              &lt;input
+                aria-hidden=&quot;true&quot;
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiSelect-nativeInput css-yf8vq0-MuiSelect-nativeInput&quot;
+                name=&quot;expirationMonth&quot;
+                tabindex=&quot;-1&quot;
+                value=&quot;&quot;
+              /&gt;
+              &lt;svg
+                aria-hidden=&quot;true...
+    at Object.getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\config.js:37:19)
+    at getElementError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:20:35)
+    at getMultipleElementsFoundError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:23:10)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:55:13
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\dom\dist\query-helpers.js:95:19
+    at Object.getByLabelText (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\checkout\__tests__\PatientPaymentMethod.test.tsx:60:30)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="cart Service" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:11" time="3.101" tests="3">
+    <testcase classname="cart Service post to the cart Should make a POST request to the cart" name="cart Service post to the cart Should make a POST request to the cart" time="0.03">
+    </testcase>
+    <testcase classname="cart Service delete particular item Should make a DELETE call to delete the cart item" name="cart Service delete particular item Should make a DELETE call to delete the cart item" time="0.001">
+    </testcase>
+    <testcase classname="cart Service get cart items Should make a GET request to get the cart items" name="cart Service get cart items Should make a GET request to get the cart items" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Title" errors="0" failures="1" skipped="0" timestamp="2023-09-03T23:15:11" time="3.682" tests="1">
+    <testcase classname="Title renders without errors" name="Title renders without errors" time="0.184">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Product (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\Product.tsx:26:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\__test__\Product.test.tsx:9:15)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="AddPrescriptionModal" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:12" time="5.575" tests="8">
+    <testcase classname="AddPrescriptionModal renders Add Prescription modal correctly" name="AddPrescriptionModal renders Add Prescription modal correctly" time="0.475">
+    </testcase>
+    <testcase classname="AddPrescriptionModal calls handleBack function when back button is clicked" name="AddPrescriptionModal calls handleBack function when back button is clicked" time="0.133">
+    </testcase>
+    <testcase classname="AddPrescriptionModal calls handleSave function with addedData when save button is clicked" name="AddPrescriptionModal calls handleSave function with addedData when save button is clicked" time="0.14">
+    </testcase>
+    <testcase classname="AddPrescriptionModal calls handleShowPrescription function when continue button is clicked" name="AddPrescriptionModal calls handleShowPrescription function when continue button is clicked" time="0.134">
+    </testcase>
+    <testcase classname="AddPrescriptionModal open more info popover" name="AddPrescriptionModal open more info popover" time="0.268">
+    </testcase>
+    <testcase classname="AddPrescriptionModal show modal close icon and toggle modal on its click" name="AddPrescriptionModal show modal close icon and toggle modal on its click" time="0.431">
+    </testcase>
+    <testcase classname="AddPrescriptionModal should update addedData when the select input value changes" name="AddPrescriptionModal should update addedData when the select input value changes" time="0.276">
+    </testcase>
+    <testcase classname="AddPrescriptionModal opens a choose file when upload container is clicked" name="AddPrescriptionModal opens a choose file when upload container is clicked" time="0.106">
+    </testcase>
+  </testsuite>
+  <testsuite name="ContactsAddPrescriptionModal" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:14" time="4.314" tests="5">
+    <testcase classname="ContactsAddPrescriptionModal displays the modal when `isVisible` prop is true" name="ContactsAddPrescriptionModal displays the modal when `isVisible` prop is true" time="0.404">
+    </testcase>
+    <testcase classname="ContactsAddPrescriptionModal calls the `toggle` function when the cross icon is clicked" name="ContactsAddPrescriptionModal calls the `toggle` function when the cross icon is clicked" time="0.123">
+    </testcase>
+    <testcase classname="ContactsAddPrescriptionModal calls the `handleSave` function when the save button is clicked" name="ContactsAddPrescriptionModal calls the `handleSave` function when the save button is clicked" time="0.127">
+    </testcase>
+    <testcase classname="ContactsAddPrescriptionModal calls the `handleShowPrescription` function when the continue button is clicked" name="ContactsAddPrescriptionModal calls the `handleShowPrescription` function when the continue button is clicked" time="0.097">
+    </testcase>
+    <testcase classname="ContactsAddPrescriptionModal upload input files opens file selecting option" name="ContactsAddPrescriptionModal upload input files opens file selecting option" time="0.078">
+    </testcase>
+  </testsuite>
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:15" time="4.06" tests="6">
+    <testcase classname=" renders PaymentMethod component without errors" name=" renders PaymentMethod component without errors" time="0.157">
+    </testcase>
+    <testcase classname=" toggles credit amount checkbox" name=" toggles credit amount checkbox" time="0.117">
+    </testcase>
+    <testcase classname=" updates credit input value" name=" updates credit input value" time="0.131">
+    </testcase>
+    <testcase classname=" changes associate payment type" name=" changes associate payment type" time="0.04">
+    </testcase>
+    <testcase classname=" renders OverrideTerminal component when associate payment type is &apos;Override Terminal&apos;" name=" renders OverrideTerminal component when associate payment type is &apos;Override Terminal&apos;" time="0.207">
+    </testcase>
+    <testcase classname=" test patient view" name=" test patient view" time="0.016">
+    </testcase>
+  </testsuite>
+  <testsuite name="Prescription Component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:14" time="4.205" tests="8">
+    <testcase classname="Prescription Component renders the Prescription component" name="Prescription Component renders the Prescription component" time="0.128">
+    </testcase>
+    <testcase classname="Prescription Component renders the heading text" name="Prescription Component renders the heading text" time="0.071">
+    </testcase>
+    <testcase classname="Prescription Component opens the popover on clicking the More Info icon" name="Prescription Component opens the popover on clicking the More Info icon" time="0.207">
+    </testcase>
+    <testcase classname="Prescription Component selects an option from the select input" name="Prescription Component selects an option from the select input" time="0.049">
+    </testcase>
+    <testcase classname="Prescription Component enters a value in the input field" name="Prescription Component enters a value in the input field" time="0.068">
+    </testcase>
+    <testcase classname="Prescription Component toggles the checkbox" name="Prescription Component toggles the checkbox" time="0.087">
+    </testcase>
+    <testcase classname="Prescription Component test if handleMoreInfoClick is getting called" name="Prescription Component test if handleMoreInfoClick is getting called" time="0.105">
+    </testcase>
+    <testcase classname="Prescription Component should update addedData when the select input value changes" name="Prescription Component should update addedData when the select input value changes" time="0.071">
+    </testcase>
+  </testsuite>
+  <testsuite name="Prescription" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:14" time="4.562" tests="5">
+    <testcase classname="Prescription renders the preview image" name="Prescription renders the preview image" time="0.437">
+    </testcase>
+    <testcase classname="Prescription opens and closes the promo code modal" name="Prescription opens and closes the promo code modal" time="0.204">
+    </testcase>
+    <testcase classname="Prescription opens promo code modal and click apply button on card" name="Prescription opens promo code modal and click apply button on card" time="0.167">
+    </testcase>
+    <testcase classname="Prescription applies a promo code" name="Prescription applies a promo code" time="0.122">
+    </testcase>
+    <testcase classname="Prescription opens and closes the insurance modal" name="Prescription opens and closes the insurance modal" time="0.15">
+    </testcase>
+  </testsuite>
+  <testsuite name="Prescription Component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:15" time="4.16" tests="7">
+    <testcase classname="Prescription Component renders the Prescription component" name="Prescription Component renders the Prescription component" time="0.205">
+    </testcase>
+    <testcase classname="Prescription Component renders the heading text" name="Prescription Component renders the heading text" time="0.054">
+    </testcase>
+    <testcase classname="Prescription Component opens the popover on clicking the More Info icon" name="Prescription Component opens the popover on clicking the More Info icon" time="0.211">
+    </testcase>
+    <testcase classname="Prescription Component selects an option from the select input" name="Prescription Component selects an option from the select input" time="0.071">
+    </testcase>
+    <testcase classname="Prescription Component enters a value in the input field" name="Prescription Component enters a value in the input field" time="0.07">
+    </testcase>
+    <testcase classname="Prescription Component test if handleMoreInfoClick is getting called" name="Prescription Component test if handleMoreInfoClick is getting called" time="0.116">
+    </testcase>
+    <testcase classname="Prescription Component should update addedData when the select input value changes" name="Prescription Component should update addedData when the select input value changes" time="0.073">
+    </testcase>
+  </testsuite>
+  <testsuite name="ProductDetail" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:21" time="5.719" tests="1">
+    <testcase classname="ProductDetail renders ProductDetail component without error" name="ProductDetail renders ProductDetail component without error" time="0.535">
+    </testcase>
+  </testsuite>
+  <testsuite name="Title" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:22" time="4.467" tests="2">
+    <testcase classname="Title renders without errors" name="Title renders without errors" time="0.49">
+    </testcase>
+    <testcase classname="Title open drawer on click of icon" name="Title open drawer on click of icon" time="0.057">
+    </testcase>
+  </testsuite>
+  <testsuite name="StockQuantityModal" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:22" time="5.027" tests="3">
+    <testcase classname="StockQuantityModal renders modal with correct initial state" name="StockQuantityModal renders modal with correct initial state" time="0.217">
+    </testcase>
+    <testcase classname="StockQuantityModal updates input value and shows SearchList component" name="StockQuantityModal updates input value and shows SearchList component" time="0.095">
+    </testcase>
+    <testcase classname="StockQuantityModal calls toggle function when close button or cross icon is clicked" name="StockQuantityModal calls toggle function when close button or cross icon is clicked" time="0.053">
+    </testcase>
+  </testsuite>
+  <testsuite name="SelectPatientModal component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:23" time="4.914" tests="3">
+    <testcase classname="SelectPatientModal component renders the modal with correct content" name="SelectPatientModal component renders the modal with correct content" time="0.16">
+    </testcase>
+    <testcase classname="SelectPatientModal component displays options when user input has a length greater than 0" name="SelectPatientModal component displays options when user input has a length greater than 0" time="0.158">
+    </testcase>
+    <testcase classname="SelectPatientModal component calls toggle function when the close button is clicked" name="SelectPatientModal component calls toggle function when the close button is clicked" time="0.037">
+    </testcase>
+  </testsuite>
+  <testsuite name="SelectLensesModal component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:24" time="4.696" tests="5">
+    <testcase classname="SelectLensesModal component renders the modal with correct content" name="SelectLensesModal component renders the modal with correct content" time="0.15">
+    </testcase>
+    <testcase classname="SelectLensesModal component calls toggle function when the cross icon is clicked" name="SelectLensesModal component calls toggle function when the cross icon is clicked" time="0.049">
+    </testcase>
+    <testcase classname="SelectLensesModal component calls handleFindPrescription function when find prescription button is clicked" name="SelectLensesModal component calls handleFindPrescription function when find prescription button is clicked" time="0.046">
+    </testcase>
+    <testcase classname="SelectLensesModal component calls handleAddPrescription function when add prescription button is clicked" name="SelectLensesModal component calls handleAddPrescription function when add prescription button is clicked" time="0.053">
+    </testcase>
+    <testcase classname="SelectLensesModal component calls handleContinueWithoutPrescription function when continue without prescription button is clicked" name="SelectLensesModal component calls handleContinueWithoutPrescription function when continue without prescription button is clicked" time="0.064">
+    </testcase>
+  </testsuite>
+  <testsuite name="PrescriptionLoadingView" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:26" time="4.238" tests="3">
+    <testcase classname="PrescriptionLoadingView renders the component correctly" name="PrescriptionLoadingView renders the component correctly" time="0.185">
+    </testcase>
+    <testcase classname="PrescriptionLoadingView calls the toggle function when the cross icon is clicked" name="PrescriptionLoadingView calls the toggle function when the cross icon is clicked" time="0.021">
+    </testcase>
+    <testcase classname="PrescriptionLoadingView calls the handleLoadingScreenContinue function when the continue button is clicked" name="PrescriptionLoadingView calls the handleLoadingScreenContinue function when the continue button is clicked" time="0.013">
+    </testcase>
+  </testsuite>
+  <testsuite name="renders insurance modal" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:27" time="3.758" tests="1">
+    <testcase classname="renders insurance modal renders without errors" name="renders insurance modal renders without errors" time="0.275">
+    </testcase>
+  </testsuite>
+  <testsuite name="OrderSummary Component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:27" time="4.382" tests="4">
+    <testcase classname="OrderSummary Component renders correctly with initial state" name="OrderSummary Component renders correctly with initial state" time="0.222">
+    </testcase>
+    <testcase classname="OrderSummary Component toggles consent checkbox when clicked" name="OrderSummary Component toggles consent checkbox when clicked" time="0.114">
+    </testcase>
+    <testcase classname="OrderSummary Component calls handlePayment function when &apos;Process&apos; button is clicked" name="OrderSummary Component calls handlePayment function when &apos;Process&apos; button is clicked" time="0.036">
+    </testcase>
+    <testcase classname="OrderSummary Component renders the associate view" name="OrderSummary Component renders the associate view" time="0.031">
+    </testcase>
+  </testsuite>
+  <testsuite name="FindPrescriptionModal component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:27" time="3.775" tests="2">
+    <testcase classname="FindPrescriptionModal component should render correctly" name="FindPrescriptionModal component should render correctly" time="0.328">
+    </testcase>
+    <testcase classname="FindPrescriptionModal component should call toggle function when cross icon is clicked" name="FindPrescriptionModal component should call toggle function when cross icon is clicked" time="0.023">
+    </testcase>
+  </testsuite>
+  <testsuite name="renders prescription options" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:29" time="2.44" tests="3">
+    <testcase classname="renders prescription options renders the options" name="renders prescription options renders the options" time="0.144">
+    </testcase>
+    <testcase classname="renders prescription options calls the addDataToGlobal function when an option is selected" name="renders prescription options calls the addDataToGlobal function when an option is selected" time="0.057">
+    </testcase>
+    <testcase classname="renders prescription options when globalSelectedData is not empty" name="renders prescription options when globalSelectedData is not empty" time="0.062">
+    </testcase>
+  </testsuite>
+  <testsuite name="OrderSummary" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:30" time="2.332" tests="3">
+    <testcase classname="OrderSummary renders success message" name="OrderSummary renders success message" time="0.066">
+    </testcase>
+    <testcase classname="OrderSummary renders order details" name="OrderSummary renders order details" time="0.039">
+    </testcase>
+    <testcase classname="OrderSummary renders shipping details" name="OrderSummary renders shipping details" time="0.067">
+    </testcase>
+  </testsuite>
+  <testsuite name="RelatedProducts" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:31" time="2.263" tests="1">
+    <testcase classname="RelatedProducts renders the component with the title" name="RelatedProducts renders the component with the title" time="0.077">
+    </testcase>
+  </testsuite>
+  <testsuite name="SelectPatientInputView" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:31" time="2.339" tests="5">
+    <testcase classname="SelectPatientInputView renders the component correctly" name="SelectPatientInputView renders the component correctly" time="0.067">
+    </testcase>
+    <testcase classname="SelectPatientInputView calls the toggle function when the cross icon is clicked" name="SelectPatientInputView calls the toggle function when the cross icon is clicked" time="0.015">
+    </testcase>
+    <testcase classname="SelectPatientInputView calls the handleUserInput function when the input field value changes" name="SelectPatientInputView calls the handleUserInput function when the input field value changes" time="0.036">
+    </testcase>
+    <testcase classname="SelectPatientInputView renders the options container when there is user input" name="SelectPatientInputView renders the options container when there is user input" time="0.053">
+    </testcase>
+    <testcase classname="SelectPatientInputView calls the handleContinueClick function when the close button is clicked" name="SelectPatientInputView calls the handleContinueClick function when the close button is clicked" time="0.01">
+    </testcase>
+  </testsuite>
+  <testsuite name="Summary component" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:31" time="2.247" tests="2">
+    <testcase classname="Summary component renders the Component" name="Summary component renders the Component" time="0.044">
+    </testcase>
+    <testcase classname="Summary component calls the handleEdit function when the Edit button is clicked" name="Summary component calls the handleEdit function when the Edit button is clicked" time="0.02">
+    </testcase>
+  </testsuite>
+  <testsuite name="PrescriptionNotFoundView" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:31" time="2.294" tests="3">
+    <testcase classname="PrescriptionNotFoundView renders the component correctly when type is &apos;expired&apos;" name="PrescriptionNotFoundView renders the component correctly when type is &apos;expired&apos;" time="0.151">
+    </testcase>
+    <testcase classname="PrescriptionNotFoundView renders the component correctly when type is not &apos;expired&apos;" name="PrescriptionNotFoundView renders the component correctly when type is not &apos;expired&apos;" time="0.012">
+    </testcase>
+    <testcase classname="PrescriptionNotFoundView calls the toggle function when the cross icon is clicked" name="PrescriptionNotFoundView calls the toggle function when the cross icon is clicked" time="0.011">
+    </testcase>
+  </testsuite>
+  <testsuite name="PrescriptionFoundView" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:32" time="2.173" tests="2">
+    <testcase classname="PrescriptionFoundView renders the component correctly" name="PrescriptionFoundView renders the component correctly" time="0.088">
+    </testcase>
+    <testcase classname="PrescriptionFoundView calls the toggle function when the cross icon is clicked" name="PrescriptionFoundView calls the toggle function when the cross icon is clicked" time="0.019">
+    </testcase>
+  </testsuite>
+  <testsuite name="Product View Service" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:33" time="0.871" tests="1">
+    <testcase classname="Product View Service ProductViewAnalytics should make a GET request to send product view analytics" name="Product View Service ProductViewAnalytics should make a GET request to send product view analytics" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="ItemsList" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:32" time="2.191" tests="2">
+    <testcase classname="ItemsList should render the form fields correctly" name="ItemsList should render the form fields correctly" time="0.061">
+    </testcase>
+    <testcase classname="ItemsList should open the item&apos;s prescription detail" name="ItemsList should open the item&apos;s prescription detail" time="0.036">
+    </testcase>
+  </testsuite>
+  <testsuite name="Banner" errors="0" failures="0" skipped="0" timestamp="2023-09-03T23:15:33" time="1.505" tests="1">
+    <testcase classname="Banner renders without errors" name="Banner renders without errors" time="0.025">
+    </testcase>
+  </testsuite>
+  <testsuite name="Products" errors="0" failures="4" skipped="0" timestamp="2023-09-03T23:14:57" time="63.294" tests="4">
+    <testcase classname="Products renders the component with the product banner" name="Products renders the component with the product banner" time="0.377">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Product (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\Product.tsx:26:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\__tests__\Products.test.tsx:10:35)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Products renders the component with the product title" name="Products renders the component with the product title" time="0.025">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Product (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\Product.tsx:26:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\__tests__\Products.test.tsx:22:35)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Products opens the drawer component when the button is clicked" name="Products opens the drawer component when the button is clicked" time="0.02">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Product (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\Product.tsx:26:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\__tests__\Products.test.tsx:34:35)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Products closes the drawer component when the button is clicked again" name="Products closes the drawer component when the button is clicked again" time="0.019">
+      <failure>Error: NextRouter was not mounted. https://nextjs.org/docs/messages/next-router-not-mounted
+    at useRouter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\next\src\client\router.ts:135:11)
+    at Product (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\product\Product.tsx:26:27)
+    at renderWithHooks (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:16305:18)
+    at mountIndeterminateComponent (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:20074:13)
+    at beginWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:21587:16)
+    at beginWork$1 (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:27426:14)
+    at performUnitOfWork (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26560:12)
+    at workLoopSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26466:5)
+    at renderRootSync (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:26434:7)
+    at recoverFromConcurrentError (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25850:20)
+    at performConcurrentWorkOnRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react-dom\cjs\react-dom.development.js:25750:22)
+    at flushActQueue (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2667:24)
+    at act (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\react\cjs\react.development.js:2582:11)
+    at C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\act-compat.js:46:25
+    at renderRoot (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:161:26)
+    at render (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\@testing-library\react\dist\pure.js:247:10)
+    at Object.&lt;anonymous&gt; (C:\Users\Neelam\Desktop\iris\Iris-UI\order\src\components\products\__tests__\Products.test.tsx:48:50)
+    at Promise.then.completed (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:121:9)
+    at run (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (C:\Users\Neelam\Desktop\iris\Iris-UI\order\node_modules\jest-runner\build\testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
